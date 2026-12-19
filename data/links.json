@@ -1,10 +1,57 @@
 {
-  "generated_at": "2026-12-19T18:30:16.679Z",
+  "generated_at": "2026-12-19T21:24:57.322Z",
   "mode": "google_news_rss_search",
   "query_count": 11,
   "item_count": 893,
   "errors": [],
   "items": [
+    {
+      "title": "BCMPA identifies onshoring, automation and resilience as manufacturing priorities for 2027 - Robotics & Automation News",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOemwyVHAzbkVYR3N3dzB0M3RITUUwckIwMEhmX0dGNDZSR05CTFo0NXd4SmdlTUdqb19HXzNpQ2RBNEE0eEptOVY3N1BMZ2dKTTF5YWJFNm5rU0JMTjRmMGRPSV9MTlMwU3d1bkVqUXhhWWR0ZjFYanZPR1JSM242TTFDZDhLdW56OWJweVpxV1Jha1k2Q2lHMXRIRVZoa0wzNGMxWGtEdFlBVXJkNTlwYkxVVHlGdE44Y1BMVnNVaHpRcWkzY0h5WkJ3Mk5qYWZWVHpmZU9oWk1yQUJhVElj?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "BCMPA",
+      "matched_queries": [
+        "automated warehouse"
+      ],
+      "tags": [
+        "robotics"
+      ],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-19T21:03:05.000Z",
+      "summary": "BCMPA identifies onshoring, automation and resilience as manufacturing priorities for 2027 Robotics & Automation News"
+    },
+    {
+      "title": "SEER Robotics terrain-adaptive AMRs to make U.S. debut at MODEX - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVzRLc2F3SW81cFpHZXhJQk13TGlnMEJwZE45ckdBTC1VOTlIbkhMbGFTRnluaC1mNWhqbHlBcXNPOGVSNWhVQUhpdFFEamlSM2R3RTJVbkdtdXh1TUozUWx3bk01YUZnWGR3Zy1uT2Y1SFlmaGVyM1o3NUg2QVU0THBkMzcxVW1XcENOZDRRNUtaUQ?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "SEER Robotics terrain-adaptive AMRs to make U.S. debut at MODEX",
+      "matched_queries": [
+        "automated warehouse"
+      ],
+      "tags": [
+        "robotics",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-12-19T19:26:36.000Z",
+      "summary": "SEER Robotics terrain-adaptive AMRs to make U.S. debut at MODEX The Robot Report"
+    },
+    {
+      "title": "Lucas Systems partners with CMU to advance algorithmic logistics planning - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLW1MR05CSXg3Y3Q4MGcyX0x0M05HbFVSdEprcFFhbzRLbFZkZ3RRclltLTBOSl96MjdGSUhNQVFqZW1QXzlQcUlpeGR2MnEtUmpMR1UwMlZyTEhsdjhLRTRpbnN2d1lEMEcxM1VVc3FiRHJPRmJ3dkE5R1BobTI2VEtqRUtTQ0Q1bXlwQnZ6eUxmaFJHeDNiMTJhOXg?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Lucas Systems partners with CMU to advance algorithmic logistics planning",
+      "matched_queries": [
+        "automated warehouse"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-19T18:57:18.000Z",
+      "summary": "Lucas Systems partners with CMU to advance algorithmic logistics planning The Robot Report"
+    },
     {
       "title": "How Contingent Labor is Reshaping Warehouse Economics - Supply & Demand Chain Executive",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOR2o4LXNnVTFyQzJROHRkWVNDNTRnV2RDbUNTQlQyVkFmdmZmZy1tdUstWjgzbFF5bGh1WHpwM1pLNXRfRmZFMFU2MVRwRWpPbkVCa0pmb2lXS3Q5MTZ1MnZScXc0aHZNSlBMejc2RFZGWkZMdWdJVDNoaVNGNnduNkpLMVdsTF85ZEdXRDl0R2R3blkzTzZYN2ZlSE0zZndtdEpDOUFXWGF6NWJvTHlZU01LLXBjdTRFVW9FQUxMT1diZEZ3TVg0?oc=5",
@@ -42,7 +89,8 @@
       "source": "Google News (RSS Search)",
       "company_guess": "Coolshop to introduce pallet automation system with Geekplus and STL",
       "matched_queries": [
-        "warehouse automation"
+        "warehouse automation",
+        "warehouse robotics"
       ],
       "tags": [
         "robotics"
@@ -68,6 +116,20 @@
       "signal_bucket": "low",
       "published_at": "2026-12-19T17:32:29.000Z",
       "summary": "A&C Systems automates inbound logistics with XYZ Robotics in Belgium Robotics & Automation News"
+    },
+    {
+      "title": "Brightpick launches Gridpicker for high-throughput fulfillment - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLUN3U0dodXJaRl9VdjhScXNSRmllY2tYb2VKaFBDd01BMHVtSkVYQU43cmU2dXQ4Um1GSG9nUG1FMmU1RmV4WHlsN3lBaGl3cjNCczlCTVNnTUZBMFhxTlBpaUJGVEZSY19GRl9uN2pFTGtlLW1uVzRkQW1rRUZ3Ny05Q3RZeG9lemdLMHhpbl8yZ1J0?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Brightpick launches Gridpicker for high-throughput fulfillment",
+      "matched_queries": [
+        "AS/RS"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-19T17:29:37.000Z",
+      "summary": "Brightpick launches Gridpicker for high-throughput fulfillment The Robot Report"
     },
     {
       "title": "PaloMAT AMR Automatic Pallet Stacker - The Robot Report",
@@ -103,6 +165,20 @@
       "signal_bucket": "low",
       "published_at": "2026-12-19T15:12:44.000Z",
       "summary": "Locus Robotics partners with Manhattan Associates The Robot Report"
+    },
+    {
+      "title": "BCCI, corporate accounts hit as Rs 92 crore stolen in Bank of Maharashtra cyber fraud - India Today",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeUxfMXc4WWtheDJMc2t4VUZ2ajRYRWdrQ2xUSGhLZXNvQTRiVTNWTUhmUnczUWUzdlNpTGVqMVcwalVfTmJ3S1FKYlR3TjJzbmFLM0RrU0FxRjgtWWFqMXE0MnVhSk15bVlneWVPNzNWSEhzc1VfYW05VGZLdmxNbHJFZC1oNXdZd0c3VGhfSTFwMnQ0MEpNTVdLTFhyZ0pJeHE5M2IyR3BFXzBhUTh0cDlRc0d4N3FJZTVXeG1DcFE3Rms4WUNkQjVkcFBMTkVzVndEMV9B0gHbAUFVX3lxTFBkVjFyY0NETm9YSlQxTWd2NlBVMnl0cFdEcmVqdWEwRmlCZWU1b2d5RTlIQVJLNVdRbmh1MjVwcXN3SWl3OHdUYkw0UFNoU0E0SWF2dng4UjNYZTEwZDJwdjBQNGJhc3BKRlpPX1pjcXBQMTd6emoxZDlNY2tUNTBoQzBtQ0VqR1dyZDdqTkx5REs2TThxUWROY1JveVkyOWpFUEVYS1g5ODkxN1JxTkszVTRocEp3a2hhaUdqSTM1a1VGWWNfMUJMZEM5aVM1bUl4NkpNNVdfSzVnQQ?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "BCCI",
+      "matched_queries": [
+        "AS/RS"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-19T13:55:25.000Z",
+      "summary": "BCCI, corporate accounts hit as Rs 92 crore stolen in Bank of Maharashtra cyber fraud India Today"
     },
     {
       "title": "Samsung Galaxy S26 Ultra Price Drops Ahead of S27 Ultra Launch - TelecomTalk",
@@ -197,6 +273,20 @@
       "summary": "Takt raises Series A for warehouse data management platform The Robot Report"
     },
     {
+      "title": "AS Watson Group to bring Geek+ robots to Dutch fulfillment center - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdk9xWFRYYzRZSjFhdGNlaXBfSHV1Z2xWWjJnaDdGWi1XUmVIeXJZMm1xbUJXQWdHbGVMaTJiU3VNRDF5elhfcU8yWUxwTkRHdDNaZTJmZmtVOWNmUnJ4cXotNk1QMnhUNzd5ODlUd0F2Vl9NWkd5SWljd1dLTC02eElUQzN3d3Z5NENxRk9adDMzY0dKYmJxaC1McFM?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "AS Watson Group to bring Geek+ robots to Dutch fulfillment center",
+      "matched_queries": [
+        "warehouse robotics"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-19T09:45:17.000Z",
+      "summary": "AS Watson Group to bring Geek+ robots to Dutch fulfillment center The Robot Report"
+    },
+    {
       "title": "Symbotic moves more than 2B cases as physical AI demand accelerates - The Robot Report",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZDBjaWFMOXhQYUstbDBjQlJYamc3UFI2RjVKOHZ2VDV6enhOUzc3eDJJZy1FWkFyMEY1MV95NEVZbHlFb1R0aHpmTDBXUmhkNE5IcUduTHBLWHc3a2JBWlJXUTJ2aTNFU1FpSFBwUkxsd19PYmRnQy1Xd25BRGk0czF1M1lJcWV2TkE5Y3VtZVd5Nzk5ZFQ1dlJWV2k?oc=5",
       "source": "Google News (RSS Search)",
@@ -243,22 +333,6 @@
       "summary": "Toyota Material Handling Europe Introduces Swarm Automation Storage Solution Machine Maker"
     },
     {
-      "title": "Why interoperability is the next big challenge in robotics deployment - The Robot Report",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX01MaGgyRE1Ob2ZTdHlkcmV4MGtJRWFfd1hNMW9QbHU2Rk1fbkVkdWFTN3VkSEMxWURlT0pTdmYtR296eGlvYUd6TXRmWVpRVmJNLTRHOXFfa2tlLWdqY0dlU1hLTDV2Tmx0MlQ0ZDNzTWRLQmZWMHFSazV6bjVYLUZ1dXJwZG0zNnk2WXdCNkw3ZXNZSkE?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Why interoperability is the next big challenge in robotics deployment",
-      "matched_queries": [
-        "warehouse robotics"
-      ],
-      "tags": [
-        "robotics"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-12-19T04:49:04.000Z",
-      "summary": "Why interoperability is the next big challenge in robotics deployment The Robot Report"
-    },
-    {
       "title": "Forklift Trucks Market Size to Reach USD 46.95 Billion by 2032, Driven by Warehouse Automation and Electric Fleet Adoption – Mordor Intelligence - StreetInsider",
       "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQbmMxR0NPWVF3UkpBTURpMHZoV0tsRFlfNU9BdTNUemhnb3pkTnF3M3UxT3pUNktmY2d0MVNKd0ctWF9lSDJuTnM3WkIxR2pyOTlSbDF2NHl2UjZvUnJqQTdvU0Q0UDVyb2I2bW80aVZpTy04VFZOdkZFX1dsME5QNDViRzNYVzh6bGp3M09CNk9aUlRUNjgxeFhRR3JMTUxnSzQ1QlUwY0xub2ZNaFJNeDd5N2JualM0UDl6a3UtYlhUZGU0RGRDSnlVd0picHBzZVRhTWVNa3BhVHVOLWMtMmk0Wk92N3MxcnFlcDl5VEFmbG5tMjFSRVh6cEx0UVoxY3lmSXEzVjg1QXNoMFJ0QmFNMmE5cUZpVzVUcVpiRUpkUXhJRlBtaFFjd09QN28?oc=5",
       "source": "Google News (RSS Search)",
@@ -291,18 +365,20 @@
       "summary": "Toyota combines Bastian, part of Vanderlande, viastore into Toyota Automated Logistics The Robot Report"
     },
     {
-      "title": "Brightpick launches Gridpicker for high-throughput fulfillment - The Robot Report",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLUN3U0dodXJaRl9VdjhScXNSRmllY2tYb2VKaFBDd01BMHVtSkVYQU43cmU2dXQ4Um1GSG9nUG1FMmU1RmV4WHlsN3lBaGl3cjNCczlCTVNnTUZBMFhxTlBpaUJGVEZSY19GRl9uN2pFTGtlLW1uVzRkQW1rRUZ3Ny05Q3RZeG9lemdLMHhpbl8yZ1J0?oc=5",
+      "title": "Plus One Robotics surpasses 1 billion successful picks - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdXhxVlU5NERIcmxOTlRNVHJDNzFBakJxVUhxT1B6cGFrMlc4c1QtZE9sUGJlSUk1RHRNWWkydFZsYmtzeHJuV2dxTjBKNFBCU2NIZnY4QXlOSnBtdy1mY3BVRGxLWE9wS2xoSGhZcFlrY1FJUGQ1cWMySlNIM09yLWZKaWVpVjQzQUpQdGltMA?oc=5",
       "source": "Google News (RSS Search)",
-      "company_guess": "Brightpick launches Gridpicker for high-throughput fulfillment",
+      "company_guess": "Plus One Robotics surpasses 1 billion successful picks",
       "matched_queries": [
-        "AS/RS"
+        "warehouse robotics"
       ],
-      "tags": [],
+      "tags": [
+        "robotics"
+      ],
       "signal_score": 0,
       "signal_bucket": "low",
-      "published_at": "2026-12-19T01:49:47.000Z",
-      "summary": "Brightpick launches Gridpicker for high-throughput fulfillment The Robot Report"
+      "published_at": "2026-12-19T01:15:33.000Z",
+      "summary": "Plus One Robotics surpasses 1 billion successful picks The Robot Report"
     },
     {
       "title": "Moffett Automation, SSI Schaefer partner to deliver free-roaming pallet shuttles - The Robot Report",
@@ -686,20 +762,6 @@
       "summary": "Duravant completes acquisition of Matthews Automation Solutions The Robot Report"
     },
     {
-      "title": "AS Watson Group to bring Geek+ robots to Dutch fulfillment center - The Robot Report",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdk9xWFRYYzRZSjFhdGNlaXBfSHV1Z2xWWjJnaDdGWi1XUmVIeXJZMm1xbUJXQWdHbGVMaTJiU3VNRDF5elhfcU8yWUxwTkRHdDNaZTJmZmtVOWNmUnJ4cXotNk1QMnhUNzd5ODlUd0F2Vl9NWkd5SWljd1dLTC02eElUQzN3d3Z5NENxRk9adDMzY0dKYmJxaC1McFM?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "AS Watson Group to bring Geek+ robots to Dutch fulfillment center",
-      "matched_queries": [
-        "warehouse robotics"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-12-18T08:47:24.000Z",
-      "summary": "AS Watson Group to bring Geek+ robots to Dutch fulfillment center The Robot Report"
-    },
-    {
       "title": "Top 10 Automated Warehouse stories of May 2026 - The Robot Report",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT2xCYURGZGlXV0ZXVW9TRnI4S2JTbjNGWnJmOVVZcUpHSFZaaF9TSTdldlVtd2dXVE1sRzhPSkhkMERCSll1ZzdERXVMUlQ0TmZYQ2xhcVQ0U2hCUmtWUkE1SmhLbDlJUm9nZUhscjZkNTdKb21Ua3hRbXNCdUJtaTU2SmU?oc=5",
       "source": "Google News (RSS Search)",
@@ -744,7 +806,7 @@
       ],
       "signal_score": 3,
       "signal_bucket": "medium",
-      "published_at": "2026-12-18T06:30:00.000Z",
+      "published_at": "2026-12-18T06:30:01.000Z",
       "summary": "Amazon backs Filics $15.8M round for warehouse automation The Robot Report"
     },
     {
@@ -891,20 +953,6 @@
       "signal_bucket": "low",
       "published_at": "2026-12-18T00:44:23.000Z",
       "summary": "Comau and Automha present joint logistics automation portfolio The Robot Report"
-    },
-    {
-      "title": "Lucas Systems partners with CMU to advance algorithmic logistics planning - The Robot Report",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLW1MR05CSXg3Y3Q4MGcyX0x0M05HbFVSdEprcFFhbzRLbFZkZ3RRclltLTBOSl96MjdGSUhNQVFqZW1QXzlQcUlpeGR2MnEtUmpMR1UwMlZyTEhsdjhLRTRpbnN2d1lEMEcxM1VVc3FiRHJPRmJ3dkE5R1BobTI2VEtqRUtTQ0Q1bXlwQnZ6eUxmaFJHeDNiMTJhOXg?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Lucas Systems partners with CMU to advance algorithmic logistics planning",
-      "matched_queries": [
-        "automated warehouse"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-12-18T00:19:51.000Z",
-      "summary": "Lucas Systems partners with CMU to advance algorithmic logistics planning The Robot Report"
     },
     {
       "title": "Hexagon study finds that people want robots in warehouses - The Robot Report",
@@ -1223,23 +1271,6 @@
       "summary": "Shirt wholesaler deposits Rs 73.19 lakh cash in bank account, gets income tax notice for Rs 1.38 crore une The Economic Times"
     },
     {
-      "title": "Agilox Launches New Omnidirectional Counterbalanced AMR - The Robot Report",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQzdRcnFyS2owdXdQZ244YzkwY0k4NTZlYWlEWTFvSkxDbDhqTnJIbGNxdnZJUF8xa29RZnVmY2huRXE0a0t6U0lFbFJ5cW5DcTM1UGc4dThFdTdjLWJwLXNyaGJOUk0zTGFtRU5JTVhadmQ5Z0FsWnFYSHljaVJTUUs5QUhWYXg2WDllSnlEeHc?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Agilox Launches New Omnidirectional Counterbalanced AMR",
-      "matched_queries": [
-        "AMR warehouse"
-      ],
-      "tags": [
-        "robotics",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-12-17T06:46:40.000Z",
-      "summary": "Agilox Launches New Omnidirectional Counterbalanced AMR The Robot Report"
-    },
-    {
       "title": "Mytra moves into new HQ as ASRS demand drives growth - The Robot Report",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRE1fa0NkSzJoNUtVQ0k3WFlRcWNXWHUzN0Z4RmxKSjAzUm1mWEJyTDBQcTdRcUs0MmhEb18yMDFtZE13Zkxuc2xXTV9HLWZrNHBHWHFfajJSTFdxV0lMdjRlc285UnJZaXpod0o1VTk5ZGZUbHlqaFhSaGY1akU2NlV6UFZXUlZWZFptbA?oc=5",
       "source": "Google News (RSS Search)",
@@ -1402,23 +1433,6 @@
       "signal_bucket": "low",
       "published_at": "2026-12-16T16:55:59.000Z",
       "summary": "Slip Robotics Raises US$60m to Automate Heavy Dock Loading Supply Chain Digital"
-    },
-    {
-      "title": "SEER Robotics terrain-adaptive AMRs to make U.S. debut at MODEX - The Robot Report",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVzRLc2F3SW81cFpHZXhJQk13TGlnMEJwZE45ckdBTC1VOTlIbkhMbGFTRnluaC1mNWhqbHlBcXNPOGVSNWhVQUhpdFFEamlSM2R3RTJVbkdtdXh1TUozUWx3bk01YUZnWGR3Zy1uT2Y1SFlmaGVyM1o3NUg2QVU0THBkMzcxVW1XcENOZDRRNUtaUQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "SEER Robotics terrain-adaptive AMRs to make U.S. debut at MODEX",
-      "matched_queries": [
-        "automated warehouse"
-      ],
-      "tags": [
-        "robotics",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-12-16T16:20:49.000Z",
-      "summary": "SEER Robotics terrain-adaptive AMRs to make U.S. debut at MODEX The Robot Report"
     },
     {
       "title": "Sprouts invests $150M in new distribution center - Grocery Dive",
@@ -1848,22 +1862,6 @@
       "summary": "JD.com boosts warehouse automation systems in Germany to support Joybuy’s Double 11 delivery service Retail Technology Innovation Hub"
     },
     {
-      "title": "Learn how to get started with warehouse automation - The Robot Report",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd2tQTnRxQndtTHEyLXlBWWFfU0NTSm4zY0VCdUF6TlMxcVJpZzlBVVN1WDExbWF5OWNfam9oUTAtbzB3UE5oVXBUVXBZenVCU1pwMzZVSkJTZ2xpMlFET3VKX1gtQkJTUkEyQXc0eHAydlNyNklXZ3pqOE5qb1NETVpucExFOW5zMkE?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Learn how to get started with warehouse automation",
-      "matched_queries": [
-        "warehouse automation"
-      ],
-      "tags": [
-        "signal"
-      ],
-      "signal_score": 3,
-      "signal_bucket": "medium",
-      "published_at": "2026-12-15T00:05:41.000Z",
-      "summary": "Learn how to get started with warehouse automation The Robot Report"
-    },
-    {
       "title": "How robotic systems could bring about a new era for warehouses - The Robot Report",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcDR5c0NMZGgxdDlPUEsyWFdnOFV1cFg5RDMtY1cya0R1VUV6T0tBdDM3TFNUY1l3eGVLV1kyVWF6cGtHRmtqcDJIY0h3WDdjZ1B5YW54YTdsVXNmTzZySWRxLUpIcGhxbFo4QTRmYjNFUVk3akhmMmpDNWNmSFk1YVRGUFIyNmpiVEpuNTUxVWY?oc=5",
       "source": "Google News (RSS Search)",
@@ -1961,20 +1959,6 @@
       "summary": "Symbotic takes No. 1 in warehouse automation market share, says Interact Analysis The Robot Report"
     },
     {
-      "title": "Exotec traces ‘robot regret’ to three warehouse decisions - The Robot Report",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQc3c1blpRUjZseGYwYUJYc0F4TzlRVHgzTmg0WExpdmktUWh3NVhnSTI5M3pVaGhXNEdXM0FHWTEwU3kzczdmMVZjdnYxMWlCbkljbmZIbkwxd01UZ1BOVUJrOTdEb212enhuaFdIRThIaEUwZTVqYnVwZHZfVFJ3TGQ2a2hzcVNHSk9PY0trOGw?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Exotec traces ‘robot regret’ to three warehouse decisions",
-      "matched_queries": [
-        "automated warehouse"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-12-14T19:33:43.000Z",
-      "summary": "Exotec traces ‘robot regret’ to three warehouse decisions The Robot Report"
-    },
-    {
       "title": "When the Robots Arrive but the Results Don't: Why Warehouse Automation Projects Underperform - Logistics Viewpoints",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdklnTWhvb2FrTlNyeWZYWkxxS19ZR3lQUXBTeElxZlpYczVzY2l2WUxUMmZGb1VZNFBrTElXMzB5Z2VMRTdnTW16NEh3VW1vaWFZeVRzVTVHSVJSTmpNazJaV3kwZjRCRFkxTEh3WThlS2xfNHB2VnkwNTFwLVRVMnlnUTRIcmMzdThVSU1CV1FPRW1jTjhiWDFkVjVuS2JoUEdQMUh6Zm1yU0xuNHVIYmJFMWZKcHRNb2lsVzJ4bWc5ODdjVHBFY1hLY3hTa2s?oc=5",
       "source": "Google News (RSS Search)",
@@ -2008,24 +1992,6 @@
       "signal_bucket": "low",
       "published_at": "2026-12-14T16:47:57.000Z",
       "summary": "Brightpick CEO to discuss lights-out warehouses at Robotics Summit The Robot Report"
-    },
-    {
-      "title": "Daifuku discusses reshoring and warehouse automation - The Robot Report",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONEdnT3lZSjB1cWlXbUpmanp3cDBQS2FYOFNSOS1jMkZ3ZHRRcjBaSV9yNm51c0RIRXhWNkJfZW43aHB2S2EtQzl2by1IRVZFWlhUZlRQZnkzbDd5Uk8wbVBXN0xYVXBJZkNlWXFrYW9BUFAxdC1hQVIzU1htMHNpYW9leUp6eDA?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Daifuku discusses reshoring and warehouse automation",
-      "matched_queries": [
-        "warehouse automation",
-        "automated warehouse",
-        "AS/RS"
-      ],
-      "tags": [
-        "signal"
-      ],
-      "signal_score": 3,
-      "signal_bucket": "medium",
-      "published_at": "2026-12-14T16:39:20.000Z",
-      "summary": "Daifuku discusses reshoring and warehouse automation The Robot Report"
     },
     {
       "title": "Top 10 Automated Warehouse stories of October 2026 - The Robot Report",
@@ -2132,6 +2098,22 @@
       "signal_bucket": "low",
       "published_at": "2026-12-14T12:15:06.000Z",
       "summary": "FedEx and Floship partner to deliver what’s next in E-Commerce Maritime Gateway"
+    },
+    {
+      "title": "Powering Smarter Warehouse Robotics with the Winmate WNAI-E600 - The Manila Times",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTC1UY0NyaVh6c0NuYUZZQlZfaVh3VkFqY0ZHNzhkaHI5MlJuSUFBNHV4bVk0c1JEbUZ4aVlvbFhIZjRfcU00U2s2VzVyNVRaRWN6UU1lQWVrQVR5Y3FmcHpkc1dzM3p1emdDX3d4ZTBMUVNxM2JnNjdpRzRERUhDRkZWNkRGWlhIb3FxSkpuUExxeTNKcXZ5TC1KYVI5Q01EMmFVSzVORU80cTlyZDVsLVpJcWpDcHpUdDBveDY5dm5RUEJXay1DeldYY2o1SnPSAdQBQVVfeXFMUHFMZjBUaFdPRWJYamxXb3VXckZCVG05dzN2NG5kM1EyVHphTW5qcjYwUFFoc0czdHphNEVXWC00NjBudk1YdWt5V181NTZwelRibjdQLTRXcUdXOUVBT2lsUFE4YXdweFFrUjFUdjFobG1SZU8zNmEtM3F6dE1fRzFpSWpwcUtqdktuWVNEODdlOEdKWFV0akFZaXBib2RiaUdZUklSVTh5Ti1kZHJpYnhKTGlORncwTWRZdi1JaEFMZkNYd3BqR09VbUFEUjJ3Z2VaZUM?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Powering Smarter Warehouse Robotics with the Winmate WNAI-E600",
+      "matched_queries": [
+        "warehouse robotics"
+      ],
+      "tags": [
+        "robotics"
+      ],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-14T12:00:41.000Z",
+      "summary": "Powering Smarter Warehouse Robotics with the Winmate WNAI-E600 The Manila Times"
     },
     {
       "title": "The Warehouse Automation Metric That Matters: Orders Recovered Before the Cutoff - ARC Advisory",
@@ -2583,20 +2565,6 @@
       "summary": "Sprouts picks Oconee County for distribution center, 257 jobs Greenville Online"
     },
     {
-      "title": "NeoTerra Group Major Holding Disclosed as R S Jennings and Catalyse Capital Reach 15.42% Combined Stake - kalkine.co.uk",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUFhyZTIxVGZUb0VuQUxJOW9OWnNiMmJfM1BhdEE2Y3hZVWJUbFg0aGNXbGVLQTVCczhIeHI2Y0d4OFVCYXA1MlBFSF9HTjFwYXVXT1cxUElaeEdiMml3dDhtNUE5b2JRV2lHZzVRNGdYMlBXckxacFY5ZFd1b1NUVXZmdE1lUVNzNEg3MTNCSHdTU1Vfb3h4SlloSVZmS3V1NlBhQ25UR3lCSU0zVl9vQnZsTFVvZ29BY3k1N0R5RXZZWmE3a2RSNkI5U1lDNHFpYVhNdVlHbWdnUQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "NeoTerra Group Major Holding",
-      "matched_queries": [
-        "AS/RS"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-12-09T16:00:00.000Z",
-      "summary": "NeoTerra Group Major Holding Disclosed as R S Jennings and Catalyse Capital Reach 15.42% Combined Stake kalkine.co.uk"
-    },
-    {
       "title": "Logic wins $1 million defense logistics contract for warehouse robotics - Robotics & Automation News",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVFR0Ukprc3dNOXhZbkYybUNlQ0xGbWVqNGExNjdPMGJ2V0VQcG5PbldLUTJreU9DOXd6dkRsQXFhQi1FRjdTT1BIVEhnUTlqclA1bnltV3N1bGZ2UGtzVHhFX2NNZUxod1FnSV9yekg3WTBJZ0ZVRDNBd0FqUjRuX29RWU41Nkk1ajdTdmV2aW80dEVUdmtNT3EwZ2sxbi1sb3NDWnRMUzBRb05lbmwyYzBteEQ1VUdsQnJGSXdGZnZlYTF2aVE?oc=5",
       "source": "Google News (RSS Search)",
@@ -2927,6 +2895,23 @@
       "summary": "Bengaluru–Tumakuru transit gets in-principle nod as Rs 19,101.50 crore PPP Railway Supply"
     },
     {
+      "title": "Effective Warehouse Automation Requires Collaboration - Mexico Business News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdkd5dTlPQ0otc1VEbGxSMHJvbnVIdTF1NE9CaFU5aXZDM1NIQmlzeVkzbXZudy1iZ0NVZkZSNFF4XzB1YVN0TTRlTTV3RzFQNXhzSzVxdGJTcFdWd2FELWRjenkxQ0xCZl8yUXhRVS1KZHJJUDluWklFZWttVF9RLWZRSEJERmRKN2xKX1hhOGV4RGZ6TE5PeEE0bEY?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Effective Warehouse Automation Requires Collaboration",
+      "matched_queries": [
+        "warehouse automation",
+        "warehouse robotics"
+      ],
+      "tags": [
+        "signal"
+      ],
+      "signal_score": 3,
+      "signal_bucket": "medium",
+      "published_at": "2026-12-04T08:00:00.000Z",
+      "summary": "Effective Warehouse Automation Requires Collaboration Mexico Business News"
+    },
+    {
       "title": "PM targets Cong and SP as RS clears delimitation, women's quota; says 'we have done it' - Telegraph India",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWnE2UElzM2p3Y1BZckNDN0NmVHpaejREdmJlU2JDUnFYS2MzcWlnWEF3dmFRLWtOZHVMQlZ5RmoyaUpRYndzU0R2WVBlQi1vYVZBbXlvRTJBSVFYR0xEeDlLUDZEcnIxeFUxTlZpbVotWFd0dXRRQmVwdFlRbzZzYUljeE8yOEFVYjA4WlRucUJfZkV2WldwMmpsMGxxNmpFZ0VCdVc1ZGlvTDV4cjgwRU1fZVpQb0otb1c4c0xNVGNLT3FvaVNsMVhrVG9uT1dTY3fSAdcBQVVfeXFMTVdMcWJCczNhN19VWnVoYW91M3o4Xy1wdVp2Z3RabnE1V0h6ZnhVWW1ydlF3dWVxVHhVVGQxanZJUjRUS0Q0SHpvU0dic2pFb3dkeEVmRDMtaXptZG9UTVRlXzNRazBXOFhNcVJJdGhrd29jaHduYUc0QlJzREZaOE5ObFZkSjJzU0YyMG5paVpjS25IM09iRXRMNTRjMmVvUmRWN2xVY0pMRmRaekJLZlpjNEEyX2xQUWNUQWZrOTNVTWRMX3hyak9vbHZzbVdWMlpoZlJnRDQ?oc=5",
       "source": "Google News (RSS Search)",
@@ -2984,6 +2969,36 @@
       "signal_bucket": "low",
       "published_at": "2026-12-03T22:47:23.000Z",
       "summary": "When Does Automation Make a Warehouse Worse? SupplyChainBrain"
+    },
+    {
+      "title": "Element Logic buys Costo to build out end-to-end warehouse automation - Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLWJHYzAxX1h1WW53NnljTElxZWYzM0lqeTl4eUNnbzRLbTVKb2F4NHhLdm85cTI0SEF1d1lhNC14c1FxQnVjTFl1X19pc3VqVGVLVjdDZjdGdXV6c1hDUjJOenV1SWVZdUZ5R09NeFk2X1N4TXh2Qi1uaThBdi1rMF93alh4UndjWHZGalRXVDRpYTdXeS15bFUwRGp6RUxKZ0lscUh3?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Element Logic buys Costo to build out end-to-end warehouse automation",
+      "matched_queries": [
+        "warehouse automation"
+      ],
+      "tags": [
+        "signal"
+      ],
+      "signal_score": 3,
+      "signal_bucket": "medium",
+      "published_at": "2026-12-03T17:26:56.000Z",
+      "summary": "Element Logic buys Costo to build out end-to-end warehouse automation Dealroom"
+    },
+    {
+      "title": "Century Supply Chain Solutions Opens 40-Meter Automated High-Bay Warehouse at Ningbo-Zhoushan Port - The Desert Sun",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdlB5bFM1SFI1bU9KTUM0WEMwUDBDcko5cGVuWFVxQmlQTzBka3NleFRtX3dGX3BZX09uRWxWTUJ2QzZ1cTM1U3pmVjZqVF9zRHU0c1NsMzBVYmx2U2ZqU0dVcFFNMEpVdEY1c1NzYVdlY2xMSHFGcDNnWFgzLUxKZEVHdUFpcjNsWkU2TnlUQ3lSeFlCRE1fWW5hLVhMUEFUQVRlbzVWY19ITTJpMDdtSmQtSk1uLW5CZlZLWDlZZVdwWXhIQnZJMmVzRXJaU3RVUXU3OV9mTFRiMzlrNEJfY3BUcWM1dE0?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Century Supply Chain Solutions",
+      "matched_queries": [
+        "automated warehouse"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-03T08:00:00.000Z",
+      "summary": "Century Supply Chain Solutions Opens 40-Meter Automated High-Bay Warehouse at Ningbo-Zhoushan Port The Desert Sun"
     },
     {
       "title": "Amazon plans to scrap NYC warehouse expansion over Mamdani’s delivery bill: sources - New York Post",
@@ -3591,6 +3606,22 @@
       "summary": "3PL in Ecommerce: How to Choose the Right Partner (2026) Shopify"
     },
     {
+      "title": "Warehouse Automation: Build on Trusted Data - Supply & Demand Chain Executive",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaUhuMWtRd1pOWS01OVloTHIwa1NONmd5UmFWMGFlQURDX0hscDhyM2EtaWFsN1NfeTJScjdPSEZ1NDNXeDE1S3hVVDJ0Q3RYMzNlQkx6dGh2cTItTnZFNEVIblhXX2pJSDkxTUxLRlY0MU1pLTJiNVoxV2RfbFpIdkwtZmE3NTB2bmFYZmg1RHBjNldGU3VLTW5PWmZSXzl3cGtGZG51aEpmOGdqc0tkRWJaamVHQQ?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Warehouse Automation: Build on Trusted Data",
+      "matched_queries": [
+        "warehouse automation"
+      ],
+      "tags": [
+        "signal"
+      ],
+      "signal_score": 3,
+      "signal_bucket": "medium",
+      "published_at": "2026-11-29T08:00:00.000Z",
+      "summary": "Warehouse Automation: Build on Trusted Data Supply & Demand Chain Executive"
+    },
+    {
       "title": "EBILTECH: China Top Intelligent Storage Solution Manufacturer| ASRS,Shuttle Robot&Warehouse Racking - WBOC TV",
       "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOdnRrUzU2OG94RWNCUGNRaHBYQnQxUGpfLWxRcnhYWWtuV2VUSGdKdTdxRXNjcW5nYVZLRnlvaFFYTVBRYTkzQWtnWV9IamY2TVdFOGpDUzBfTzhBeUZEanN4NDhULW92elVMeVdHd1B2S2ZFdTJMeHVaSGtLTlBNQ1hNSWJvblo5ZDVzaV9sOEdJbV9aSGRoNXZsRXRKTE1vSXRIYUpOZlRmZE1DZFFfcWhNR3Q3N09XbjRoZElNemtjZzZoT1ZEOHBRcE9hdzE2TWxCbzZ5U01sOHJSM1JGeVBpV2JHVXgtczdEYWZCaEctTEVfNmNpZGlsa19POERoOFdyY041UXJFZmV0aXh0MnFSZ3JVcXBjYmNKSm56NFpkRVBETWc?oc=5",
       "source": "Google News (RSS Search)",
@@ -3631,20 +3662,6 @@
       "signal_bucket": "low",
       "published_at": "2026-11-28T08:00:00.000Z",
       "summary": "HC ropes in CBI as Rs 500 cr SBI loan to Fab City firm comes under lens The Times of India"
-    },
-    {
-      "title": "People question accountability as Rs 5.71-Cr Ramnagar Centre lies unused - Pioneer Edge",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcnpReVZHWmhhckYwUDRZUldud0VNR0N0RmxxMUpXc3lQcW1UbC16OEF3Wk5hUFdFY0l0TVJiZjhsQjlSbl9wZGZJVTdVQ0l1bVNQR2dOdG50OC1aYl8xdjU4d29pOFZRZmJUWGN3Z0pwS0JWNU9UTi03TlMzdkZVRzE0RmJ6UXBGbWpnM3VsQTlEVzhJOXdNT2I1bXQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "People question accountability as Rs 5.71-Cr Ramnagar Centre lies unused",
-      "matched_queries": [
-        "AS/RS"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-11-28T08:00:00.000Z",
-      "summary": "People question accountability as Rs 5.71-Cr Ramnagar Centre lies unused Pioneer Edge"
     },
     {
       "title": "How an army of rolling robots acts as Santa’s little helpers in Los Angeles - Los Angeles Times",
@@ -3691,20 +3708,6 @@
       "summary": "The Mobile Robot Company Marks Second Anniversary With DKK 840,000 Grant To Teach Warehouse Robots Human-Like Navigation The Journal News | lohud.com"
     },
     {
-      "title": "The Mobile Robot Company Marks Second Anniversary With DKK 840,000 Grant To Teach Warehouse Robots Human-Like Navigation - St. Cloud Times",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNejVjM2tzVC00X1lCcWs4WGdiSFJLbXBOdFAtVVpTVDFmT2lsQWVYQS1HWmVkbG5BRzd4UklHdUdrUFhTVk4yang2X2t0cndraXh3YVk5OHh6NUladXZTaTNGcTFJSzhHUkJYb0NEdXF4XzR1bzFyOGcwMHFYU0lDcXFUeFo5ZXR6LUdSbktQazNHRzVOMk5TMGVuT1I4Z182ODNpQzJWYUdzUC0xRzBxRGREZkJuSDNTcEo1dGNCaFU4aEczM0ptRGt3UWtFbjVVeVdCOEpaNmtHZE5uVXQ5dnY3cmM5bWFHeVJaTmtIQ1lqTEN0RTNZYUxqUFlqQ3Z0?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "The Mobile Robot Company",
-      "matched_queries": [
-        "warehouse robotics"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-11-27T10:30:06.000Z",
-      "summary": "The Mobile Robot Company Marks Second Anniversary With DKK 840,000 Grant To Teach Warehouse Robots Human-Like Navigation St. Cloud Times"
-    },
-    {
       "title": "GXO doubling down on robotics in 2027 - The Robot Report",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYSWh1TzQ3OGVJM1R6YWc4MDZadkw5QTUteWdQVDRWUlRBUDdIbDdnbHFpQUNGTEcxSFptdjRJdlMxZS1YUmdyaXJ5WHVYUl9PNXplSU9ZWTFMWktrLXl2SkQyT3UxbG00ZW1PNDlnYnBLTEJoelpvdA?oc=5",
       "source": "Google News (RSS Search)",
@@ -3734,20 +3737,6 @@
       "signal_bucket": "low",
       "published_at": "2026-11-27T08:00:00.000Z",
       "summary": "The Mobile Robot Company Marks Second Anniversary With DKK 840,000 Grant To Teach Warehouse Robots Human-Like Navigation The Providence Journal"
-    },
-    {
-      "title": "The Mobile Robot Company Marks Second Anniversary With DKK 840,000 Grant To Teach Warehouse Robots Human-Like Navigation - South Bend Tribune",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQM1FfcGUxZVpNMXh3TlZaMUNid2oxRUpud2dHS1JSRlRIRC1UZkN0US1TV1BNREtoOEZXazF1ZXdlV0k4aHdrZmtNM1FIZ2ZZZXNsakl3YnQ3aGVNbUotaGVCbTJtdHpvS2tvRkY5eW9WUlAxNXRRQmFKdGc2U3BlYjFLRmhmdldUcTIzMlNQOGM3bjZXRGRNenlzM2xOTE5VS3pVVXZiOUtPY19xa21kaDh0amdma09SVThVTFJUU21fZzY5eEtkdWNBSUE2cGpMUGpHWHIxZ1pGamh3aVZneUFaWHlDUnJiNmFCZktiVGJxZy1zcHdGejNQal9SMzhySFVjUTlBemZYcHBJ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "The Mobile Robot Company",
-      "matched_queries": [
-        "warehouse robotics"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-11-27T08:00:00.000Z",
-      "summary": "The Mobile Robot Company Marks Second Anniversary With DKK 840,000 Grant To Teach Warehouse Robots Human-Like Navigation South Bend Tribune"
     },
     {
       "title": "Cosmos Health Announces Facility Master Plan to Expand and Modernize Cana Laboratories’ EU-GMP Operations - Worcester Telegram",
@@ -3825,20 +3814,6 @@
       "signal_bucket": "low",
       "published_at": "2026-11-25T08:00:00.000Z",
       "summary": "Mexico's Warehouses Face Critical Expansion Decisions Mexico Business News"
-    },
-    {
-      "title": "Ahmedabad: No SMS alerts as Rs 10.6 lakh vanishes from Mansa’s farmer’s account - The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdV9uWm1QVmp2ck1yaFZaQVJWV2h1blNTMFlKZ3NUcUFHV1N5VkQ2SDRFTUxhWm1Kd016MkZodDJEVjZBb1pPRXZVSEp0YTNldzdSSGdMNFkzc3pzdWFKaG0zdWV5YmctT3JXVWRhYTJ3SHF5djNBM2w3dEhyQndFZXNiaXlTaXRaY09XVnp2SFlxMlBjbVJYalRtRE5jSWNqZVNtbnVOZVlVMF8xUC1rWXR3UlhSM09pRlcxVlBCUlczM2puM3UxeHVUa1laV2djc0ZTTGdYNkNwc05hRlgtY0V6bzNpREs50gHuAUFVX3lxTE9NdVVDaEsyR012TE1HRVBRb0ZxQzg3SS1Bb1V2RXZuYW9zOFMzUExiTE1fZUZ1cXRKR2hlTzY5OHdIRVhnWmlYN0Q3UTVyMUhicVdGTGMzd3N4b1VHVWpWNWNkTGZvaXNpVUl1ZmJ5UjhscUgtN2drWm1KVjhpVW9DbVFyd1RFUjdiY1hMNVRGU3hqTHJWdDU3SUtINFFPYnZaY3hwTkJ2dGpFVGZ0aXRFSDhqX0RJOThuWU91Y2JlWGRsUnlCVFFYYzZqWmpiRzlMSENCa1FBcHhpLW10aHBFZjdQSWFlZnRYajFmRlE?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Ahmedabad: No SMS alerts as Rs 10.6 lakh vanishes from Mansa’s farmer’s account",
-      "matched_queries": [
-        "AS/RS"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-11-25T08:00:00.000Z",
-      "summary": "Ahmedabad: No SMS alerts as Rs 10.6 lakh vanishes from Mansa’s farmer’s account The Times of India"
     },
     {
       "title": "Onward Robotics - yespress.io",
@@ -3930,20 +3905,6 @@
       "signal_bucket": "low",
       "published_at": "2026-11-23T08:00:00.000Z",
       "summary": "APL Apollo Tubes shares crash 22%, Tata Steel falls 8.5% as Rs 5,825-crore block deal follows acquisition... Moneycontrol.com"
-    },
-    {
-      "title": "​Fintech Cash Flows Tightened as Rs 2,196 Crore Incentive Payouts Remain Delayed - The 420.in",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdEZWYU1Xd0dIQlh3X3ZiVWQ5QW1uOXM2bi1kdTMwbVFCZ1cwY3pYN0dWNzRiamMyTTRTWFVyR1dqSmRQUUdSNEJLVWlsZ18yN3VLbHZqUEVRc2NzbC00aVpXNVQ0c2Z2VEtCSDZCSFJmOHV4OVhvTXpMMS1GSW1FTFNoS3d1Yk96M2otM3hhUTRObmp2bzdUUV9nRjBaZw?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "​Fintech Cash Flows Tightened as Rs 2,196 Crore Incentive Payouts Remain Delayed",
-      "matched_queries": [
-        "AS/RS"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-11-23T08:00:00.000Z",
-      "summary": "​Fintech Cash Flows Tightened as Rs 2,196 Crore Incentive Payouts Remain Delayed The 420.in"
     },
     {
       "title": "Warehouse market for AI-driven robotics to reach $11.86 billion in 2026 - Modern Materials Handling",
@@ -4085,20 +4046,6 @@
       "summary": "News | E-commerce fulfillment provider subleases space near its Chicago-area hub CoStar"
     },
     {
-      "title": "The Flexible Path To Lights-Out Retail Fulfillment - SupplyChainBrain",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNaDdrdTJUWG1oWTBqTTcxeG9sUmtUTFB1bjVQb3NKMVZhNWsxQ05kaDhxbDRSbHBWR0RGa1ZFbHowazFSRDBZbFpIUHhUZnI4V1lVVXFTOGxVSFRaVUgzMG03eHpUY2lnVkdmYXJHY2dZRkl6R0tLTHhNOXR5cS1Qc3hJR1IySGItMnNiZkt2bF8yVVhlbHNUYkNLN2IzT1BwbHA3ZEFIMmtZUC1GclFhRVg1dDRWZHpLaUFWVWFTdS11bW52dmZIcEF6dXN6bl8tcEg5OU13b2U?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "The Flexible Path To Lights-Out Retail Fulfillment",
-      "matched_queries": [
-        "warehouse robotics"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-11-19T23:50:05.000Z",
-      "summary": "The Flexible Path To Lights-Out Retail Fulfillment SupplyChainBrain"
-    },
-    {
       "title": "Inside Symbotic’s automated warehouse: robotics, software and Rockwell integration - Putman Media",
       "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNNkQwMWhnLWExaGJna0dJMzdCUlBGRURETlVzM3FYLWRvNzdzNHBOZUFKdmtFb0FyeFBnVVhiRUpMdF9FVkNxQmh1WUJaeGZxcEg0UXdzblFrbkJhOVNidktpY29tOVZuYm00ZjNSOXdqeUhMQ1BMMWVHNnhWUzNja3FpRl9kRV8yWlJHYld1WlBrNUNnb2pLMjdqdDdVQmxvVFUxSHh0SFBKU1NGMFNBeW53NVNfX2t2cHpWd0lHdnhFdWZ4QkkxYk0xbU00YUFUR1JVTlB0Uy1ZTlNDU01RaTJtb1F2WDBuUkxjampZY1ZTNEZvLTVGZ2wyaGVtTVc0ckRHS1k5QmxzYWQtQ1g1NFlMOU1Wc0Z2TFlDMXc5em1xUQ?oc=5",
       "source": "Google News (RSS Search)",
@@ -4207,20 +4154,6 @@
       "summary": "Urban Company shares rise 7% as Rs 2,500 crore QIP oversubscribed Moneycontrol.com"
     },
     {
-      "title": "Puri takes oath as RS member - MillenniumPost",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQX1JWelhmRjhNZnZEQ0JUanBGZUc1NG5ZZFJoMU5hR1Bka0xacjhpeEVzRlJvSUo4Z2F0UXVXUjRHcTZyMWFTN3M3aHF3NzNvZ3lfZklYV1BFMUJ1S1k2aVpKRllfRzVMRWREbmU2NEExZi1uVzktODlmMkvSAYIBQVVfeXFMTjI3SWk5RHgyRGJEQXo5NExzR3FTZUhOT0JYN2h2Z3U0TVFBMmhuZ2x3ei11SEF0OXd1VXY0ZlFjaTNrd3VpTGpYQ0lBblhQSlNhYWxERWlZcDY4bldCY1Y0VFd6anhfUlhlUnp5ZWlKa295cnROUjIyTG5FSk1sUFA0QQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Puri takes oath as RS member",
-      "matched_queries": [
-        "AS/RS"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-11-17T19:02:11.000Z",
-      "summary": "Puri takes oath as RS member MillenniumPost"
-    },
-    {
       "title": "News Spending on warehouse automation rises – but does it pay? - The Loadstar",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTTJBN19hXzZheXNaaFh6Y0hTekFMYk1zMzJESG1FaFhYTmgzeXp6bUtyYlRlWlQzNUVqWWVQSWlHZ0ktcFdCV3g3LU1Pa3FLRXFpRzNhQ1ZWbTJrZUxlOTA5ZXJ0aGVMcEtqVFlwQ1p3YzRXT01KRDhzN0owTkVpQTBqTWo0dw?oc=5",
       "source": "Google News (RSS Search)",
@@ -4249,20 +4182,6 @@
       "signal_bucket": "low",
       "published_at": "2026-11-17T08:00:00.000Z",
       "summary": "Texas jewelry giant Kendra Scott is expanding again. What we know. MySA"
-    },
-    {
-      "title": "Urban Company shares in focus as Rs 2,500 crore QIP under progress - Business Today",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbXItbEFrZjFXYlBtak1qcXl0LVZ2OUttZHY5Zko2X1hiYjdBWmdodFVfWjRWQ3ZvUUFVYWFncEVmYXZWeW9ha1VRVTYxMHVMWWJzLVNVY2l1WTFkVDlXd2ZfRUs3cTI0M1VaaFR0V3BhTjloWjNVMHl4OVhycG5oRnVneEtiRXg4RC1OZjBPS1QwX05IM2JHM2hNQlQ4OS1Kb3ZHY2tESU5lOHFBV3ZfOXJVM0xJZXNsYkl2TWNUSDhDNmhCeDExRm1R?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Urban Company shares in focus as Rs 2,500 crore QIP under progress",
-      "matched_queries": [
-        "AS/RS"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-11-17T08:00:00.000Z",
-      "summary": "Urban Company shares in focus as Rs 2,500 crore QIP under progress Business Today"
     },
     {
       "title": "Hardeep Puri takes oath as RS member from MP - Awaz The Voice",
@@ -4391,20 +4310,6 @@
       "summary": "Why Intelligent Supply Chain Execution is the Next Frontier in Warehouse Automation Supply & Demand Chain Executive"
     },
     {
-      "title": "PGTI 2026: Assam set for a golfing bonanza as Rs 1 crore Digboi Masters returns - Cityairnews",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcW1yRjNzRU9CUXN4dXhSWmxndm9FNndRb1F3TEdwdGlzS0JQbDAxaUZHdkVseG9oVkJlWEl0cDRrMEdyYU95ckYtR2JLX2Fwczh1NWR6U3JFMDExZVplaGVOSnpBWExma0ZEeF9SemZGOVlsRkhibzU5MDJubXVQZW1hbHdIaU5iWUpzSWh2UWh4VnNiX25vaDJUWGtObW5sWTY2akdSMFdLRm9jWjU2SVFhWks?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "PGTI 2026: Assam set for a golfing bonanza as Rs 1 crore Digboi Masters returns",
-      "matched_queries": [
-        "AS/RS"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-11-14T08:00:00.000Z",
-      "summary": "PGTI 2026: Assam set for a golfing bonanza as Rs 1 crore Digboi Masters returns Cityairnews"
-    },
-    {
       "title": "Rapyuta Robots taps Numina as first U.S. integrator for goods-to-person AS/RS platform - Modern Materials Handling",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb1VYb3ZubzJJczR4ZTgwbDluT2xhN05FOE5ZeGF2NVR5R2s4dlpqYUE4MkxTa2JZUkFuZzBrNFkzMk1tZDVVOU4wRm1CNEhYcERCbEZ2MFN4MUdoSGN4VWIzNFNqRjhVSmoyM3BxazEzV2wyZDVTVDZoV2ltLVpLbzBVekFuRExFdzdsVTdXNFdIbGttVGcxbDBzc21jZ3Jzd3BMdUlGVUd6RUsycGFBTjN3?oc=5",
       "source": "Google News (RSS Search)",
@@ -4481,23 +4386,6 @@
       "signal_bucket": "medium",
       "published_at": "2026-11-12T08:00:00.000Z",
       "summary": "Why Warehouse Automation ROI Can Fail Before the Robot Starts Working Logistics Viewpoints"
-    },
-    {
-      "title": "Symbotic CTO James Kuffner sees strong prospects for warehouse automation - The Robot Report",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaHVCVDlyN0JST1piY0xkWGlIM0RjblZvcDgweXo5Q0dhVVZXRWtFaThEUWtZb1V5dnpEQk5XQm5MbWtfaGVyS2J1WS1OcndRYlBqNXZnTHJsSWdVclBWWTIwenVvekx1bDZGaS11Nkh2WS1vcWpyODlMbmhRWk5yNlVHd0UzN1E3c0d1bDVwRjg0QTZNc05kU1dlc0EtUFpaUk9WS19tZzU?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Symbotic CTO James Kuffner sees strong prospects for warehouse automation",
-      "matched_queries": [
-        "warehouse automation",
-        "automated warehouse"
-      ],
-      "tags": [
-        "signal"
-      ],
-      "signal_score": 3,
-      "signal_bucket": "medium",
-      "published_at": "2026-11-12T08:00:00.000Z",
-      "summary": "Symbotic CTO James Kuffner sees strong prospects for warehouse automation The Robot Report"
     },
     {
       "title": "Balancing Brick-and-Mortar Expansion and Omnichannel Fulfillment - Mexico Business News",
@@ -4845,6 +4733,22 @@
       "signal_bucket": "medium",
       "published_at": "2026-11-07T08:00:00.000Z",
       "summary": "Warehouse Automation vs Intelligence: Close the Gap Supply & Demand Chain Executive"
+    },
+    {
+      "title": "November 2026 Issue: AI, Warehouse Automation and the Future of Logistics - Logistics Business",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE00anFUZmJ2VU5Yc19BUnZPNU0wNlFOMWE3YWprcVJHRnhpNFhOUFZBblFGcUx6WWdteFgzeV9ET1JCb3d1dGpWNkFqVDRwYmx4ZG5VbE42NGdWSFFPMjJZcHJhbEdsdDM2bHA3MkhjeG9KNzMtTUlV?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "November 2026 Issue: AI, Warehouse Automation and the Future of Logistics",
+      "matched_queries": [
+        "warehouse automation"
+      ],
+      "tags": [
+        "signal"
+      ],
+      "signal_score": 3,
+      "signal_bucket": "medium",
+      "published_at": "2026-11-06T08:00:00.000Z",
+      "summary": "November 2026 Issue: AI, Warehouse Automation and the Future of Logistics Logistics Business"
     },
     {
       "title": "en-trega Opens New Monterrey Distribution Center - MEXICONOW",
@@ -5296,20 +5200,6 @@
       "summary": "A Major E-Commerce Company Is Investing $1.3 Billion in Georgia, With 1,000 Jobs Expected Whatnow"
     },
     {
-      "title": "PNB assures customers as Rs 11.24 crore alleged fraud surfaces in Greater Noida - The New Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX3FBQ1NydHg0dFM0REtXV3lYM21qRHlKcmpRSmpoZ2Y2QXBGTnp5ZXUxQXRfakdvR2lYVm1nTlcwaXowaHpZTm9CazZjWDd6a25EWjVwekU3QV9mb1AybWhTOGhPaXlIRU42bDNyaEdMUHI4Q1dlWWplb1BJVXd1b29xNGZsMDNwbmdTSUl6OUU4UUkyZFNXV25zQ3J0Qlg3eExrWlZiX0NTRGNQMnVvYlBWbnRRcmNobnhRcThuVDZkOENkbENyVVNDOGnSAdoBQVVfeXFMT1BhUThrY29nZUhwX3FpT1U2RzQxVG5UUmxwR0psQk4xNlVwLXZMYzZMM2lZQ0tPRXhkLXpLRUhzRFlMSzM0MGVNZW1XWU1xMEtyWE1yQzRHMUg2RnEtbkhRb0RzbWdkWmVaZk8ybjF3aXM3aGxGYlg1VDhCYXB3aHRpTXE1SzFTR2llOVhBWkFZMmxibFZseWh3cndWaHNvYXFXTVhBSV8yaWcyR0FCWldCUUZIUVFTVkhncGtsYmZpUm0wN1ZMMWRiOFVjbEVOaVJMVzlnNlFlLUE?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "PNB assures customers as Rs 11.24 crore alleged fraud surfaces in Greater Noida",
-      "matched_queries": [
-        "AS/RS"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-29T07:00:00.000Z",
-      "summary": "PNB assures customers as Rs 11.24 crore alleged fraud surfaces in Greater Noida The New Indian Express"
-    },
-    {
       "title": "Intel and SAP demonstrate AI-driven warehouse robot integration - Engineering.com",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQemlCcFBwYXUwNUs1VDd2amZsMDhoQm1pMkV0THdMZHlJY3R2RU40ak5lamRzZTFONGFxLXB6clF3QmhSWFBpbUZ5V3dHRFIwNEdMWVhMNHozRXJqeWpPbTR4LVg0d1pHV0c2ZHhfMGhPZHNUYnc3cTZTalZ2QXdHdDlVeklKWlF4MXlLNURIUVZPUWxUUmpr?oc=5",
       "source": "Google News (RSS Search)",
@@ -5457,23 +5347,6 @@
       "signal_bucket": "low",
       "published_at": "2026-10-28T07:00:00.000Z",
       "summary": "Supply chain tech firm Korber buys stake in robot fleet management startup DC Velocity"
-    },
-    {
-      "title": "Distribution and Logistics: Walmart opens new distribution center in Dorchester County - South Carolina Department of Commerce",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWWV5ZzdiUzFKaEoxVlRfam5RR2hwanplOF9FZlRuT2FERU1oSklTb3dqMTRuYzdSYjJieFFGNUk5aEdrY1J5Mnh4YTlkSjE3VE52eHBLNzlMQWVpem9GaTJxb1V1WkRha0hZWk1IV1JqTjZRemNSRm5TWDlTNmdLXzZBTnBnR0pBM2RxeWJCUVJHbW5LMTBhUHllS3dNOFp5UTV3TWxqcTlfLVl5bEpIckl4NEJ6TDVHSnc?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Distribution and Logistics",
-      "matched_queries": [
-        "new distribution center"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-10-28T02:35:25.000Z",
-      "summary": "Distribution and Logistics: Walmart opens new distribution center in Dorchester County South Carolina Department of Commerce"
     },
     {
       "title": "Intel and SAP show physical AI and the autonomous warehouse in action - The Robot Report",
@@ -5823,20 +5696,6 @@
       "signal_bucket": "low",
       "published_at": "2026-10-21T07:00:00.000Z",
       "summary": "Arijit Singh sells tickets as high as Rs 12 lakh for India tour; Diljit Dosanjh’s capped at Rs 18K The Indian Express"
-    },
-    {
-      "title": "Jio Platforms IPO Creates History: 5 Records Broken As Rs 30,213-Crore Issue Gets Fastest Subscription - News18",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTFRCczBweWZ2cWF3RXN6NTQwb2ZZbjE3VUNlbUhxblN6elpIcUVVVzlrNHpabHlCeXRNNllieXZ6WFNCcldBWFFGRDZLc200U3g2cWdETklCanA2WExhdVQtcGdCYVFnb3VOamhhY1pZOTNFbENTT3hZQ0pVYzNNWEV3Mm1NdGZwZmFvaW5RM3FuUjYxMGhZTC0wa2NPU2loYWg5b1YtV1RmeXhPc3hBTzRQWHdDdUh0cHZNalJjaUxNekpoY2hSV1k1bUNnTFA2UDEyU2ZicVhMSl9leWhNZHRwLTVYUHRDN3lB0gHwAUFVX3lxTE9vZlhDZnZndWNSUDhSaFZfSGxGRzZyWmtEWl9nMWRCcF96U3laU2pTZU45VGwydEpjcjFqdEtiWmxqeTNmNzZtdTVqWURpZHFNNjVFUXFNa3pxTndMOWpBUTRkYVFCX2VPQ2dVRThpVmpYNHI1NUlaZTZKR0EybEtKZEd6MnRaT21IckktckdBZlQ4M1hiRzVuRFJycHROa2FFV0swMTU2ZlJWUU5qNjZScEhwbHdyZ0ZRbFFma1hwd3R4UGM2TFRRT21xRm0tVHNJaDFON0lWUFpRZXNmRjM5Y0xPU0NPaEZXSFdKaEpBeg?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Jio Platforms IPO Creates History",
-      "matched_queries": [
-        "AS/RS"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-21T07:00:00.000Z",
-      "summary": "Jio Platforms IPO Creates History: 5 Records Broken As Rs 30,213-Crore Issue Gets Fastest Subscription News18"
     },
     {
       "title": "Stord acquires e-commerce competitor AMS Fulfillment in large deal - Yahoo Finance",
@@ -6496,6 +6355,20 @@
       "signal_bucket": "low",
       "published_at": "2026-10-09T07:00:00.000Z",
       "summary": "Physical AI in warehousing: closing the loop between perception, reasoning, and action Kearney"
+    },
+    {
+      "title": "Ultra Raises $62M for Warehouse Robots-as-a-Service Fleet - AI Weekly",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZjFQZndhc0FhUmVHaVVsN0JLck5ZVFVIcFNTakFDZUVSam9EMmlRa0tETF9QOUx6TFFrNU43UXQ1VW5UVGhqYkx3ZkQ3NWJlRzB6UVpmekpNYUdNbUNsSnh6enRfb1J2MWhRNGtFWUdTR1ZWMDNrYWJhSkI0b0x6VzZDd1VvaHhVMW84?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Ultra Raises $62M for Warehouse Robots-as-a-Service Fleet",
+      "matched_queries": [
+        "warehouse robotics"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-10-09T07:00:00.000Z",
+      "summary": "Ultra Raises $62M for Warehouse Robots-as-a-Service Fleet AI Weekly"
     },
     {
       "title": "Walmart activates automated e-commerce logistics center in California - FreightWaves",
@@ -7211,22 +7084,6 @@
       "summary": "AEO opens distribution center in Goodyear Your Valley"
     },
     {
-      "title": "Somanna Highlights AP Railway Expansion As Rs. 108-Cr Guntur ROB Gets Underway - Deccan Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY3VSUjJDel95QzJHOXhtckUtSjhEQzRZUjEyRnZYZ1ZPRkhaSkV1M2tVazVVczJDMm93cHR6NDRQclZlaDVEZzVlMVZrQXBCVUM5NW90UEU3Z0tCQTEtR1dZTjFqSXpPOWxOeFFpdXVIOFFSd0dCRDBScUhzMTZ6UHFjcUpWOGhnNjBUMlFpZFRGdjllZVE0LVZQeHRHbk1RbnBDRmQyaE5ldnhsRUppZGN3TkdEYmVMenpHazVmQUlrcUhJLUpXeHhzSWxfSmhoNFdFZ2d0VnZIVk1DUzBfQjNR0gHnAUFVX3lxTE5lZnpTdnJjYVVNdEVSVEhCV3E1cmVQVmI3akUtQ3JlOXBvLUMyVHRzTTZzU2d0OXB3VGhGc3pCRmVGYzJSUzMwTU01X251ekRaYXExY0lwa09aaE1Jak1SR250RGY3dkJ2QWNsOXJTb1BNNU1GUVB1Z3k2cWRZRXhzenRKNXZXeUZLRmtQak10b2xCMVRYd29nYUNZTGVaRUFrTGtTN0FibXlVUGxsUFE5STdVWlFGYTNqU19JVS05Mm5oOURWekJQTWZndkV3SlZIdU04d0h0M2RyRWJHYTZPdmVQdG95VQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Somanna Highlights AP Railway Expansion As Rs. 108-Cr Guntur ROB Gets Underway",
-      "matched_queries": [
-        "AS/RS"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-09-26T07:00:00.000Z",
-      "summary": "Somanna Highlights AP Railway Expansion As Rs. 108-Cr Guntur ROB Gets Underway Deccan Chronicle"
-    },
-    {
       "title": "Tractor Supply Opens New $200M Distribution Center in Idaho - Hardware Retailing",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdDJOMEJsWG1MMUROYmdfSTZ1eWg5LUtxUllzWktwaVZiTmY4eFpSUXh4VGt3NnpsbS12Y2lzR3pleTZSLU1ndkZkc3J4enBIMmdKQVlUbVFFMGNJNWF1SEpZajlQaUlDU2pjNHNJaUxVSzdOQnRXSG1sUzBIZW5TSFdTc3RQXzdZSjh0bFdweU41U00?oc=5",
       "source": "Google News (RSS Search)",
@@ -7253,20 +7110,6 @@
       "signal_bucket": "low",
       "published_at": "2026-09-24T07:00:00.000Z",
       "summary": "Tractor Supply to add 250 jobs with new Nampa facility Idaho Press"
-    },
-    {
-      "title": "FGI Industries Adds Houston Distribution Center to Expand U.S. Capacity - Distribution Strategy Group",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM2R4ajZLUVMzbVpNTnZxLW5BQXpxNFdBRU1MN3pWcDMwRXVoOGJKcklqcVh4M0wwalM3TG9rZWtlQmRpeGVLZWVBaUtWZENKYmZFWkpHeXFGVzBhRFltRFBjbHJaWHRFemYtUTdoMmk1ZmdfYTFrdjlrY1RCcU9IRTBiTy1URUh2NE1HVW50b3JfVW5oVHZFMzFhTWlyZ0IzcEU0TjNMV3o3VWMtR0QxVVBn?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "FGI Industries Adds Houston Distribution Center to Expand U.S. Capacity",
-      "matched_queries": [
-        "new distribution center"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-09-24T07:00:00.000Z",
-      "summary": "FGI Industries Adds Houston Distribution Center to Expand U.S. Capacity Distribution Strategy Group"
     },
     {
       "title": "Global Warehouse Robotics Market Size & Forecast to 2034 - Market Data Forecast",
@@ -7405,6 +7248,38 @@
       "signal_bucket": "low",
       "published_at": "2026-09-22T07:00:00.000Z",
       "summary": "E-Commerce Peak Season Fulfillment: A Prep Playbook DHL"
+    },
+    {
+      "title": "Daifuku discusses reshoring and warehouse automation - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONEdnT3lZSjB1cWlXbUpmanp3cDBQS2FYOFNSOS1jMkZ3ZHRRcjBaSV9yNm51c0RIRXhWNkJfZW43aHB2S2EtQzl2by1IRVZFWlhUZlRQZnkzbDd5Uk8wbVBXN0xYVXBJZkNlWXFrYW9BUFAxdC1hQVIzU1htMHNpYW9leUp6eDA?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Daifuku discusses reshoring and warehouse automation",
+      "matched_queries": [
+        "warehouse automation",
+        "automated warehouse",
+        "AS/RS"
+      ],
+      "tags": [
+        "signal"
+      ],
+      "signal_score": 3,
+      "signal_bucket": "medium",
+      "published_at": "2026-09-21T07:00:00.000Z",
+      "summary": "Daifuku discusses reshoring and warehouse automation The Robot Report"
+    },
+    {
+      "title": "ECMD, Inc. Announces New 135,000-Square-Foot Distribution Center in Ocala, Florida - Red Book Lumber Data",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSC1iMTBnRDBaLV9ZdUMtTXZOM2hncnhfOVJRelhvYWpaUTU3U1p6YUNPQ3p3MDdlcXBEYklxOS1nRC1hT2k1QlZvTWVLRWlZYmRKdzNWQjhYS1ExSkdVWHV2TkhFMFNCRVNRZXppUjJmV2tCb3VVckhlNnhpRU02Tk9SV0gwY0NOaWpNT2pheWNjaVpwREM5MG42cWlnXzZYX1ZwQzhwYmoyeUhvZk9feXF4ZW1QaXhwSzc5WjNVVV9MUQ?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "ECMD",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-09-21T07:00:00.000Z",
+      "summary": "ECMD, Inc. Announces New 135,000-Square-Foot Distribution Center in Ocala, Florida Red Book Lumber Data"
     },
     {
       "title": "Camco Chemical breaks ground on 130,000-square-foot NKY expansion - LINK nky",
@@ -7560,20 +7435,6 @@
       "signal_bucket": "low",
       "published_at": "2026-09-15T07:00:00.000Z",
       "summary": "Look inside Central Oregon’s first Amazon distribution hub Bend Bulletin"
-    },
-    {
-      "title": "UPI fees on merchant payments could generate as much as Rs 2,400 crore a month - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbG0yNGM1ekVCenpTN2hPMTM3NVFQZUhwckRoUXowRWJ6RWhka2w5R1hVU2hSX3l3UnRJeXl2MFV6OV94aVdkSy03RnJhRkpoYVNQWkVCLUJXYjJYOGxNTXdOeS1ZVGtZU1JFVHM3WEZzcGVPcjR0UV9WRVloUjlMUHhNczVTRnBxMXI0d3RNcG9DZlU2TEZOdkRiQ01NMUpsT1g0YzAxNlp0Y3lBaW1SVlE1MW5OZjkxcXNVQ1ZrdVhKOFRXa25oY1I2QWzSAdIBQVVfeXFMTnhycUpaalE2Yzl3TGJMYmNlN2lyODdWWDVpREVNSnYtUE9xUEh5d3dsVnYtTTRTT3NSNE9pdHFXTTRVRGNWMjJfVWRCbUlHRkhtVllUUXZvYk9XVWN0cUh2QWYtV01xNnRiNXhlTDBxVi10T2ducEtfTXJoYjl2RmszWGFIdU1tVExkb1hUS2l1ZVllM05wTFNGRTF1eXNOTlBqVDZGTW05QUluZ3EwazBvZGRQVXRyQnNVVlJ1OHF4Y0wwZG5CSTN2NTVEYnlvek5B?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "UPI fees on merchant payments could generate as much as Rs 2,400 crore a month",
-      "matched_queries": [
-        "AS/RS"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-09-15T07:00:00.000Z",
-      "summary": "UPI fees on merchant payments could generate as much as Rs 2,400 crore a month Moneycontrol.com"
     },
     {
       "title": "The New Golden Rules: 8 Must-Do Transportation Strategies for Ecommerce Brands - Inbound Logistics",
@@ -7915,20 +7776,6 @@
       "signal_bucket": "medium",
       "published_at": "2026-09-06T19:30:47.000Z",
       "summary": "Webcast: Robots at Work: What Warehouse Automation Reveals About the Next Investable Wave ETF Trends"
-    },
-    {
-      "title": "Uncle fulfils niece’s falcon wish as Rs 3 cr bid stuns Abu Dhabi - The Siasat Daily",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUEhMWGJoWGF2WmlOblFDY3ZKT1htTFpybEV2VFQ2eXBYeGFOdUdNb2xyN3pQalR2QlNHMlE3SE81RUVXQmE0TE9iTzhYOHJRVTlrcEpGa0VFZXhYY3QyUnMyTy1qTU9XMER6T21sV2NMYk8xNXlYM1BTZHpBTW1VMnN0R0ZaMjFUZHVPQUNIRjIxMm51VFFxVG5lWdIBoAFBVV95cUxNaHdBdGtYUU1VMklJYzg5Y0JlOGVTZ3B4eGVHTmN3eTBaLUZES2laSVJMMzYzM21waWlibk1OcHFYM0hkRE1ieF9iNkNhak5GSHlEUUVqMWdmZXQ2TFJfc28zLVhkS0pEd0ZYczh5ckw2UW1XZnFVeGt5cks3UjFDOGJuR3dCVjJMemZnWk0wWjdjd1JXYktyUEFSdDRNTW51?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Uncle fulfils niece’s falcon wish as Rs 3 cr bid stuns Abu Dhabi",
-      "matched_queries": [
-        "AS/RS"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-09-05T07:00:00.000Z",
-      "summary": "Uncle fulfils niece’s falcon wish as Rs 3 cr bid stuns Abu Dhabi The Siasat Daily"
     },
     {
       "title": "3 Things to Understand About China’s Warehouse Automation Market - Supply & Demand Chain Executive",
@@ -8583,22 +8430,6 @@
       "summary": "Continental breaks ground on automated warehouse Centralia Sentinel"
     },
     {
-      "title": "The Warehouse Automation Model Is Broken - Global Trade Magazine",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBvSFdzWWh3XzFRcjBoTUFTY3A4VDZVbGFCR09ITUhPa3B3U01Ja3drQXNPazhZUkVzNTlvQnUxUDJQUEk4WFNnS3VXMDVERDR0UllVVXdVX0Y1Q3BLUlQ5aXg4ZHJibGtHdC14VldwWlBxRGVoQWhLTnpVaVk?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "The Warehouse Automation Model Is Broken",
-      "matched_queries": [
-        "warehouse automation"
-      ],
-      "tags": [
-        "signal"
-      ],
-      "signal_score": 3,
-      "signal_bucket": "medium",
-      "published_at": "2026-08-20T07:00:00.000Z",
-      "summary": "The Warehouse Automation Model Is Broken Global Trade Magazine"
-    },
-    {
       "title": "Grainger Opens Oregon Distribution Hub - Industrial Distribution",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdTN6d0Z4eUQ3cjR2SlRhUE9GcjNGemdsZUV1QTYxc1RacTFoaHlKd24tSkVXcHFqRURnWThFazZwdkVrdzZENVhCa0FnTHNCRGt4VVdLb0Fnb3N0SWs2Sy1XSTZaU3NuZFFrdnpiSzgweUJBT2pqNWJyVGR5Wnk2NjUyRlBZS2NHZzdrS2VyUUtGNzBpMkdjSjZMU2ZCM0VwWS1YVTdHbjVDZHRt?oc=5",
       "source": "Google News (RSS Search)",
@@ -9087,20 +8918,6 @@
       "summary": "Great Plains Food Bank anticipates fall 2027 grand opening for new distribution center InForum"
     },
     {
-      "title": "Webinar to discuss safety and scaling robot fleets in the warehouse - The Robot Report",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNekhaXzRHVnB3Y0dOSTVGNmJLdXFQQmtLa1dQaE5QQWQtUURIdHpES3k5UmU3OVZaMTl3NFBfRWQ3bWtfS1d4WTBsUkJVUE96NTVpdzRxLUltMi0xMlJuVFFNTjhxSTJTQlhZTFd5Q1lYMnExTTkxU1FYZThBMjUtdmJtd1pHTGlNQlRUdDNLRlRDdw?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Webinar to discuss safety and scaling robot fleets in the warehouse",
-      "matched_queries": [
-        "warehouse robotics"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-08-11T07:00:00.000Z",
-      "summary": "Webinar to discuss safety and scaling robot fleets in the warehouse The Robot Report"
-    },
-    {
       "title": "Ashley Furniture Seeks Major Brandon Warehouse Expansion - TBBW",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUOU9SOFpON2RJNDZvc3pfZ0pMUzYxdjZlMWdscmNmWS10SDcwUmY1SlkwbGlYMDhqbERGVVh2N0FsYkZ6ZU92ZW9Nc0pjeUpBYVlMQlYxRWpSdnh1aUdDMWhuLU5nTUlkczduLWZiaDdfTFl3?oc=5",
       "source": "Google News (RSS Search)",
@@ -9530,22 +9347,6 @@
       "summary": "Dubuque firm plans $3 million expansion of Dyersville warehouse Radio Iowa"
     },
     {
-      "title": "Investment Firm Acquires Honeywell’s Warehouse Automation Business - Industrial Distribution",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLVZyNzhJMmtqRDFKandOLTlBbjhIT05sSUk1WUZrUGpmYzQzRUNqSnRFeUROc1NkWjlJem96QzJrdDZCU0ZjNzFrSm5FWlRSS1l5dHFwTjQ3OTFwMGR5OHhYekYyTjlnUVE0VjNXYWVOWUhnaUpSdDRoVnViVXctRGtnT3JCdS1YQVFLSXBSLWJXak5uZ2gtMVcwQzJQZ0FuS2RoWDBPZVdaSnVzYzhXcllmQnJESXR5a1I5cHd5RWo4UQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Investment Firm Acquires Honeywell’s Warehouse Automation Business",
-      "matched_queries": [
-        "warehouse automation"
-      ],
-      "tags": [
-        "signal"
-      ],
-      "signal_score": 3,
-      "signal_bucket": "medium",
-      "published_at": "2026-07-28T00:25:44.000Z",
-      "summary": "Investment Firm Acquires Honeywell’s Warehouse Automation Business Industrial Distribution"
-    },
-    {
       "title": "Wetour Robotics to Enter into Warehouse Robotics Cooperation Agreement; Management Estimates Full Contemplated Rollout Could Generate Approximately US$5.0 Million in Project-Level Gross Profit - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRGcxT3dQR2RSN0lELUN5aW1FeXJ1SWZWSVBkU0lXNzF4eE96QXc1VFB1UWQ3aGlLOUVOZDdIcGhPdkVtTmJaeDh0OXB2Z3h3NzNEZEZTRjFHdG9QSkQ3YmRPODd2MjFuemdYZm0wOVh1Z2puakZuc0o2YnBtdnNJWDJsZDVxYWhyWTJhelVGZFA3VWd5VXVqT0lCSndhMHR4d2xaemhyaw?oc=5",
       "source": "Google News (RSS Search)",
@@ -9638,6 +9439,22 @@
       "signal_bucket": "low",
       "published_at": "2026-07-22T07:00:00.000Z",
       "summary": "Zalando invests in Sereact, a warehouse robotics specialist FashionNetwork - The World's Fashion Business News"
+    },
+    {
+      "title": "South-Korea Automated Storage and Retrieval System Market Size, Share,Trends, Growth Analysis Report, 2030 - MarketsandMarkets",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbWcyem9qMlVtUmNYVUY3djJKZEJZRjhXc20xb1pVLVJ5TWZkSkRNM2JfcWNCaEZlT09MekpodV8xR1A0OTQ1Wm1HQjcyb1hwY2hOdzlqbThSM250OEtwTXhmSDB3NDVvbENXRWpqUlE2cURyVThUOG1rTktISEhjcVdraEl4QkFibWtaZkxOb2dUdFZYeDlrR1NFZ3VfMVFYYVJtcGd0M2lvcmhkY2twaFBR?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "South",
+      "matched_queries": [
+        "AS/RS"
+      ],
+      "tags": [
+        "asrs"
+      ],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-07-21T13:44:08.000Z",
+      "summary": "South-Korea Automated Storage and Retrieval System Market Size, Share,Trends, Growth Analysis Report, 2030 MarketsandMarkets"
     },
     {
       "title": "Why Warehouse Orchestration Is Becoming More Important Than Warehouse Automation - Logistics Viewpoints",
@@ -10085,6 +9902,20 @@
       "summary": "Nebraska-grown, nationally-known Scooter’s Coffee to add $40M local facility Nebraska Examiner"
     },
     {
+      "title": "Amazon’s latest complex rises outside of Amsterdam - Times Union",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZVBjZXJ3VmZORkg2dHFsQ285TTBzMkQybFpJbUpUM3NpTWlHZUphamFZdkYyZHY1elBKc2tKTkNwYkFXODNHZGtMaS0yUHRveHV6Nl83R2l1OTFDQmNQQmtIdjlRMDZwX2EwcU9mR0ZQWVk2Ymd0LWVSTXltNGxybkk5SkJBMll0U3pnaE0xV25fU1VQTUpqQmMweFdPVVVUdkF4UFJweUQ1c3c?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Amazon’s latest complex rises outside of Amsterdam",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-07-01T07:00:00.000Z",
+      "summary": "Amazon’s latest complex rises outside of Amsterdam Times Union"
+    },
+    {
       "title": "AI Drones Bring Real Time Intelligence to Warehouse Automation - Tech Briefs",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcUU5Uld1WnU4NEVUN2N5a0YySWdMeHdkNlJiM2x2a2lSUWp0d2VzbTR5UHljY1BGNS03bnlCNDFOdXdUaE84enBOczk0RXA1MHhFeWZGUE8tVFcyelNFSlpoUHFZM3FSSnhORmZDOHlhQ0E4T3FubmFIT3VUMUNLUXhISGZBUDg0THRUU2pGbElPSklsdnlRUE9tUTU3YWxaSkRvZ21CLTRsQjdVYmdFUG9TN2tTaTZpTmVMSHBn?oc=5",
       "source": "Google News (RSS Search)",
@@ -10129,6 +9960,20 @@
       "summary": "150 jobs expected with new Henry County distribution center WDBJ7"
     },
     {
+      "title": "Major connectivity boost as Rs 20-cr Markanda bowstring bridge opened to traffic in Sirmaur - The Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWFpBMVdHUnlfUm1KVXNUekVyTFlPdDlyTTZFZEpfRXF4dEpSWWllZDI2c0xzbjg2RVdmcHRjbmFpN1VZRmxMN2RHSFdqRmZST2pqdjFiZjhsejJ1UktFN3R2RlJfRnBVV2tkcExOY0JhM05fTlM3Q0djZDZneFJzakhxV3lNcHdWRUVkdFNtMlNTN0ZXVHdMbTQ2N3lKQWdkVzlaU3lndUF1bk81bVREOVlENGdkSF9GNHpVUWdHd3NPMUE0X2Z2ZnN2Nm01cU1n0gHUAUFVX3lxTE1MVEdKRENWMHNWdHNDcHZwNHJEeGJqVVloRmxLTC1YWjNCUTJ5TmlSM24tcDhDX2Y5RTdnN01jX3VMTzU2TW9GaGFQckRKLWJONUlqOXV4YWpoV2hFcWtWZkVLY2lmQlAwRHU5d1VQRWc2OE9WdDlsN3dmY0tMeE5Ob3BLOVM5dmRvV24xbVcxclF6NkxUX1ljLVBOTlN2M0luT0JWTGI5VDQ3RlJXYjJNa01EeXNCd3dEczR3LVdJVjVKTG1FYzY4OThkRUZ0NnUyMHYy?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Major",
+      "matched_queries": [
+        "AS/RS"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-06-26T07:00:00.000Z",
+      "summary": "Major connectivity boost as Rs 20-cr Markanda bowstring bridge opened to traffic in Sirmaur The Tribune"
+    },
+    {
       "title": "Modernizing a jewelry supply chain - DC Velocity",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PcVFVRm1heW9VU3FFbXFfMkltU0syTjBlblVMQldxaVJXSmJUZl9HSHVXMWttSUxBTVBRdE9pVElNc0t0alZWZXY1UDRVRlE5ZUhnTkx5eTl1SVM4ckJ5ZThIMVNoUHFqWmt5dTVOZXpnQzhiWXVxRzBqTjM?oc=5",
       "source": "Google News (RSS Search)",
@@ -10159,6 +10004,20 @@
       "summary": "AI Solves the SKU Problem That Stalled Warehouse Automation PYMNTS.com"
     },
     {
+      "title": "Watch: Meeting the Challenge of Cold Storage for a 3PL - SupplyChainBrain",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zOFhyUTQxeW1Fd0lEZ3E3OU1RLUxHM1RsS3gwdHhBTmtvaWpvZ3VPVnBMc1FESExPQlhFMDdLUlJGejhMeU95ZGVSR202OVNfX0xR?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Watch: Meeting the Challenge of Cold Storage for a 3PL",
+      "matched_queries": [
+        "AS/RS"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-06-22T07:00:00.000Z",
+      "summary": "Watch: Meeting the Challenge of Cold Storage for a 3PL SupplyChainBrain"
+    },
+    {
       "title": "Top Considerations of Robotic Use in Warehouse Agreements - Morgan Lewis",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeUc0WXVPNlhwdnlDdTR0ajJWN2tTcnFvYkQxcEpPSXdFalBsUDVzMlpIaEtXSXNHYmlQN0pmVy1GUDd6bm4ybmxfc1puX1lINHBCejZzMm9leVFrUkxqcThBSTNrNnNWRHV1OWkwZERSMWRFTkdIckFCeFRtY1RQbklWakIwTHZmN1FEamU1RHZELUJYWXpEWVNwcmJULTlQbXJCVTIyTVRIa0lxVU9BazBMOFJJS2xQa0FFTjRB?oc=5",
       "source": "Google News (RSS Search)",
@@ -10173,6 +10032,20 @@
       "signal_bucket": "low",
       "published_at": "2026-06-18T07:00:00.000Z",
       "summary": "Top Considerations of Robotic Use in Warehouse Agreements Morgan Lewis"
+    },
+    {
+      "title": "OPEX® Honored with SupplyTech Breakthrough’s 2026 ASRS Innovation of the Year Award for First-of-its-Kind Cold Storage Solution - Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQRGhRUFdmYVNPaUpwY1NsS0VxdF82Q2xEam1tQVh3c3otOW0xa19UNDBpaUJCM2NLaXZWN185OFhGTXFabXJ3ejZvV0FCSl9tUC1veWx0RVFnTDZMaV9PQUlOOURCSWxlNTNPZmxTY21YTWg0UE5IM2k3NkVnSzI5YVlMTy1zaHpWcHdNWE15VjU1WGhGb3ZWY0N5QjN6Tkt6OV9HWTBnd092cUtRNm1Qa2FVUGtFSF94TGR1NVNWT20zUTFSdTdaaUl4OHBNX0V1UmQ2dXZreTdtdUVMVWR0LWcyalBYWWNDWDBzczk3Ri1WTkU2a2xKUjlNZk5pYmkwejNLbXJabnRaS1pIYnlr?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "OPEX",
+      "matched_queries": [
+        "AS/RS"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-06-16T07:00:00.000Z",
+      "summary": "OPEX® Honored with SupplyTech Breakthrough’s 2026 ASRS Innovation of the Year Award for First-of-its-Kind Cold Storage Solution Business Wire"
     },
     {
       "title": "Who CVS Pharmacy is Working With for Warehouse Automation - Supply Chain Digital",
@@ -10296,6 +10169,20 @@
       "signal_bucket": "low",
       "published_at": "2026-04-28T07:00:00.000Z",
       "summary": "Flex and Teradyne expand partnership to scale physical AI The Robot Report"
+    },
+    {
+      "title": "Omaha’s new library features book robot that may be first of its kind - WOWT",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX044dmZ0ZndHS2dJV0FrOExpYl8xVEJhbjJ0WGZvR1pNSVZzU19sYjFSRTBOZkQ5TjlEbjZIUkxQWmxacjlici02VV9mMTZLN2hMNXNyUXdmb2FVclJWejhLSkZjaGg3SnpXOEk1X054VGd1ankyMnZ4T3FVR2FHYnZrYjh4ZGVEQkVFdWZvY3FLdnVOS2stWk1kcm9CS3PSAbMBQVVfeXFMTnFhU19IVEVXT0tuWVQ3WlRfVnIxN1RaRjVIZUtXcUJ2M3NYYmRVd1lDSEhVdW5IaFNsVEZzWk1ZUHozYmVFUWlCNmEwWTk5eWZqTHNiTFJMM3U1UFRKeTR2YnoyUG5GbUx4NVU1S0JsNTFENWFRdF8zRk5DNXhTdXE1QTM4YWJUZUdlalpGa0ZzN0hoNkE5NzhrVWJaMUJ5ZGREYTFOeG05ZEZGWG9NYUtWQXM?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Omaha’s new library features book robot that may be first of its kind",
+      "matched_queries": [
+        "AS/RS"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-04-24T07:00:00.000Z",
+      "summary": "Omaha’s new library features book robot that may be first of its kind WOWT"
     },
     {
       "title": "Zebra sells off its Fetch AMR division - DC Velocity",
@@ -10443,6 +10330,23 @@
       "summary": "Industrial Racking System Market to Reach US$ 34.5 Billion by 2033 Expands Amid Warehouse Modernization and Automation - Persistence Market Research Yahoo Finance"
     },
     {
+      "title": "Lightweight Aluminum Pallet for AS/RS From: New Age Industrial - Packaging World",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOHV0d0d6WmdLcHEzbHpramhDTm5IZFlZc01DSk9FckdHOVFrd1ROSFZORFVBdGNlWjFuV0hvZ0dOWjBaQkVqN3A1blM3dUtlVWxyajM4SVpYZ2ZUQm0tbC1MNUpPdWkyOEpGX2gzUHp4Rmg1ZzBQQlNJWE1weE5nM2tLLVpVVEktWnhhU3lfYVNMT0ZFMTBlYlNEc2NQTmU2bmlpaHpval9IX3c1ODFZTDdzaFVMX0FVRUdiaXdOajQ0NXlOZTU4?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Lightweight Aluminum Pallet for AS/RS From: New Age Industrial",
+      "matched_queries": [
+        "AS/RS"
+      ],
+      "tags": [
+        "asrs",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-03-31T07:00:00.000Z",
+      "summary": "Lightweight Aluminum Pallet for AS/RS From: New Age Industrial Packaging World"
+    },
+    {
       "title": "Applied Automation in the Warehouse Boosts Value Across Stakeholders - Prologis",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZHRLb2pPNW83RHR5dVZpQ201R19tbEpZUGJEMnpCelZreWIzczRBV0k0cGpJTnNmUGtSREJPTmVEZllqZWtXaXJJY19ud3dzdXNXTkc0VEIxMjJvRWZreHVXdzBqXzZfbUpQUHBqZjNHN1MtU2Fudi1ib2xVdUlfakkxbkpjd09TT1VvMC1kUzFjR0JoZVFfX1Axcmh6cVk2SHFGTWowOGlmdjRWZ3c?oc=5",
       "source": "Google News (RSS Search)",
@@ -10486,6 +10390,20 @@
       "signal_bucket": "medium",
       "published_at": "2026-03-25T07:00:00.000Z",
       "summary": "7 warehouse automation trends in 2026 The Supply Chain Xchange"
+    },
+    {
+      "title": "Optimizing space and speeding throughput - DC Velocity",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYmYzVTYwU0NkMEhTRDZjZnViNDZacko5azd1d3VIekVDOHpObmNnWUtZZTB3eERuUTdvdmUzZ21jaW9qb3ZXdThLZktuZXVzYmF1SDk0cHBsdzRJZEVZSms5MWNSVFlkd05zV1pEMVBzenI3bEI0SC1YWjBhMGdlZzFrUTFCTzVPU2ZOSnFR?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Optimizing space and speeding throughput",
+      "matched_queries": [
+        "AS/RS"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-03-25T07:00:00.000Z",
+      "summary": "Optimizing space and speeding throughput DC Velocity"
     },
     {
       "title": "US Taps Tetra Tech to Upgrade Global Military Supply Chain - The Defense Post",
@@ -10535,6 +10453,22 @@
       "signal_bucket": "low",
       "published_at": "2026-03-16T07:00:00.000Z",
       "summary": "Robotic Solutions for the Three D's Occupational Health & Safety"
+    },
+    {
+      "title": "Motion Control in Automated Storage & Retrieval Systems - Design News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeDUyVXVjQ21mOGRVOXY0U1hlM0FxSnBOTUhqNmtQZTlVUmVMMjRQMDBNbklXemVfcmpsbUsxakFvYklTSXF1Tkh2U3dFbXIwQS1DbkhrUl9XNnNuYUE1M3hDcGdZTl9QYnpGVWNCUkRlX182UU5MVmp1SDBLTzQ4S2xKeWZqOWtsRmdYMVFFTXRWXzNOTEM1cFY3WjlsTWExaUJJNmV2R2NPQQ?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Motion Control in Automated Storage & Retrieval Systems",
+      "matched_queries": [
+        "AS/RS"
+      ],
+      "tags": [
+        "asrs"
+      ],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-03-10T07:00:00.000Z",
+      "summary": "Motion Control in Automated Storage & Retrieval Systems Design News"
     },
     {
       "title": "Warehouse automation shifts from cost saver to necessity - ecommercenews.com.au",
@@ -10615,6 +10549,23 @@
       "summary": "C5MI Partners With DLA to Deploy Warehouse Management System ExecutiveGov"
     },
     {
+      "title": "Is your factory ready to deploy AS/RS for textiles to solve its FIFO challenges? - Textile Today",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTWZNb1dPMk91TTdpYTFyOWRhNGd2YWdyaGJ6QjR4WmhXaWNGb3MweVRPaVJpczF6VTBuZlJQOGJ2LVdGVVFQNWlaZDdqbHpVdkNkVEhiZXQ0N0JydkZsTTQ5akVsNVpOTmlCYlVaeGlfcXNlRzQxUXFvWVpFNVFpMTQ5MDM1U3dxWFVKSUg2ZWZoRDRvZkFhQ1JHQXZ2R2M1bjV5OTdqRlZvTnRwRzM4?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Is your factory ready to deploy AS/RS for textiles to solve its FIFO challenges?",
+      "matched_queries": [
+        "AS/RS"
+      ],
+      "tags": [
+        "asrs",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-02-15T08:00:00.000Z",
+      "summary": "Is your factory ready to deploy AS/RS for textiles to solve its FIFO challenges? Textile Today"
+    },
+    {
       "title": "Gartner: 40% of Large Warehouse Operations to Deploy Gamification by 2028 - National Association of Wholesaler-Distributors",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRkI3cjZXenVoQ2M1TVBDRkRrdTFKWHRsQXZYT3B4ZjVZT25kQXJFZklRempOOTBlZ2c1dWJBOEEtVlpPMkxCT2sxU0c5a2ZVNzA0QXZ5X05mZEVHNG9NZ05zWWdaZ21PbF9ibFhQcWQ1bmx2dDhLV1ptWTVjWnhaclJiNC1jYTJOdWZqa3BTb05FZExXeEJMTi1HMlJYMmJzZGtvMnFyZ2pTb25adlI4S0djcmFtZ2pMVmdOcl9Eal8?oc=5",
       "source": "Google News (RSS Search)",
@@ -10690,6 +10641,23 @@
       "summary": "Modernize your data warehouse by migrating Oracle Database to Amazon Redshift with Oracle GoldenGate Amazon Web Services (AWS)"
     },
     {
+      "title": "Mytra raises $120 million in Series C funding to advance its AS/RS solution - Modern Materials Handling",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYkxVeWdkbm1VQmtXdV9WVnFtSWZ4T1NYb2g3MHJOZUJJdFhKN2N2V3NNVXpCX0FmWVRTbmpjV0ZmOWJjRWRKcUFFQk9YNUFCOFVlNndqYzZlZFY4V3R0QVplVDVfSm5yQUlITGptQkhaRl9KcTE4UVNOQXhtemVmLVJZc1NGQXZfR3pMYUNRQ3BrdHY3Znh4VHNITkllUHFvMTBEYzdTcGU?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Mytra raises $120 million in Series C funding to advance its AS/RS solution",
+      "matched_queries": [
+        "AS/RS"
+      ],
+      "tags": [
+        "asrs",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-01-19T08:00:00.000Z",
+      "summary": "Mytra raises $120 million in Series C funding to advance its AS/RS solution Modern Materials Handling"
+    },
+    {
       "title": "Modernizing Logistics Operations with Oracle: AI Agents, Mobile, and Redwood UI Innovations - Oracle Blogs",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VY2NtMmNpSWJHdmh2cFl6SnMzeDBPS0VYNDBhSl9Rakt5Y3E2NlpsUFRScHNsVGxiRktCM2JsU3NmS04tRWxlR182bDBSVlBKcFQ4WlNaSkxPd2J6em1MVw?oc=5",
       "source": "Google News (RSS Search)",
@@ -10719,6 +10687,20 @@
       "signal_bucket": "low",
       "published_at": "2026-01-12T08:00:00.000Z",
       "summary": "Supermarket chain puts AMRs in the aisles DC Velocity"
+    },
+    {
+      "title": "ASRS And AASB S2 | Anthesis Global - Anthesis Group",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjaHluaXExcVpBQ2tSLXl1WWRtY1A2a29leXZ4eFlVdXZ4V0s1MGRnTUE3RDA2TThZRnlFenpXMTlBTEZaVnZEWGhneHlaN0ZNNkRXemVnQy1IMk9BTVNCWmZjRXlUQ1hOd180?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "ASRS And AASB S2 | Anthesis Global",
+      "matched_queries": [
+        "AS/RS"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-01-10T21:41:58.000Z",
+      "summary": "ASRS And AASB S2 | Anthesis Global Anthesis Group"
     },
     {
       "title": "Why Solving the Labor Shortage Takes More Than Hiring - Supply & Demand Chain Executive",
@@ -11488,20 +11470,6 @@
       "summary": "Geekplus opens innovation center in Atlanta facility DC Velocity"
     },
     {
-      "title": "JD Logistics Introduces “Zhilang” Intelligent Warehousing Solution at CeMAT Asia 2024 - JD Corporate Blog",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNODFIYnBjUWhnVWI3b1dYVGxkMXhvWkM5aWZjNDBoQzFSUFgtYzVnZTM1TWtDaEw4T0YtTnBpVzdzaWRSMEFlUks3dU9LcmRscE9DcktPbWVDRFJvOHFpT1RVQUw1eHdLNE5PTlZyOV9hcXZBOUhHV0xfMlVJMlhYZk1EUkRkVXd4ck9LNVZiSTE4aGJJT2swcC1UcUh5cFhtMFVxc3BYWU5nNk42XzF0MDlB?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "JD Logistics Introduces",
-      "matched_queries": [
-        "goods-to-person"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2024-11-05T08:00:00.000Z",
-      "summary": "JD Logistics Introduces “Zhilang” Intelligent Warehousing Solution at CeMAT Asia 2024 JD Corporate Blog"
-    },
-    {
       "title": "Global leader in mobile robot and smart logistics solutions deploys fleet of Goods-to-Person robots at Omega - Warrington Worldwide",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQX3gzS3ZmZ0JjZjBJcC1CQnJmVUlSU1Fqcks0T2YtZG1KQmdoMy1wR1JBRER5SDJzMUhQS0lLczFhVDNTTUFJMEJfeC1NdG90eGxraXlQLXB6Qi1zdkRGTnJVRjczXzZVOHlzYklrQlVmTFFFeGpkUEtlTTBiZjJQUjk0dFRmUmk4aldEZkZWZWY5cjRjYXFibDJLODdUbXl4VlBQOGZ5MFlQUkZsaXJXVVg3ZWVjNzRwUHhOSS13bTlnZTFUMDdNZ0s1NE82MFBiMUVTam5JU2w5VnhEYW1WMkw5M2NTSnlla3dVdU41Qnk?oc=5",
       "source": "Google News (RSS Search)",
@@ -11971,6 +11939,23 @@
       "summary": "Top 10 Autonomous Mobile Robots Companies | Transforming Technology Market.us Scoop"
     },
     {
+      "title": "Goods-to-Person AGV - mhlnews.com",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jeXFWcG5uX1NBN1JpaUM3azA5ekc0V1QzWE9vRE5HNnZPMkczYkJVZk1hTy1PVXBSa0lWZmg4ZFNfTlc4ZlotZndSNzJtZmhSdy1kaWNKSVZ3SnE2WWU3Nnllcko0YkVJbjc4ZGJnSER4NFloazJZZHQyeXVvZw?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Goods-to-Person AGV",
+      "matched_queries": [
+        "goods-to-person"
+      ],
+      "tags": [
+        "robotics",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2023-12-30T05:53:36.000Z",
+      "summary": "Goods-to-Person AGV mhlnews.com"
+    },
+    {
       "title": "Relax, Humanoid Robots Aren't Coming for Your Job Just yet - Business Insider",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa1ROZHdPdF9UejZiU29RXzJneGxIbktLUFRkWEVYY3lxWGx2OFM5WkNPS0hidUEwRVRpaW5pNXhVNHgzb0FwUmhmZm1uTXFXQjVoQ29HX0k3dE0xX2Fxd25YRHFDVXRELVl3dklTYTREX2lYODJfMHprZVdtbEhCUmpwYzlZdmVwdXlPZmlCWXZpZ2hDeU9sWUlB?oc=5",
       "source": "Google News (RSS Search)",
@@ -11997,6 +11982,20 @@
       "signal_bucket": "low",
       "published_at": "2023-11-06T08:00:00.000Z",
       "summary": "DLA’s Adarryl Roberts on leveraging automation to improve warehouse operations FedScoop"
+    },
+    {
+      "title": "Geek+ Introduces Tall Mobile Robot - Food Engineering Magazine",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVl9SQVFKWVlRUWltSHZYWmFEeHVzbkkxRlpISjVNZW9TdDRrTTJaVUI4R2tPVDBIZ3pqX0Q1c3prcGloOS1NamRhbG11V28xb2JLSllKZll5OEl5UUVpT29mdWZQMFV0b2g2X3NQaXBpbDgyZVd0Zi1GQVdzLU5qQ0hSWThWTVZfXzBlZA?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Geek+ Introduces Tall Mobile Robot",
+      "matched_queries": [
+        "goods-to-person"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2023-10-31T07:00:00.000Z",
+      "summary": "Geek+ Introduces Tall Mobile Robot Food Engineering Magazine"
     },
     {
       "title": "Eastern Distribution Center modernization to culminate in trifecta go live - Defense Logistics Agency (DLA) (.mil)",
@@ -12186,23 +12185,6 @@
       "signal_bucket": "low",
       "published_at": "2023-04-03T07:00:00.000Z",
       "summary": "The Pitch Deck That Landed Warehouse-Robotics Startup Exotec $335 Million Business Insider"
-    },
-    {
-      "title": "Swisslog introduces next-generation CarryPick goods-to-person solution - Modern Materials Handling",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXd4cFNkM094UVgtN2ZwbWd4X1lySmtYeWhFbGwyS3Y2QzdqTE9aTzFsd3pOVFFBVXpIV09aS2hEa0tBX3dGbUZPTHAzSkJtYlJJZHk1TElDbF9yRGRQSXFWWWlIaTdoQXBoZERLOG5VdnBlTUt2T0luV25WalBnbmQ1dnFXN2VBa2Zqb2JsU1FBNWxJaGdTR0gzYTBlRlk?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Swisslog introduces next-generation CarryPick goods-to-person solution",
-      "matched_queries": [
-        "goods-to-person"
-      ],
-      "tags": [
-        "robotics",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2023-03-22T07:00:00.000Z",
-      "summary": "Swisslog introduces next-generation CarryPick goods-to-person solution Modern Materials Handling"
     },
     {
       "title": "Vanderlande showcases goods-to-person picking solution - DC Velocity",
@@ -12419,7 +12401,7 @@
       "summary": "6 Steps to Modernizing Your Government Warehouse Operations Defense One"
     },
     {
-      "title": "Solar Panels Piling Up in Warehouses in Energy-Starved Europe - Bloomberg",
+      "title": "Solar Panels Piling Up in Warehouses in Energy-Starved Europe - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcmJhUkZvTFQ0M2o0Yi12dFY5aVZTeWZSend6MFhJejZCNkNMcUZKTTlJU2FIcUp0UU9wOW9sMDlyUXkza1pKd1FhQk5MRWRNSmp2R2FIcjgyREU5OUFVaW5iSEs2WkE3QW05RVF2d0EwQnZzaUtnQWNCMnRkZlkzYUNXZlJYblhlOFBSV1JGZ3VmRTdnQ29RUC1xUkR5alJSeGVpTlNZbXJqUmVCYVNzdGp3?oc=5",
       "source": "Google News (RSS Search)",
       "company_guess": "Solar Panels Piling Up in Warehouses in Energy-Starved Europe",
@@ -12430,7 +12412,7 @@
       "signal_score": 0,
       "signal_bucket": "low",
       "published_at": "2022-09-27T07:00:00.000Z",
-      "summary": "Solar Panels Piling Up in Warehouses in Energy-Starved Europe Bloomberg"
+      "summary": "Solar Panels Piling Up in Warehouses in Energy-Starved Europe Bloomberg.com"
     },
     {
       "title": "Warehouse jobs grow in the Hudson Valley, but will they be filled? - Times Herald-Record",
@@ -12884,23 +12866,6 @@
       "summary": "Goods-to-Person Solution Revolutionizes Picking Station Supply & Demand Chain Executive"
     },
     {
-      "title": "Amazon labor shortage hinders one-day delivery ambitions - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT2N3WjQxZWVlU09BdENQaVZzSldYSWY0QU93Q080Y3h2NlpXNlhFbnhsbHdKYkswY0ctY0otVWJ5U1RNcnVfaUlydDVPNTBWQTAtOEhqdU16OExCNDVacWxOX2xTWVpMLVpNUldCT3VGZlRkbTVpcDVmNTY0bmdJZ3hlVTROS3lWdEc4Nkxsc3JjS1JzNW1OM1UzNmJraE1MWURYQ2NlbHpFS244dFNiSEI5R0NjTHlO?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Amazon labor shortage hinders one-day delivery ambitions",
-      "matched_queries": [
-        "labor shortage warehouse"
-      ],
-      "tags": [
-        "labor",
-        "signal"
-      ],
-      "signal_score": 1,
-      "signal_bucket": "low",
-      "published_at": "2021-10-29T07:00:00.000Z",
-      "summary": "Amazon labor shortage hinders one-day delivery ambitions Reuters"
-    },
-    {
       "title": "Why the supply chain is in crisis, spurring an 'everything shortage' - Business Insider",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZ2ZuWnZyNzI5VXluLUJ2azU3TkxtVVVLZ0hOX0M4VlRjYVF1TWtnaXQ4TWt5X3VvT3VXcmtOWkpRMnNneFBWQ2trZG5WVFRNZDNZSjlGWEJObS1SWUNhcHVpc0pwNnB0ZHpXdEQ1OFdVYXp4WW8tUkpsVHJzSHd2bEZGbWx6Q1Nia3hRek80ckl1dHZ1NFBFekZhSUFRQQ?oc=5",
       "source": "Google News (RSS Search)",
@@ -12986,6 +12951,20 @@
       "signal_bucket": "low",
       "published_at": "2021-10-05T07:00:00.000Z",
       "summary": "Worker shortage hits new high-tech warehouse in Northamptonshire ITVX"
+    },
+    {
+      "title": "Dual Challenge: Combating The Shortage Of Labor Workers And Supply Chain Breakdown - NPR",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRlFZcDNtejZ6T3p4bDVEcWFPeENFcXp6MVI5OVRBNkxxaEcxbG10WHFuejEwRUxpdlhaVHFDc1VjTkFSdFFTY3l1c0NyYURQUmU1Sk9hWi16WlBVSUNQUHhXNVZMYzBmVTMxUFVTU2gwenlLSVM2UHN1V3VOV1M0N0g3UnhBMjUxRXpycGhfMlpISmNzQzBqc0FnTXdFV1pWUENOaVNKN0dMMTN4RV9BV1lVWEFBOTE2d01tdTZ1cw?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Dual Challenge",
+      "matched_queries": [
+        "labor shortage warehouse"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2021-09-28T07:00:00.000Z",
+      "summary": "Dual Challenge: Combating The Shortage Of Labor Workers And Supply Chain Breakdown NPR"
     },
     {
       "title": "12 notable warehouse-focused AMR acquisitions - The Robot Report",
@@ -13306,6 +13285,23 @@
       "summary": "Caja Robotics raises $12M for goods-to-person robots The Robot Report"
     },
     {
+      "title": "Agilox Launches New Omnidirectional Counterbalanced AMR - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQzdRcnFyS2owdXdQZ244YzkwY0k4NTZlYWlEWTFvSkxDbDhqTnJIbGNxdnZJUF8xa29RZnVmY2huRXE0a0t6U0lFbFJ5cW5DcTM1UGc4dThFdTdjLWJwLXNyaGJOUk0zTGFtRU5JTVhadmQ5Z0FsWnFYSHljaVJTUUs5QUhWYXg2WDllSnlEeHc?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Agilox Launches New Omnidirectional Counterbalanced AMR",
+      "matched_queries": [
+        "AMR warehouse"
+      ],
+      "tags": [
+        "robotics",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2020-09-08T07:00:00.000Z",
+      "summary": "Agilox Launches New Omnidirectional Counterbalanced AMR The Robot Report"
+    },
+    {
       "title": "Cloud data warehousing for DBAs - Google Cloud",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaDBZMTFxUFR5YTA5ZEJpUFpCZVVLOFdZd3pubUFvLWlDQW9CLVVua1YwVkV6eEViSXNVdDdwQUJMNGZaTEdaSTF0d1VlQTZnOFRNQXpuYkVnOWVmMDBDaVBjTkVRV3JBblhlUVV3cDlSYmJ2d0ZhYlA2UVRxME56RnowUG91eWJpWTNFdEhn?oc=5",
       "source": "Google News (RSS Search)",
@@ -13407,6 +13403,22 @@
       "signal_bucket": "low",
       "published_at": "2020-02-13T08:00:00.000Z",
       "summary": "Geek+ and Nike bring same-day delivery to Japan The STAT Trade Times"
+    },
+    {
+      "title": "Autonomous Mobile Robots in Warehouses: IDTechEx Asks What Justifies the Recent High Valuations - newswire.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUl9ZWUhDSG5oeWMwUHpjN2t0bno4cFJnQjFuRDZTbGZad0o1MVI2aEpSRmZQemZuU2p3eU4xZUZpZ2ZYYWpzcEN1QlYtWlZscWhPcHZxR2ZYcTZDR1d1WVJlRmF4U2FTN01xNTF4OTY3SXZwck1kZkpydDJMMHlDNzFkeVNQVG5jaEQ5SGUzY21PQlBWX1VXSXhtZVZFRVBxRm9SaUI3QlI5Zw?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Autonomous Mobile Robots in Warehouses",
+      "matched_queries": [
+        "goods-to-person"
+      ],
+      "tags": [
+        "robotics"
+      ],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2019-12-11T08:00:00.000Z",
+      "summary": "Autonomous Mobile Robots in Warehouses: IDTechEx Asks What Justifies the Recent High Valuations newswire.com"
     },
     {
       "title": "The Future of Warehouse Work: Technological Change in the U.S. Logistics Industry - UC Berkeley Labor Center",
