@@ -1,10 +1,77 @@
 {
-  "generated_at": "2026-12-20T01:02:36.113Z",
+  "generated_at": "2026-12-20T06:27:26.733Z",
   "mode": "google_news_rss_search",
   "query_count": 11,
-  "item_count": 891,
-  "errors": [],
+  "item_count": 796,
+  "errors": [
+    {
+      "query": "distribution center expansion",
+      "url": "https://news.google.com/rss/search?q=distribution%20center%20expansion&hl=en&gl=US&ceid=US:en",
+      "error": "Status code 429"
+    }
+  ],
   "items": [
+    {
+      "title": "Kardex provides bespoke storage system for WEG Electric - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ0pkcHpFM1BZNWtLUDl4dzMtRFJjVE5pZW4yd2VFc0dqSzB5N0lJQmNOdzV1eUQwOEtfSV9QamMwN2lsN2Nvai12UWVaT29Ea25IVmxQS3RWUmtiTUtsZjR0VmV3QS04WlZmV0VHT0FKaDVXVTVLWnd6ZXVUQmtldVQ2enU?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Kardex provides bespoke storage system for WEG Electric",
+      "matched_queries": [
+        "AS/RS"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-20T04:10:00.000Z",
+      "summary": "Kardex provides bespoke storage system for WEG Electric The Robot Report"
+    },
+    {
+      "title": "KNAPP to show AeroBot, discuss AI and service strategy at MODEX - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbDdnZ28yeWI2TFBKT0JNVFByM0tXcmF0V1h6NEdCOWlFUHNuWjZyV0J4bXZucWMyN0FDZlNsbW15SE5LcDNXRk9KWWQ3ZHVKb1ppN2pMNGMtcGQtWUk4TC1acEpoblVkYWxENEw3QXJ3c1VQWG85bTR0N1B5U0t3Ug?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "KNAPP to show AeroBot, discuss AI and service strategy at MODEX",
+      "matched_queries": [
+        "automated warehouse",
+        "warehouse robotics"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-20T02:51:32.000Z",
+      "summary": "KNAPP to show AeroBot, discuss AI and service strategy at MODEX The Robot Report"
+    },
+    {
+      "title": "How orchestration of humans and AMRs will modernize the warehouse - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOVdQZzNIS3cwN2VyS0RQLVd6N2JwV0sycVFqUW1haEJ4TDA4QkkwWk01aXVPdDEtazlRZ3Zsb2FXOVR1NHp5Ujg0VFUzNzFCSGhUZmxtNVE5V0tpczdqTWdwWXRpVlN1dFVqMEp6QUpyNjZRbU1JQ0VNN0dkcVllNnN1eFc?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "How orchestration of humans and AMRs will modernize the warehouse",
+      "matched_queries": [
+        "automated warehouse",
+        "warehouse modernization"
+      ],
+      "tags": [
+        "robotics",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-12-20T02:19:22.000Z",
+      "summary": "How orchestration of humans and AMRs will modernize the warehouse The Robot Report"
+    },
+    {
+      "title": "Design storage around real-world constraints, not ideal conditions - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON3l0djlIcFp0LUxPWWdldlo4UGUyUDQ2ZkpIV2VwTTZRVmdGUVBrMlZHNjRzc2o5am51RzNmOVRrc1l5M3R6cXQxaU1xQzhQenJJMFhNU3FDSzQ0UXJwVHdnZ1hFT2xSSHh4aHFiU1ZzOG9aMXlRZE95bndrVjBhanV2TG9QMUtUTi1UUmZleXNxaFB2b2FodmRLUW44Zw?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Design storage around real-world constraints, not ideal conditions",
+      "matched_queries": [
+        "automated warehouse"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-20T02:16:54.000Z",
+      "summary": "Design storage around real-world constraints, not ideal conditions The Robot Report"
+    },
     {
       "title": "Honeywell’s warehouse exit: the Intelligrated story - The Robot Report",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObXEyTHZYdXRydktKUzFfZU5FckxQNFF4dEhqZFF3WTRKV1pqc2dTeEphYW5vTVo1Um8wM25tQVJEeV9mUVN3N3dUeVhKQkRheEJfelliYnNFSm9HTGZ0RkcxVkQ2d2E5Y3psdHpnVHV2SXdnVnRCNF93S0t6YXEwVks0bw?oc=5",
@@ -93,22 +160,6 @@
       "signal_bucket": "low",
       "published_at": "2026-12-19T21:12:45.000Z",
       "summary": "AutoStore signs framework to supply Amazon with its technology The Robot Report"
-    },
-    {
-      "title": "BCMPA identifies onshoring, automation and resilience as manufacturing priorities for 2027 - Robotics & Automation News",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOemwyVHAzbkVYR3N3dzB0M3RITUUwckIwMEhmX0dGNDZSR05CTFo0NXd4SmdlTUdqb19HXzNpQ2RBNEE0eEptOVY3N1BMZ2dKTTF5YWJFNm5rU0JMTjRmMGRPSV9MTlMwU3d1bkVqUXhhWWR0ZjFYanZPR1JSM242TTFDZDhLdW56OWJweVpxV1Jha1k2Q2lHMXRIRVZoa0wzNGMxWGtEdFlBVXJkNTlwYkxVVHlGdE44Y1BMVnNVaHpRcWkzY0h5WkJ3Mk5qYWZWVHpmZU9oWk1yQUJhVElj?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "BCMPA",
-      "matched_queries": [
-        "automated warehouse"
-      ],
-      "tags": [
-        "robotics"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-12-19T21:03:05.000Z",
-      "summary": "BCMPA identifies onshoring, automation and resilience as manufacturing priorities for 2027 Robotics & Automation News"
     },
     {
       "title": "Roundtable: The New Era of Warehouse Automation - Logistics Management",
@@ -238,6 +289,23 @@
       "summary": "Brightpick launches Gridpicker for high-throughput fulfillment The Robot Report"
     },
     {
+      "title": "EPG to offer warehouse automation from Locus Robotics - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM3Z1VV9JV3Rtc1VsdGJPSzVxMW4zcDBuTzVPbV9LeVF2bk1FUmRpRGVMZTF2ZzNYdllxTmU5czd1QXFPRXp4NXhlckJKdzFqZ2gwMHZVWFB4Z1A2akc1elhzQ3N2czZKV0hwb3E3MU9MTXIxbVFSTDBkanpFbTdHUDlZem1qZTJPZ0NGdERR?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "EPG to offer warehouse automation from Locus Robotics",
+      "matched_queries": [
+        "automated warehouse"
+      ],
+      "tags": [
+        "robotics",
+        "signal"
+      ],
+      "signal_score": 3,
+      "signal_bucket": "medium",
+      "published_at": "2026-12-19T16:19:40.000Z",
+      "summary": "EPG to offer warehouse automation from Locus Robotics The Robot Report"
+    },
+    {
       "title": "PaloMAT AMR Automatic Pallet Stacker - The Robot Report",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XZlA2dHJfT0ZYZlRfY3FrZDBfMXJubGUwUDZtUkRYM1cyaC1pY0FMYXRoNUVEM2pXX3RlUVJ1VnFEZmdWRnR0RmdRVnVZNXprVHlSNkZ4ZVhuNUtGSHlZMWdRZUJLTUZwYWF5VE5yY0pmSGt0bElV?oc=5",
       "source": "Google News (RSS Search)",
@@ -273,10 +341,10 @@
       "summary": "Locus Robotics partners with Manhattan Associates The Robot Report"
     },
     {
-      "title": "BCCI, corporate accounts hit as Rs 92 crore stolen in Bank of Maharashtra cyber fraud - India Today",
+      "title": "BCCI, govt accounts hit as Rs 92 crore stolen in Bank of Maharashtra cyber fraud - India Today",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeUxfMXc4WWtheDJMc2t4VUZ2ajRYRWdrQ2xUSGhLZXNvQTRiVTNWTUhmUnczUWUzdlNpTGVqMVcwalVfTmJ3S1FKYlR3TjJzbmFLM0RrU0FxRjgtWWFqMXE0MnVhSk15bVlneWVPNzNWSEhzc1VfYW05VGZLdmxNbHJFZC1oNXdZd0c3VGhfSTFwMnQ0MEpNTVdLTFhyZ0pJeHE5M2IyR3BFXzBhUTh0cDlRc0d4N3FJZTVXeG1DcFE3Rms4WUNkQjVkcFBMTkVzVndEMV9B0gHbAUFVX3lxTFBkVjFyY0NETm9YSlQxTWd2NlBVMnl0cFdEcmVqdWEwRmlCZWU1b2d5RTlIQVJLNVdRbmh1MjVwcXN3SWl3OHdUYkw0UFNoU0E0SWF2dng4UjNYZTEwZDJwdjBQNGJhc3BKRlpPX1pjcXBQMTd6emoxZDlNY2tUNTBoQzBtQ0VqR1dyZDdqTkx5REs2TThxUWROY1JveVkyOWpFUEVYS1g5ODkxN1JxTkszVTRocEp3a2hhaUdqSTM1a1VGWWNfMUJMZEM5aVM1bUl4NkpNNVdfSzVnQQ?oc=5",
       "source": "Google News (RSS Search)",
-      "company_guess": "BCCI",
+      "company_guess": "BCCI, govt accounts hit as Rs 92 crore stolen in Bank of Maharashtra cyber fraud",
       "matched_queries": [
         "AS/RS"
       ],
@@ -284,7 +352,7 @@
       "signal_score": 0,
       "signal_bucket": "low",
       "published_at": "2026-12-19T13:55:25.000Z",
-      "summary": "BCCI, corporate accounts hit as Rs 92 crore stolen in Bank of Maharashtra cyber fraud India Today"
+      "summary": "BCCI, govt accounts hit as Rs 92 crore stolen in Bank of Maharashtra cyber fraud India Today"
     },
     {
       "title": "Samsung Galaxy S26 Ultra Price Drops Ahead of S27 Ultra Launch - TelecomTalk",
@@ -377,37 +445,6 @@
       "signal_bucket": "low",
       "published_at": "2026-12-19T10:13:20.000Z",
       "summary": "Takt raises Series A for warehouse data management platform The Robot Report"
-    },
-    {
-      "title": "AS Watson Group to bring Geek+ robots to Dutch fulfillment center - The Robot Report",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdk9xWFRYYzRZSjFhdGNlaXBfSHV1Z2xWWjJnaDdGWi1XUmVIeXJZMm1xbUJXQWdHbGVMaTJiU3VNRDF5elhfcU8yWUxwTkRHdDNaZTJmZmtVOWNmUnJ4cXotNk1QMnhUNzd5ODlUd0F2Vl9NWkd5SWljd1dLTC02eElUQzN3d3Z5NENxRk9adDMzY0dKYmJxaC1McFM?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "AS Watson Group to bring Geek+ robots to Dutch fulfillment center",
-      "matched_queries": [
-        "warehouse robotics"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-12-19T09:45:17.000Z",
-      "summary": "AS Watson Group to bring Geek+ robots to Dutch fulfillment center The Robot Report"
-    },
-    {
-      "title": "Ati Motors demonstrates Sherpa AMR advances at ProMat - The Robot Report",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV0FuRHNRNzltMzdVdUxKZElnbHN0TUZONDU4T096ZTc4TmtjamxwbGVLOHVzZUxyRTdRNWpFS2pVYzNLSHQyeVh1YURBYXFJQkM4dWxMbGN5dkZySTlqVmhpUHBtMVFIbXJMeGF3cTJzU29yV2JpaTBXaHhTcVNpaU94WnBOSm8zdnFKSkFR?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Ati Motors demonstrates Sherpa AMR advances at ProMat",
-      "matched_queries": [
-        "AMR warehouse"
-      ],
-      "tags": [
-        "robotics",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-12-19T08:44:00.000Z",
-      "summary": "Ati Motors demonstrates Sherpa AMR advances at ProMat The Robot Report"
     },
     {
       "title": "Dematic’s Multishuttle 2 earns Cradle to Cradle Bronze certification - The Robot Report",
@@ -504,6 +541,22 @@
       "summary": "Toyota combines Bastian, part of Vanderlande, viastore into Toyota Automated Logistics The Robot Report"
     },
     {
+      "title": "Plus One Robotics surpasses 1 billion successful picks - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdXhxVlU5NERIcmxOTlRNVHJDNzFBakJxVUhxT1B6cGFrMlc4c1QtZE9sUGJlSUk1RHRNWWkydFZsYmtzeHJuV2dxTjBKNFBCU2NIZnY4QXlOSnBtdy1mY3BVRGxLWE9wS2xoSGhZcFlrY1FJUGQ1cWMySlNIM09yLWZKaWVpVjQzQUpQdGltMA?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Plus One Robotics surpasses 1 billion successful picks",
+      "matched_queries": [
+        "warehouse robotics"
+      ],
+      "tags": [
+        "robotics"
+      ],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-19T01:15:33.000Z",
+      "summary": "Plus One Robotics surpasses 1 billion successful picks The Robot Report"
+    },
+    {
       "title": "Moffett Automation, SSI Schaefer partner to deliver free-roaming pallet shuttles - The Robot Report",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ1JNN3hHNHZzVzd0YklnbEhuVExnMkgyLWVqQ19jUWh1aUlkZlBUa09malFPMEtWUWc1d2p6MVoxSVZXQjFXQXBSNVpCOTA1cGZBOXBYbm9RUUtyQjRnRFZBaUJGSmw1WnlLeW5OU1h5RHVXWEdNZlB1eTlLUlozaDhmZ2FpNFhNOW1VWjFsRVlKODJGa25MbjVoSmZfdU1JeEE?oc=5",
       "source": "Google News (RSS Search)",
@@ -516,22 +569,8 @@
       ],
       "signal_score": 0,
       "signal_bucket": "low",
-      "published_at": "2026-12-19T00:36:48.000Z",
+      "published_at": "2026-12-19T00:36:49.000Z",
       "summary": "Moffett Automation, SSI Schaefer partner to deliver free-roaming pallet shuttles The Robot Report"
-    },
-    {
-      "title": "Design storage around real-world constraints, not ideal conditions - The Robot Report",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON3l0djlIcFp0LUxPWWdldlo4UGUyUDQ2ZkpIV2VwTTZRVmdGUVBrMlZHNjRzc2o5am51RzNmOVRrc1l5M3R6cXQxaU1xQzhQenJJMFhNU3FDSzQ0UXJwVHdnZ1hFT2xSSHh4aHFiU1ZzOG9aMXlRZE95bndrVjBhanV2TG9QMUtUTi1UUmZleXNxaFB2b2FodmRLUW44Zw?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Design storage around real-world constraints, not ideal conditions",
-      "matched_queries": [
-        "automated warehouse"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-12-19T00:30:34.000Z",
-      "summary": "Design storage around real-world constraints, not ideal conditions The Robot Report"
     },
     {
       "title": "WINIT partners with HAI Robotics to modernize UK e-commerce warehouses - The Robot Report",
@@ -565,7 +604,7 @@
       ],
       "signal_score": 0,
       "signal_bucket": "low",
-      "published_at": "2026-12-18T22:45:10.000Z",
+      "published_at": "2026-12-18T22:45:11.000Z",
       "summary": "Wetour Robotics works to scale Orchestra physical AI for warehouses The Robot Report"
     },
     {
@@ -603,7 +642,6 @@
       "company_guess": "Hai Robotics marks 10 years in warehouse automation",
       "matched_queries": [
         "warehouse automation",
-        "automated warehouse",
         "warehouse robotics"
       ],
       "tags": [
@@ -645,23 +683,6 @@
       "summary": "Shopify to Acquire 6 River Systems for $450M The Robot Report"
     },
     {
-      "title": "NūMove automates storage and palletizing for beverage distributor shipping 375,000 cases a week - Robotics & Automation News",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOS3BLTmg1eXJiWk9RbVlpT2Y4V0JpT3BOc0JoNEpJMS1rVlZwUlZIWElzclFNQ09BTE44MUlCN2pELUdKUUg0LW5JbVdtQ2Vjc3E0MnRRV1NBY19LVWROalBmV2pjMGh4UjhFWWpzVHY4NlQ3eDI5YXBjdkdkU2pYX0lFY1hGanZNWGIzUmJLbjdmc1cwMmJwb3lUZXZhVW5YbDZiblVSLUdnekV6RWN2bVptY1FEeTNjdUNidjYzMHVEbEg4LVRTZklsUGFOM3U4UFpFZnJYN21VTVd6eDQ0NEVydjVEUQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Move",
-      "matched_queries": [
-        "automated warehouse",
-        "warehouse robotics"
-      ],
-      "tags": [
-        "robotics"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-12-18T17:52:30.000Z",
-      "summary": "NūMove automates storage and palletizing for beverage distributor shipping 375,000 cases a week Robotics & Automation News"
-    },
-    {
       "title": "12 Robotics Companies in Dubai to Know - Built In",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13MEpfQlNGUWh2a1RKbnJONkVtRFctblFLVEU1ZzkxU0VvRF9NQ19NSG5hdm1uZTRxbHdtLXQ1SVlMWGh3UFhXXzFWRkRUd2JSQk95eXJxWnNSaGNObTVGUy13VDN2WlBo?oc=5",
       "source": "Google News (RSS Search)",
@@ -689,7 +710,7 @@
       "tags": [],
       "signal_score": 0,
       "signal_bucket": "low",
-      "published_at": "2026-12-18T16:11:46.000Z",
+      "published_at": "2026-12-18T16:11:47.000Z",
       "summary": "TGW Logistics partners with OPEX to optimize Infinite ASRS The Robot Report"
     },
     {
@@ -804,23 +825,6 @@
       "summary": "GreyOrange acquires Site Bionics for retail security digital twins The Robot Report"
     },
     {
-      "title": "Wakefern gets OK for massive warehouse expansion in Woodbridge - Central New Jersey News",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdzFFQUxOM001MHotS3hpc0JHemF6R2xLVExHbDZKRHFOZzB2bHRoNUdTMTVsejJrZHV5ak41aldoMHNkeWh3Y21jVE02cGFJeHhCdDRKQWVTYzFCZHh3a2cyZ0R0ZFQxM241VW95c25Od05jMlQwNm00UHVJbThKaWJsYnVSSWtrajltM3FpUEtuZTNvUzYtcGF6bDVQX01CUFZUTklHMGxMV21jS1hmaXR0cENCR3hEYjlsME1ubXlxcS00dTlITU52TEQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Wakefern gets OK for massive warehouse expansion in Woodbridge",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-12-18T09:50:00.000Z",
-      "summary": "Wakefern gets OK for massive warehouse expansion in Woodbridge Central New Jersey News"
-    },
-    {
       "title": "Five Predictions for Warehouse Robotics in 2027 - Logistics Business",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdHJrNExNV3Vta0p0Q1pvaHNkZ1luVWlocnhxLTI0TUdWZzRVQUxGT3N1cEJueUdxemJQeFl4bWZsRnNZY0FsdXdMbDUxd1MyWTNWb2lZdkJjZWltUHk5ZnpjUXhPUU5wU05uM2liSWZDS2liVk5qU252OFBXdVR4LUVrQUQ3UTI5QklmbC04TXZodS16MFgyTFF3TV9LTklQRUpwRF9tYks?oc=5",
       "source": "Google News (RSS Search)",
@@ -838,6 +842,23 @@
       "summary": "Five Predictions for Warehouse Robotics in 2027 Logistics Business"
     },
     {
+      "title": "Ati Motors demonstrates Sherpa AMR advances at ProMat - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV0FuRHNRNzltMzdVdUxKZElnbHN0TUZONDU4T096ZTc4TmtjamxwbGVLOHVzZUxyRTdRNWpFS2pVYzNLSHQyeVh1YURBYXFJQkM4dWxMbGN5dkZySTlqVmhpUHBtMVFIbXJMeGF3cTJzU29yV2JpaTBXaHhTcVNpaU94WnBOSm8zdnFKSkFR?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Ati Motors demonstrates Sherpa AMR advances at ProMat",
+      "matched_queries": [
+        "AMR warehouse"
+      ],
+      "tags": [
+        "robotics",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-12-18T09:00:38.000Z",
+      "summary": "Ati Motors demonstrates Sherpa AMR advances at ProMat The Robot Report"
+    },
+    {
       "title": "Duravant completes acquisition of Matthews Automation Solutions - The Robot Report",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYTNYeTFvN0R5UEtHcjRTb3Z2YmpLWWc4Q1NxRHJwc1hwRFdyb1pqNWkwS0pRREM5Z0RXekFHN2VQN2g0eEtRNWFLdUNMODM1OTM3YUlUd3FEdjhlMUU5WjZDZVJXemZ3U0tZS3A2b1VDamx1OWMwV1F1S090eUx2bDIycDNienFLWW9hbWVPTjFReVgyWjNV?oc=5",
       "source": "Google News (RSS Search)",
@@ -851,6 +872,20 @@
       "signal_bucket": "low",
       "published_at": "2026-12-18T08:51:18.000Z",
       "summary": "Duravant completes acquisition of Matthews Automation Solutions The Robot Report"
+    },
+    {
+      "title": "AS Watson Group to bring Geek+ robots to Dutch fulfillment center - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdk9xWFRYYzRZSjFhdGNlaXBfSHV1Z2xWWjJnaDdGWi1XUmVIeXJZMm1xbUJXQWdHbGVMaTJiU3VNRDF5elhfcU8yWUxwTkRHdDNaZTJmZmtVOWNmUnJ4cXotNk1QMnhUNzd5ODlUd0F2Vl9NWkd5SWljd1dLTC02eElUQzN3d3Z5NENxRk9adDMzY0dKYmJxaC1McFM?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "AS Watson Group to bring Geek+ robots to Dutch fulfillment center",
+      "matched_queries": [
+        "warehouse robotics"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-18T08:47:24.000Z",
+      "summary": "AS Watson Group to bring Geek+ robots to Dutch fulfillment center The Robot Report"
     },
     {
       "title": "Top 10 Automated Warehouse stories of May 2026 - The Robot Report",
@@ -899,20 +934,6 @@
       "signal_bucket": "medium",
       "published_at": "2026-12-18T06:30:01.000Z",
       "summary": "Amazon backs Filics $15.8M round for warehouse automation The Robot Report"
-    },
-    {
-      "title": "KNAPP to show AeroBot, discuss AI and service strategy at MODEX - The Robot Report",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbDdnZ28yeWI2TFBKT0JNVFByM0tXcmF0V1h6NEdCOWlFUHNuWjZyV0J4bXZucWMyN0FDZlNsbW15SE5LcDNXRk9KWWQ3ZHVKb1ppN2pMNGMtcGQtWUk4TC1acEpoblVkYWxENEw3QXJ3c1VQWG85bTR0N1B5U0t3Ug?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "KNAPP to show AeroBot, discuss AI and service strategy at MODEX",
-      "matched_queries": [
-        "automated warehouse"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-12-18T05:20:16.000Z",
-      "summary": "KNAPP to show AeroBot, discuss AI and service strategy at MODEX The Robot Report"
     },
     {
       "title": "China’s warehouse automation market: Risks, realities, and rewards - The Robot Report",
@@ -1004,20 +1025,6 @@
       "summary": "UPS to spend $120M on 400 Pickle truck unloading robots The Robot Report"
     },
     {
-      "title": "Warehouses got smart, but the yard outside did not - The Robot Report",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkhmUXdjOFRRS21vWEVqRFFjbXlNN2NxalNuV3A4cFlzTi1tblllMDN0Q19QXzdKZGM5MVZuUzQ4QWZkSEsyX20zMW9oYkdpLXAzZWNwem9rLTZiVUFPR1R2QVVadFFjUHlMTlhZSmk3NktoUm1hZzhrZ2pKMWUweFd6cw?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Warehouses got smart, but the yard outside did not",
-      "matched_queries": [
-        "automated warehouse"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-12-18T00:45:13.000Z",
-      "summary": "Warehouses got smart, but the yard outside did not The Robot Report"
-    },
-    {
       "title": "Comau and Automha present joint logistics automation portfolio - The Robot Report",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHJ5cWlvcFVBdlRQOUV4Y19sU3NyRXMzMUZwUndCTHNUVldrM05kM0YwMmJfcWV6NGUtYWJHNmRzU202NlQzSE9WLWxZQ0NNMTlxem1WaHllSzY2bE5ITkYxU3RDdk4xY1hnWjdSMlNENXhLUXNzUkpfTGpEYlZnT2luNFNPX0JLMTh5bWk5M1hfcVJGZk41cDRqZjg?oc=5",
       "source": "Google News (RSS Search)",
@@ -1074,20 +1081,6 @@
       "summary": "Lidl to unload containers with Stretch robots from Boston Dynamics in 2026 The Robot Report"
     },
     {
-      "title": "Kardex provides bespoke storage system for WEG Electric - The Robot Report",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ0pkcHpFM1BZNWtLUDl4dzMtRFJjVE5pZW4yd2VFc0dqSzB5N0lJQmNOdzV1eUQwOEtfSV9QamMwN2lsN2Nvai12UWVaT29Ea25IVmxQS3RWUmtiTUtsZjR0VmV3QS04WlZmV0VHT0FKaDVXVTVLWnd6ZXVUQmtldVQ2enU?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Kardex provides bespoke storage system for WEG Electric",
-      "matched_queries": [
-        "AS/RS"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-12-17T19:46:09.000Z",
-      "summary": "Kardex provides bespoke storage system for WEG Electric The Robot Report"
-    },
-    {
       "title": "Takealot deploys first Geek+ robots in South Africa - The Robot Report",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOVQ3TTd0dEc1VFJHejBqbjdoNUJBclc2aE8zVkRQTDZOOUVHMkNsOHZzR0pSQnQ0VXpSRTZJVlk1UTNpMkp2MWxVVEt1TTZJNWZwcGFXTS1uYi1LSHBZOUZKemZlYjhJZ0pnU1F6ekZpc0dYWXZlODFPa0dnMTFsUElpS1ZfRHVLbnc?oc=5",
       "source": "Google News (RSS Search)",
@@ -1120,57 +1113,14 @@
       "summary": "The overlooked first step in warehouse automation - How automated box opening can support safer, faster inbound logistics Robotics Tomorrow"
     },
     {
-      "title": "Slip Robotics Raises $60 Million to Expand Trailer-Loading Robots - WWD",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObVh2eEVDT255TnFlWDhxcUlxR0ExN1ZROGoxNXlKeklTcXd5Tk56SDdnbGhHTWc1b25oWlplN2taLUs4TUNScFFsWW4xUXhJZzFuX1JjVUpfRk5EUDFrTWR4QVhXZVM3U25iZkQwZE94ZWlNMHZacWZFUGItSzM5dlUyeW1KbU00X2cweHJpU0FHMFRGSm1sWVFkaWFfam4wNzRwZUsxb0RDYnhSR0hnb3VHZGtVLWRHVnNj?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Slip Robotics Raises $60 Million to Expand Trailer-Loading Robots",
-      "matched_queries": [
-        "warehouse robotics"
-      ],
-      "tags": [
-        "robotics"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-12-17T19:21:06.000Z",
-      "summary": "Slip Robotics Raises $60 Million to Expand Trailer-Loading Robots WWD"
-    },
-    {
-      "title": "Carolina Complete Health Partners with the Diaper Bank of North Carolina to Open New Distribution Hub in Raleigh - StreetInsider",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbmhHc05CUERkTzhKQ0xrUV9jWnB5dm5ESW5DdzFhZC1URVFRWnNoY0plX3RENEVTR25vOXhlUTFpeWc0czFBZkdTb1BxM1hpNXRVMm5fVUlsaTVhZmxCZHhsTC1ERnJKNFpQeEtmTzBfa2pHLUFMNkkyclh6ZHZDZnRESmpEb1gzVTFOSEhLMWNrcjZMQ2pUZS1SSjhBV082OVJfaE8xOEFJMmNVVHJVS2hhTDZKcFNzVHROU05vOWk2dTUtZUlBekpUaHBGdGQ5RlAwWXB4dXZXZFphSXdCVVlZdHVERWppXy1iY2Y5bXpyZUJYa1VUb2JGbw?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Carolina Complete Health Partners",
-      "matched_queries": [
-        "new distribution center"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-12-17T17:20:23.000Z",
-      "summary": "Carolina Complete Health Partners with the Diaper Bank of North Carolina to Open New Distribution Hub in Raleigh StreetInsider"
-    },
-    {
-      "title": "Carolina Complete Health Partners with the Diaper Bank of North Carolina to Open New Distribution Hub in Raleigh - StockTitan",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMUE4dm9qenA3RnBacEdHbnYyM1c0QnpCUlcwRGFBSjhTMUZKY01PUE9UNnF3Tkx3Y3pHNEF1aVRUT0huTUlyNzdvb05kSHEwbWc5MDRtX2l2Y0NEUjd0dDBsTGhqSHFCOHRtVDg4WUY3SzVneng1M1U4TkdTNFhLNDNQUFNjd2Y1bzJhR2M0MmR2RTFleWFvMVRJVmxfWGQ4REJjRWpfdHU1WjN6cjJXSE50Ul9meTN4?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Carolina Complete Health Partners",
-      "matched_queries": [
-        "new distribution center"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-12-17T17:18:00.000Z",
-      "summary": "Carolina Complete Health Partners with the Diaper Bank of North Carolina to Open New Distribution Hub in Raleigh StockTitan"
-    },
-    {
       "title": "Webinar to discuss advances in automated storage and retrieval - The Robot Report",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUDVGUmp6dndMWnpUcEUwSldiTDQzZTNsOG1fSk13dWRHWlE2cGpaQ2ZqLWkzYWFHVEpQZFdXaHpHbkJmdWxkNVZMb0lSb1JWRk1JUUtWYWNyN0NJeWpYQWNxNzJYRkljdk00Yl9tdWNEeC1ucUtZdU5zbXFLU29vd0UzR1JhZXlOT3Voag?oc=5",
       "source": "Google News (RSS Search)",
       "company_guess": "Webinar to discuss advances in automated storage and retrieval",
       "matched_queries": [
         "warehouse automation",
-        "automated warehouse"
+        "automated warehouse",
+        "warehouse robotics"
       ],
       "tags": [
         "asrs"
@@ -1179,20 +1129,6 @@
       "signal_bucket": "low",
       "published_at": "2026-12-17T15:42:42.000Z",
       "summary": "Webinar to discuss advances in automated storage and retrieval The Robot Report"
-    },
-    {
-      "title": "Rs 28 Crore for Pathirana Meets PSL’s Aggressive Overseas Push - Oherald",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYVNFbDhncXF0bkRqRDJCbGRrX3NvVndUY09zNXVzeE15M211d0xiem9vNFlwcTh1WFdDbTJVSC1paTFaNG9LODczcnVqMkN3aFItRmlLRkNMMVJ0bmV5LThqNmJsRVlJbjJmd0hPTHVUaGFvR0F1OHd6Uk1tVVRqWmhRbE5ueGtVTExTR0MxckN5elJVYXh1T2ZKelpCM1k?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Rs 28 Crore for Pathirana Meets PSL’s Aggressive Overseas Push",
-      "matched_queries": [
-        "AS/RS"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-12-17T15:31:26.000Z",
-      "summary": "Rs 28 Crore for Pathirana Meets PSL’s Aggressive Overseas Push Oherald"
     },
     {
       "title": "Tata Motors to Hike Car Prices by Up to Rs 35,000 from January 2027 - The CSR Journal",
@@ -1253,21 +1189,6 @@
       "signal_bucket": "low",
       "published_at": "2026-12-17T11:44:14.000Z",
       "summary": "Maxwell Street invests in Dallas e-commerce fulfillment provider Your Logistics PEI Private Equity"
-    },
-    {
-      "title": "DHL pilots adaptive robots that can handle multiple materials handling tasks - Modern Materials Handling",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPczZJWldlTW1TREE2bXpBLW9oTnpoQktvNHluNVB6dDZHUTVVSEY5blZEbTk0NExQNEU5QVF0bUJtQmNBSU5sNjB5THhnVzhrLWRzYnMzZGU5ZUliTllZbXRtVWtDanBLMm5hOTQ3eUhIUDFPcnltZk1CTi05SWdQeVUwTGwzZVZSVEViOHM3SVB4VUxmbEF2VlV6eHBUX0YzX0hpTjQ0aw?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "DHL pilots adaptive robots that can handle multiple materials handling tasks",
-      "matched_queries": [
-        "automated warehouse",
-        "warehouse robotics"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-12-17T11:00:15.000Z",
-      "summary": "DHL pilots adaptive robots that can handle multiple materials handling tasks Modern Materials Handling"
     },
     {
       "title": "Gartner: Geopolitical Risk Reshapes Warehouse Robotics - Supply Chain Digital",
@@ -1331,6 +1252,23 @@
       "signal_bucket": "low",
       "published_at": "2026-12-17T07:00:01.000Z",
       "summary": "Shirt wholesaler deposits Rs 73.19 lakh cash in bank account, gets income tax notice for Rs 1.38 crore une The Economic Times"
+    },
+    {
+      "title": "Agilox Launches New Omnidirectional Counterbalanced AMR - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQzdRcnFyS2owdXdQZ244YzkwY0k4NTZlYWlEWTFvSkxDbDhqTnJIbGNxdnZJUF8xa29RZnVmY2huRXE0a0t6U0lFbFJ5cW5DcTM1UGc4dThFdTdjLWJwLXNyaGJOUk0zTGFtRU5JTVhadmQ5Z0FsWnFYSHljaVJTUUs5QUhWYXg2WDllSnlEeHc?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Agilox Launches New Omnidirectional Counterbalanced AMR",
+      "matched_queries": [
+        "AMR warehouse"
+      ],
+      "tags": [
+        "robotics",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-12-17T06:46:40.000Z",
+      "summary": "Agilox Launches New Omnidirectional Counterbalanced AMR The Robot Report"
     },
     {
       "title": "Mytra moves into new HQ as ASRS demand drives growth - The Robot Report",
@@ -1563,36 +1501,6 @@
       "summary": "How GXO is Matching Warehouse Robots to Client Growth Supply Chain Digital"
     },
     {
-      "title": "Slip Robotics raises $60M to fill trailers without forklifts - FreightWaves",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZ2g3RmVaVFRjbHZraEtYTzFXbjVESnJZb01aZVFiRWZvbGJxbmd5WG0yYWs4aUw3VTVQVW94Z1pqRWU2WkxoRXNwNWJDSDRFT2lfTjRKRHlya2swMnYtaC1odU5EV1B2OEc3emo3UWMyNjhKZW1DNlBhUmUtSjk0QjBB?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Slip Robotics raises $60M to fill trailers without forklifts",
-      "matched_queries": [
-        "warehouse robotics"
-      ],
-      "tags": [
-        "robotics"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-12-16T12:30:00.000Z",
-      "summary": "Slip Robotics raises $60M to fill trailers without forklifts FreightWaves"
-    },
-    {
-      "title": "Amazon opens new Ocala facilities, adding more than 600 jobs - Ocala-News.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZHZna0lwZ2ZIeEdCTGxhR1dVVW04UnRaX3U5RGJyUlYxajlvdl9CZTB4UVd4TnE5bHUwSHZjRnZtN2FNQlFrenZQdkFaVWZsZUVhUmJlbkZsR2JidnljdWZhS1hMSmh1X2lkcS1uanU1YzNINEliR1ZMQUp1V0RwNW5NVFVJeVRhbnF1OFE2SU9UR2g2M3Z4WDR4NzQ1T0E?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Amazon opens new Ocala facilities, adding more than 600 jobs",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-12-16T12:07:48.000Z",
-      "summary": "Amazon opens new Ocala facilities, adding more than 600 jobs Ocala-News.com"
-    },
-    {
       "title": "The Warehouse Automation Reality Check: Why Technology Alone Doesn’t Deliver Performance - ARC Advisory",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYkt4STJnam9qalBHeWxzeFh0cDdlT3llbE5YQTMxc2lxWEh0Q3Q5ZnByZWdGY2xHajNlNDlLQjFsYmZnWWgyQWJfdlJhanUxeDgzc1NPRVhsV3pqVEd3Y3paaTV0VUg4UzB2S0J5dHl6R0Qzc2dzYy01VHdpbzcxSnBEcEQtVGFnOVBFajVobC1qb2wyb19uaC0yZlZKZ1AtTVFyMW1ZWVlUdVF0MHVn?oc=5",
       "source": "Google News (RSS Search)",
@@ -1631,7 +1539,6 @@
       "source": "Google News (RSS Search)",
       "company_guess": "Retailer expanding to S.C. opens Sumter distribution center",
       "matched_queries": [
-        "distribution center expansion",
         "new distribution center"
       ],
       "tags": [],
@@ -1729,6 +1636,22 @@
       "signal_bucket": "low",
       "published_at": "2026-12-16T04:46:01.000Z",
       "summary": "Latur farmer harassed, land grabbed as Rs 10 lakh debt balloons to Rs 1.5 crore; 4 booked ThePrint"
+    },
+    {
+      "title": "Warehouse automation can reduce physical strain but poses new safety risks - Wahoo Newspaper",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeHE1Z0o2bi1zLW1pQlpud0Y5UGJmajFxb3QtV3k1LWxwcHZXYy1FYXo4TUp1MEY2RjViN1FlQ2FhNGdUMXY3T1JYM2E4ekJTZFUwdTUySC0zQ3pob0p1N0p6RGhXM1V3cjFOYU02ejhmVkN6MFZFbTFTVF9jQ2Q0RW4wTEFBWW51dkZjLTNSbU1KTVFNYnM3aVFwN1J6cjIxdUtOdnlDZGJkQWJjVnRFMUExWTcwN1MydVE?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Warehouse automation can reduce physical strain but poses new safety risks",
+      "matched_queries": [
+        "automated warehouse"
+      ],
+      "tags": [
+        "signal"
+      ],
+      "signal_score": 3,
+      "signal_bucket": "medium",
+      "published_at": "2026-12-16T01:48:36.000Z",
+      "summary": "Warehouse automation can reduce physical strain but poses new safety risks Wahoo Newspaper"
     },
     {
       "title": "Warehouse automation can reduce physical strain but poses new safety risks - News Channel 3-12",
@@ -2136,22 +2059,6 @@
       "summary": "IFS WMS Selected for Automated Belgian Warehouse TradingView"
     },
     {
-      "title": "ODW Logistics Strengthens Leadership Team to Support Continued Growth and Expansion - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQb1NHQzBoWTE2SXVOa3FoSkZnTXpHMVBkcDY0SWpFSEZGazBubVAtZmF0VEJaYjkyVmFKMEg3OWpvTUNUQmpYdk1Td0l1UE83NTZJMVdDVzZIaFN3Y3RudHVycEpMMDdabUs3TDZkVDVoc3MxdzhwZXVjLWQ1T1pVbFRHOFNxX3JCSGdLaEd5SlpLalh5WTRjeFBXNXpqMWtGWDExRlBMLUc4Z3ljYjFJV3dKMkVMa2pLRTJadk9TSlJSeDM1MzB4VjVRcTRsZjdzTzd6VGJYXzlJbXctY2ZndHRlNzNaU2xBRGlLMERHZkhaVU1uSXc?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "ODW Logistics Strengthens Leadership",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-12-14T14:08:00.000Z",
-      "summary": "ODW Logistics Strengthens Leadership Team to Support Continued Growth and Expansion Business Insider"
-    },
-    {
       "title": "Can Walmart Sustain E-commerce Profit Gains as Delivery Scales Up? - Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNGt2cXFsOVByUUVfQ3E4d19TR0lBNjhxb29maF9iRjE3ajJ3QTJnZGZ4WFR1bnBUY0xGWmVJVVRqSF9kTEtiY3JCYmdYZi1nTU5sak9mVUFrNVFUNVZCWXgtYWtKbU5UOTJKOUJMVnVVQWtNTVNJTHpPV1ZLb0YxSlRibldBUVBjT196dDdlbFYxY0ZOclE?oc=5",
       "source": "Google News (RSS Search)",
@@ -2396,23 +2303,6 @@
       "summary": "Svatantra Microfin to retain women-focused lending strategy as Rs 2,115-crore IPO opens December 16 The New Indian Express"
     },
     {
-      "title": "Marvin Opens New Distribution Center in Dalton, GA - LBM Journal",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT3pYOTFnMzdiVTltX21DM1h4NFNwOWdtZUVwT2J5Z2lTTzdOWE1KdmFPX2ZqWkhTRXR3NUY1NmlhaGtKaVI5NG9oSlFVSUZxZzNSQjFrdmVHeDEwMndLNjRQUjQzeGRTeTNHLWZueGRKQWt5cUs4MlhuSnAwZnAxbkpKaWh3dHVsaUVXc3RqRUJSZmlraDd6eDRsdjZLZkM3QW5vaWEzdDV5b0JuclUwXzV2NllWdFpIU05yS3BhUndZNkNMR1hmd21hOA?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Marvin Opens New Distribution Center in Dalton, GA",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-12-11T22:42:06.000Z",
-      "summary": "Marvin Opens New Distribution Center in Dalton, GA LBM Journal"
-    },
-    {
       "title": "Marvin opens new distribution center in Dalton, Georgia - Woodworking Network",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbUlWc3E4WGhKRktlTC10aGZTSEFxTGJxa3FWM2VWTkxuOEVaSlVrV284Wm9vbjAxN1BUdzB3NWhPTFB1bFpWdkNfWlgtNDItMkZGWXNhVE1KczZFM0J6dGRqNnE0UWZRZTRjdmRkUkY0RXBGTWd6UHBBdE9hSnRZZy14dHgwc1dqakhGWElCYWpLalFmWVZ4aUVIak56VXl3NUZvNmV6OTVoUTJoT0NoLUdMc0Q2Ung2?oc=5",
       "source": "Google News (RSS Search)",
@@ -2495,23 +2385,6 @@
       "signal_bucket": "low",
       "published_at": "2026-12-10T23:59:26.000Z",
       "summary": "How Hai Robotics doubled its contracted robots in three months The Robot Report"
-    },
-    {
-      "title": "Sonwil Distribution completes $4.5M warehouse expansion in West Seneca - WGRZ",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPR0cydHE5OHNHemQySGJoZDdhRjFLWnpHdWdyWnZBZGk5cE5nX3FLYU1HczNBUk1VSXZWMWwzVks1a0Vac1Rrakw5OUd4X1h6azcyYXJjNnd4eW92ZGFwcjR2YU9GQk9DZG1OazNJTTFVNS1Zb1YxU0xPWHBaZXZOUzZfWlhoNU5YVjBHR0RZVGtCY2pFVnZwV2pZQWtEQUx4ZDJqV0hGbl9QdmxDZzBfV2ZZeU4xaHBaY1JIcHVROHdYdzhtSmdZaWNybnF6YmdJaW03bTFqblYxSjZoQ1JyaGZn?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Sonwil Distribution completes $4.5M warehouse expansion in West Seneca",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-12-10T08:00:00.000Z",
-      "summary": "Sonwil Distribution completes $4.5M warehouse expansion in West Seneca WGRZ"
     },
     {
       "title": "Traders question selective eviction drive by CCMC as RS Puram & Race Course areas remain untouched - The New Indian Express",
@@ -2991,6 +2864,23 @@
       "summary": "Bengaluru–Tumakuru transit gets in-principle nod as Rs 19,101.50 crore PPP Railway Supply"
     },
     {
+      "title": "Effective Warehouse Automation Requires Collaboration - Mexico Business News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdkd5dTlPQ0otc1VEbGxSMHJvbnVIdTF1NE9CaFU5aXZDM1NIQmlzeVkzbXZudy1iZ0NVZkZSNFF4XzB1YVN0TTRlTTV3RzFQNXhzSzVxdGJTcFdWd2FELWRjenkxQ0xCZl8yUXhRVS1KZHJJUDluWklFZWttVF9RLWZRSEJERmRKN2xKX1hhOGV4RGZ6TE5PeEE0bEY?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Effective Warehouse Automation Requires Collaboration",
+      "matched_queries": [
+        "warehouse automation",
+        "warehouse robotics"
+      ],
+      "tags": [
+        "signal"
+      ],
+      "signal_score": 3,
+      "signal_bucket": "medium",
+      "published_at": "2026-12-04T08:00:00.000Z",
+      "summary": "Effective Warehouse Automation Requires Collaboration Mexico Business News"
+    },
+    {
       "title": "PM targets Cong and SP as RS clears delimitation, women's quota; says 'we have done it' - Telegraph India",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWnE2UElzM2p3Y1BZckNDN0NmVHpaejREdmJlU2JDUnFYS2MzcWlnWEF3dmFRLWtOZHVMQlZ5RmoyaUpRYndzU0R2WVBlQi1vYVZBbXlvRTJBSVFYR0xEeDlLUDZEcnIxeFUxTlZpbVotWFd0dXRRQmVwdFlRbzZzYUljeE8yOEFVYjA4WlRucUJfZkV2WldwMmpsMGxxNmpFZ0VCdVc1ZGlvTDV4cjgwRU1fZVpQb0otb1c4c0xNVGNLT3FvaVNsMVhrVG9uT1dTY3fSAdcBQVVfeXFMTVdMcWJCczNhN19VWnVoYW91M3o4Xy1wdVp2Z3RabnE1V0h6ZnhVWW1ydlF3dWVxVHhVVGQxanZJUjRUS0Q0SHpvU0dic2pFb3dkeEVmRDMtaXptZG9UTVRlXzNRazBXOFhNcVJJdGhrd29jaHduYUc0QlJzREZaOE5ObFZkSjJzU0YyMG5paVpjS25IM09iRXRMNTRjMmVvUmRWN2xVY0pMRmRaekJLZlpjNEEyX2xQUWNUQWZrOTNVTWRMX3hyak9vbHZzbVdWMlpoZlJnRDQ?oc=5",
       "source": "Google News (RSS Search)",
@@ -3078,23 +2968,6 @@
       "signal_bucket": "low",
       "published_at": "2026-12-03T08:00:00.000Z",
       "summary": "Century Supply Chain Solutions Opens 40-Meter Automated High-Bay Warehouse at Ningbo-Zhoushan Port The Desert Sun"
-    },
-    {
-      "title": "Amazon plans to scrap NYC warehouse expansion over Mamdani’s delivery bill: sources - New York Post",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRkQ0dE8zVGpBeHdOemhhMzRQYWFOTnB0Y2FTZEdiM1RfWGNNWmxsNEp5anhKYmtqZkVoTkY1TnRmb2lDdmhuanRGMHVLRkk5dk8zOU5hME1sdjdvSkRMT2drZlYzWVJhWDZEWHpTeEljUzZtQmNvQXAyZjlaM19FYXFxMUtaME9kTnFJRXVEd3NlV04wRnVfUVIwV014UVR5YTlva2JiYVJDeXBLMjNCYTEtSFp5SlNDQ01fdkRR?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Amazon plans to scrap NYC warehouse expansion over Mamdani’s delivery bill",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-12-03T08:00:00.000Z",
-      "summary": "Amazon plans to scrap NYC warehouse expansion over Mamdani’s delivery bill: sources New York Post"
     },
     {
       "title": "Kol moves up premium housing ladder as Rs 4-cr-plus sales surge - The Times of India",
@@ -3199,55 +3072,6 @@
       "signal_bucket": "low",
       "published_at": "2026-12-02T08:00:00.000Z",
       "summary": "Ecommerce Fulfillment Software: Top Picks & Features (2026) Shopify"
-    },
-    {
-      "title": "Robertson Heating Supply Completes Major Ohio DC Expansion - National Association of Wholesaler-Distributors",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNazlBN2F6c3U1LVRITDRpdkF6WXItOWdBUGtuR0ItakdrRXh4YVgwVkFvR1ViYVpDcmpBLW4tbFpjN3JuMDhkYXM5TmVsTDFrSExIdnR0bHh0YWhVU2F2V3BMSzF3SjJBWnFIMVlFSDIyU0RLZnMwNUlGVk91cTZKdXVTVTJ4Z3dfV3F0M3Q4WlhSZw?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Robertson Heating Supply Completes Major Ohio DC Expansion",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-12-01T08:00:00.000Z",
-      "summary": "Robertson Heating Supply Completes Major Ohio DC Expansion National Association of Wholesaler-Distributors"
-    },
-    {
-      "title": "Robertson Heating Supply celebrates massive expansion in Alliance - Canton Repository",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOeG5adHpjcnJrUFZwOTZPSU9ub01XVllrdnJ1RVJaRWwtSGZ0aGdWZ3NXaG92YzRDZUhENTJjbEg1dlUzUEhqWVgwUTJhUi1rbkFubHhhbm5FWTdoTXJOTEQtRHdmOE5Ha2xyZWNTcWtsX3BSSGdPZ1dNYlEyWWYyeFNqU1h3TVNtYnFZYzNsMWJ4Z0VzanZRenROdWdUcFlKa3RMNVNDQ3dvTkxhNW5vWmlabzZEUm8xdFFFa1RQajNjVWQxWk5Ianl3?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Robertson Heating Supply celebrates massive expansion in Alliance",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-12-01T08:00:00.000Z",
-      "summary": "Robertson Heating Supply celebrates massive expansion in Alliance Canton Repository"
-    },
-    {
-      "title": "Robertson Heating Supply celebrates warehouse expansion in Alliance - Canton Repository",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUXFBbWZoRF9laWROOHBBaTB5dXNHNmZzazlGc2NIUmVIb0FCTDA3dGtrVVVyM0xELS1EOGNLSUNhVUFDaHZQeVlIVmFFNXRMZnhhd1lOSGVFM2ZxTjNlRWh3UUtldW94V1ROTldrZXNLSkJ0N0x5ZVlEZ28xT3VnTzItWGlrNWdwdHAxUndQb19qYmdtTjJJV1l0bkMyMWdld3ZqVG1zOVJ3X2Z0dHZEVkdkaw?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Robertson Heating Supply celebrates warehouse expansion in Alliance",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-12-01T08:00:00.000Z",
-      "summary": "Robertson Heating Supply celebrates warehouse expansion in Alliance Canton Repository"
     },
     {
       "title": "Walmart planning new distribution center in the Merrimack Valley - NBC Boston",
@@ -3451,22 +3275,6 @@
       "summary": "Ecommerce Order Management: Software & How it Works (2026) Shopify"
     },
     {
-      "title": "Ecommerce Enablement: Best Practices for 2026 - Shopify",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBiTk01b1VyZk1OazhkUkJrUEM1Tmp4NEFNNmJrNmd0Nkp1U3FQTnFfVzQ0Qkh5SW8xRHgtdGQxWC1tdkxKQ0d6aGxoSE5kaEtGdlhYMUtGRXJCVU8wZjlLdGFB?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Ecommerce Enablement: Best Practices for 2026",
-      "matched_queries": [
-        "e-commerce fulfillment"
-      ],
-      "tags": [
-        "ecommerce"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-12-01T08:00:00.000Z",
-      "summary": "Ecommerce Enablement: Best Practices for 2026 Shopify"
-    },
-    {
       "title": "Ecommerce Order Management: Software & How it Works (2026) - Shopify",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01aVNKMkpLQ3l6QldJR3czU1Q2VndxQ2xpZDlpVDhtSWJwUmdyMDlzRGtJU2l0R3dVcl9TNWNZYmFEdFVBMk4tV3Zvck9takFKN0FaOTlNbFg4VEFkT05HbXVXTXRYRTZHRWc?oc=5",
       "source": "Google News (RSS Search)",
@@ -3497,22 +3305,6 @@
       "signal_bucket": "low",
       "published_at": "2026-12-01T08:00:00.000Z",
       "summary": "Ecommerce Order Management: Software & How it Works (2026) Shopify"
-    },
-    {
-      "title": "50,000-square-foot expansion pitched for Caledonia industrial campus - The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTWtoaXBDcHdzeWlCS25jWVp5YlhOOUNfMlFkaVJUT2tFN0hTQlc1THRsWTdyZS1CaWFkaHZMaGpiemlQZzVXcFZCRDNzd2dBVmJkc3hKbFRwMzQydi1XbkV5VmVFU0x5aWxiSDdVNzAwckpKcnBCVVpKcDBFd2ZJWWlIaURwR1VrVXJXUlVOa21JbzRfTVdEMktpNFNVaWdjSzEzMTZaOA?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "50,000-square-foot expansion pitched for Caledonia industrial campus",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-11-30T20:54:00.000Z",
-      "summary": "50,000-square-foot expansion pitched for Caledonia industrial campus The Business Journals"
     },
     {
       "title": "Assam’s police modernisation push faces funding gaps as Rs 6.42 crore lies unspent - The Assam Tribune",
@@ -3685,6 +3477,22 @@
       "summary": "3PL in Ecommerce: How to Choose the Right Partner (2026) Shopify"
     },
     {
+      "title": "Warehouse Automation: Build on Trusted Data - Supply & Demand Chain Executive",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaUhuMWtRd1pOWS01OVloTHIwa1NONmd5UmFWMGFlQURDX0hscDhyM2EtaWFsN1NfeTJScjdPSEZ1NDNXeDE1S3hVVDJ0Q3RYMzNlQkx6dGh2cTItTnZFNEVIblhXX2pJSDkxTUxLRlY0MU1pLTJiNVoxV2RfbFpIdkwtZmE3NTB2bmFYZmg1RHBjNldGU3VLTW5PWmZSXzl3cGtGZG51aEpmOGdqc0tkRWJaamVHQQ?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Warehouse Automation: Build on Trusted Data",
+      "matched_queries": [
+        "warehouse automation"
+      ],
+      "tags": [
+        "signal"
+      ],
+      "signal_score": 3,
+      "signal_bucket": "medium",
+      "published_at": "2026-11-29T08:00:00.000Z",
+      "summary": "Warehouse Automation: Build on Trusted Data Supply & Demand Chain Executive"
+    },
+    {
       "title": "EBILTECH: China Top Intelligent Storage Solution Manufacturer| ASRS,Shuttle Robot&Warehouse Racking - WBOC TV",
       "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOdnRrUzU2OG94RWNCUGNRaHBYQnQxUGpfLWxRcnhYWWtuV2VUSGdKdTdxRXNjcW5nYVZLRnlvaFFYTVBRYTkzQWtnWV9IamY2TVdFOGpDUzBfTzhBeUZEanN4NDhULW92elVMeVdHd1B2S2ZFdTJMeHVaSGtLTlBNQ1hNSWJvblo5ZDVzaV9sOEdJbV9aSGRoNXZsRXRKTE1vSXRIYUpOZlRmZE1DZFFfcWhNR3Q3N09XbjRoZElNemtjZzZoT1ZEOHBRcE9hdzE2TWxCbzZ5U01sOHJSM1JGeVBpV2JHVXgtczdEYWZCaEctTEVfNmNpZGlsa19POERoOFdyY041UXJFZmV0aXh0MnFSZ3JVcXBjYmNKSm56NFpkRVBETWc?oc=5",
       "source": "Google News (RSS Search)",
@@ -3771,20 +3579,6 @@
       "summary": "WAPI wins FDI Insider Award for AI-driven fulfillment Ecommerce News - Europe"
     },
     {
-      "title": "The Mobile Robot Company Marks Second Anniversary With DKK 840,000 Grant To Teach Warehouse Robots Human-Like Navigation - The Journal News | lohud.com",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQc0RKcGNSclpfWGNoa2RHVmM5cGV1d1NqWW5GX0c3X05CbzloNmNsVC1ybFFCeS14V2lHMDlRTmZOMERKSUVhVEhoNTdITUZ2ZzhrbV9tRFpDcElmZkF4STJKcy11OG5HTTF1X0xWWjFLUlNPQW5XYUFkck45VUJFVTVEUHFCd085QlRQNEEyUENFX2ZXc3RqZWp4WHYxM2ZRRWdIU3ZKRk4ya0ktakgxQVQzb29NM1pxZktKWF81VTI4TW1Lc0JIY1p0MmdtbUx0RkJjdzRaZ2hxdWhGQ0JSUlRWWkZFa2ZXNHhqV3pMT09Mb2tibVRJT3kxUzdTZw?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "The Mobile Robot Company",
-      "matched_queries": [
-        "warehouse robotics"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-11-27T10:40:06.000Z",
-      "summary": "The Mobile Robot Company Marks Second Anniversary With DKK 840,000 Grant To Teach Warehouse Robots Human-Like Navigation The Journal News | lohud.com"
-    },
-    {
       "title": "GXO doubling down on robotics in 2027 - The Robot Report",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYSWh1TzQ3OGVJM1R6YWc4MDZadkw5QTUteWdQVDRWUlRBUDdIbDdnbHFpQUNGTEcxSFptdjRJdlMxZS1YUmdyaXJ5WHVYUl9PNXplSU9ZWTFMWktrLXl2SkQyT3UxbG00ZW1PNDlnYnBLTEJoelpvdA?oc=5",
       "source": "Google News (RSS Search)",
@@ -3800,6 +3594,20 @@
       "signal_bucket": "low",
       "published_at": "2026-11-27T08:00:00.000Z",
       "summary": "GXO doubling down on robotics in 2027 The Robot Report"
+    },
+    {
+      "title": "The Mobile Robot Company Marks Second Anniversary With DKK 840,000 Grant To Teach Warehouse Robots Human-Like Navigation - The Post-Crescent",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOMWVNVkJpeWhKTmpXRlVBWElNX1FZNHpTWXFaaTRVcUdpWTRiOFN4bTFIZnIzcEgwZldTRWQ3NE9NejBIaFRXckV6LUJpSlFiMm1OdjZyX19RZU5yeUx5QTRqWmo4UlFiTzE5bDRmOUtiZV9aVXpSclRzLThiQUhOZ3NnZTZaS1lVWmVlWnk3UkNUZ2txSXh4dDNBc3dzWkVWTFR0bU9BcGVmd3R4UW90bmloMnRjOGhybUdDRnhVaHBEWERiUDRNQ1Uya1FJY2FHUVBLaDJCN0lTOXhOeEpNZUc2dWlxQklwbGNsbzlxUXBzR2JvclNNWkc2bF90X2Z5dmhhWmxnWQ?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "The Mobile Robot Company",
+      "matched_queries": [
+        "warehouse robotics"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-11-27T08:00:00.000Z",
+      "summary": "The Mobile Robot Company Marks Second Anniversary With DKK 840,000 Grant To Teach Warehouse Robots Human-Like Navigation The Post-Crescent"
     },
     {
       "title": "Cosmos Health Announces Facility Master Plan to Expand and Modernize Cana Laboratories’ EU-GMP Operations - Worcester Telegram",
@@ -3863,22 +3671,6 @@
       "summary": "57% of Organizations Expect AI to Automate Warehouse Decisions by 2028 Supply & Demand Chain Executive"
     },
     {
-      "title": "Mexico's Warehouses Face Critical Expansion Decisions - Mexico Business News",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU3RZbjl4cFpZYVUxaTZFLW82TFBkZ0trdkx0UzdnN2wzaUNCNkdLQjJpeWYyUTJqeGZIbU1ySFZOT1RIbGhmSVV3SGZ3enZRVVcxanc4c0Z5RlNGRVV4SG93ZF94Qldualc2Z0xRcGk5LWY3QkZPRVFWT0s3RGllb0x2MkdMRWZaVGY2blo3bDVZcTNySmw5eVpGSQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Mexico's Warehouses Face Critical Expansion Decisions",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-11-25T08:00:00.000Z",
-      "summary": "Mexico's Warehouses Face Critical Expansion Decisions Mexico Business News"
-    },
-    {
       "title": "Ahmedabad: No SMS alerts as Rs 10.6 lakh vanishes from Mansa’s farmer’s account - The Times of India",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdV9uWm1QVmp2ck1yaFZaQVJWV2h1blNTMFlKZ3NUcUFHV1N5VkQ2SDRFTUxhWm1Kd016MkZodDJEVjZBb1pPRXZVSEp0YTNldzdSSGdMNFkzc3pzdWFKaG0zdWV5YmctT3JXVWRhYTJ3SHF5djNBM2w3dEhyQndFZXNiaXlTaXRaY09XVnp2SFlxMlBjbVJYalRtRE5jSWNqZVNtbnVOZVlVMF8xUC1rWXR3UlhSM09pRlcxVlBCUlczM2puM3UxeHVUa1laV2djc0ZTTGdYNkNwc05hRlgtY0V6bzNpREs50gHuAUFVX3lxTE9NdVVDaEsyR012TE1HRVBRb0ZxQzg3SS1Bb1V2RXZuYW9zOFMzUExiTE1fZUZ1cXRKR2hlTzY5OHdIRVhnWmlYN0Q3UTVyMUhicVdGTGMzd3N4b1VHVWpWNWNkTGZvaXNpVUl1ZmJ5UjhscUgtN2drWm1KVjhpVW9DbVFyd1RFUjdiY1hMNVRGU3hqTHJWdDU3SUtINFFPYnZaY3hwTkJ2dGpFVGZ0aXRFSDhqX0RJOThuWU91Y2JlWGRsUnlCVFFYYzZqWmpiRzlMSENCa1FBcHhpLW10aHBFZjdQSWFlZnRYajFmRlE?oc=5",
       "source": "Google News (RSS Search)",
@@ -3907,39 +3699,6 @@
       "signal_bucket": "low",
       "published_at": "2026-11-25T08:00:00.000Z",
       "summary": "Onward Robotics yespress.io"
-    },
-    {
-      "title": "Ollie's Princeton, IL Distribution Center Expansion Explained - Hoodline",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMVhpRnBBdE50WlFCMHFzVm5FS1JJWFU4dFlnR0lacGcxaW1Zcll1eFh3VjZkNTBSUjVtNW9KZUFNYmlRT3NPenNRdHRRQWJMR1NoQjE2d2l0cWhBb0ZzaUdjRzBGX0g1NWdMaDdOSnJWNmdiWHJCdXNxV3N5Zkl3VDZ5eTJYYmQ2dzFOVzlVbEQ0MWdqd2VLTU05YVNob0xGLUttNjZJZE84ZlZFMS1n?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Ollie's Princeton, IL Distribution Center Expansion Explained",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-11-25T02:27:18.000Z",
-      "summary": "Ollie's Princeton, IL Distribution Center Expansion Explained Hoodline"
-    },
-    {
-      "title": "Photos: Princeton's Ollie’s distribution center undergoes 430,000 square foot expansion - Shaw Local",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaWNVUG9GV3dUNWZKNHVuNTlWS2FOZWtReE1DZG0wY0pkUzJ0akwzUGt5eWRyUDFUUHJxY3IwWlAxQjNHVVVmb1ZrVnc2ZTQyTVA5WWgyZGo4UFBJZUJSVjRyNThzYlJhRFo4dWNtcFRWV0FrTWQzS1VOU091aUtYUjFYVWdkZUZJY3JHcXN1akI4NnFOQlZYb2tQWUFOS2RXSk44MUJPRm1UbTNXT1pra0ZZS1RWdUQtaTF1b1pGVzJFM2tHMVdaSw?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Photos",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-11-24T08:00:00.000Z",
-      "summary": "Photos: Princeton's Ollie’s distribution center undergoes 430,000 square foot expansion Shaw Local"
     },
     {
       "title": "Aeromexico Cargo Expands Capacity Through Digitalization - Mexico Business News",
@@ -4156,20 +3915,6 @@
       "summary": "Inside Symbotic’s automated warehouse: robotics, software and Rockwell integration Putman Media"
     },
     {
-      "title": "Boise Cascade Celebrates Grand Reopening of Expanded Phoenix Distribution Facility - Business Wire",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOelNjeG5GV1ZjNXhvdHh3amUyaGVNbHZOUlFFb1YtT1NDVnZER2VUdkNiMzFkRjlxZF9LcjVDbEx6b3pnRXFJR0FvZExtd1Vfdm1fZWtvRTJ6WGNFU0xLNmJrVHhZc0NzSnlRaDhfWEtFN09yY2tzSGVhejVNRmNFMG5FRUMxSmRKNFZ1RFA2NmFMaUV1cDU2MV93MUpWX0pncmU5SXAzRFp3WUszb1FXeUZ4Tl9oUzNmdkM5VE9DWEM3ZGdRMDBQYjFPT1dMYUJWMHlUMWFB?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Boise Cascade Celebrates Grand",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-11-19T08:00:00.000Z",
-      "summary": "Boise Cascade Celebrates Grand Reopening of Expanded Phoenix Distribution Facility Business Wire"
-    },
-    {
       "title": "How Home Depot built the missing logistics piece for its Pro business - Supply Chain Dive",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUTc2RGZBaC15Vzdka2NuNFUzRGZDd0VJZkE2MmRRbG1KQzJyd3hKb3dHdVlHellNQzdvRktEeXpLR3d1YmNaSHlEd2tkZFNiRmN4cDgyaGFDUl93TlFYMXpXUGZoMEJEVE5GeFRqWEtzZ2M4a0ZrNk1pSVNoeDZhWVFXSXNDUlFQa2c3a1YxNFhKVlh4a0xJN3NFdjg2eUEzMjlzcXpVSWpSSjRsMlllbXdVOFk?oc=5",
       "source": "Google News (RSS Search)",
@@ -4275,34 +4020,6 @@
       "summary": "News Spending on warehouse automation rises – but does it pay? The Loadstar"
     },
     {
-      "title": "Texas jewelry giant Kendra Scott is expanding again. What we know. - MySA",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSnJZWndYZmt2M2x4LWZqVGVRX21ZV2lHODI5N1kzVUdaM2Y1LXRvYWtaNGFiODNpcFp4a1YwQUY5VEE5TGp5Q2c1RG1LUjRYVEx4ZzE2OU9qMEY1LXR3ck9CUExPU2o2dDJEUW1IUHUxdTNUNkwtTW9QNFhMQ1BfemVEYUI0QTRodC1BQlA3MHRZYkpUTWVR?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Texas jewelry giant Kendra Scott is expanding again. What we know.",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-11-17T08:00:00.000Z",
-      "summary": "Texas jewelry giant Kendra Scott is expanding again. What we know. MySA"
-    },
-    {
-      "title": "Urban Company shares in focus as Rs 2,500 crore QIP under progress - Business Today",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbXItbEFrZjFXYlBtak1qcXl0LVZ2OUttZHY5Zko2X1hiYjdBWmdodFVfWjRWQ3ZvUUFVYWFncEVmYXZWeW9ha1VRVTYxMHVMWWJzLVNVY2l1WTFkVDlXd2ZfRUs3cTI0M1VaaFR0V3BhTjloWjNVMHl4OVhycG5oRnVneEtiRXg4RC1OZjBPS1QwX05IM2JHM2hNQlQ4OS1Kb3ZHY2tESU5lOHFBV3ZfOXJVM0xJZXNsYkl2TWNUSDhDNmhCeDExRm1R?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Urban Company shares in focus as Rs 2,500 crore QIP under progress",
-      "matched_queries": [
-        "AS/RS"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-11-17T08:00:00.000Z",
-      "summary": "Urban Company shares in focus as Rs 2,500 crore QIP under progress Business Today"
-    },
-    {
       "title": "Hardeep Puri takes oath as RS member from MP - Awaz The Voice",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOUhmbi1sQWtiNERYY2hXN0FVQTJNWW9zV2NTQllxckl3QWFjWFFpN3czcDA2aTFwczJ3S3ZPcHh3UGQyY1l2a0N1cTZDOWxPRm1tUzRXLVY1c3lOVW02V3BFalFXdEt4ckNUeWx3MGxLVXV2UTA5V2xrQ1F2R3VUdmdVajN6RTRrZ0RjSFc1UEE0NVRNYzNwejFR?oc=5",
       "source": "Google News (RSS Search)",
@@ -4396,22 +4113,6 @@
       "summary": "Amazon Haul Distributed Fulfillment available in Europe Ecommerce News - Europe"
     },
     {
-      "title": "LS ELECTRIC to Supply Switchgear for US AI Data Center Expansion - Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcWJ5U1huXzFDbzBjcWtEYWNZelRKZnZia0hxczN3bzVFRjkxSUtiZXlKUWVCMGIycnlWSklxa2ZLcm9yNmszaHV3Z25Tb29oSXMtSFc2X2tmNUx2VEtZV0E0RVo2dUJjcFhnSjdoOUJjTWE1M3l2LTFTVXZXRGdMTExpa2pncFl1ZGNySW81UQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "LS ELECTRIC to Supply Switchgear for US AI Data Center Expansion",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-11-15T08:00:00.000Z",
-      "summary": "LS ELECTRIC to Supply Switchgear for US AI Data Center Expansion Unite.AI"
-    },
-    {
       "title": "Why Intelligent Supply Chain Execution is the Next Frontier in Warehouse Automation - Supply & Demand Chain Executive",
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPc1pUcVQwWktiSFdsTUhjVENNTnNEbGx6aGJ1V1BnRGZrNjlHUU5FN01FVF9jTjVpVElZamxlX2NYUmZhM2g2STlNUk9qV2lKVWt0RGhZWkRBMkgtcVdDS1p4TlRyX254R0dySkFrSlNPQWlPd1VzNV9QTGhFLVBJYXRGM0VWeC1lZkh0bXVSRC1iOEJlMkNTLU9FX3JNbTRrczZub0V3eUt6TFpPdEF4OVFEWDQzMDNMbDhRNWFIMFJYUnJlMThRcHdhdVR6OGQ4WVRlZ3EyUlFFcXk2dzNWUll0cmRoV21uSDlRaEV6Sk5PQ3NmMXhiSnRmbVBLMUhjS1RsS3RwOU8?oc=5",
       "source": "Google News (RSS Search)",
@@ -4476,6 +4177,20 @@
       "summary": "IPO Stock Of The Week: Chime Hits Early Buy Trigger As RS Line Nears New Highs Investor's Business Daily"
     },
     {
+      "title": "Rs 161 crore Delhi University loan under fire as Rs 221 crore grant remains unused - India Today",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNVhjOGNIcGpPVW9sOW45bVRUNjg5VnBaS3I1alMwZWlDRXUyTy1qMlVGYXBzVEtIX1otTlJjNnpHdEdGX2dpUjdiMGtXY21Cb09GTzFUSHNJUVFoRUlHakg2Xy1oaDZLdHhrNE5sRlk2cnZkTEh6Q3A1TE5iUWtfNkdIdXEyaWFCZXFwWW43c2RFcktPV0xsUllsQXRFeFo0bEZnT2piZTViTU0ySmRmUThtZnIxRllaRFpPcTlRSmpyZUFXYVR0RUR4ajdpWU1kdjJ3QjAtc0JFakJ60gHiAUFVX3lxTE52bWxRdEtERFlER0sxS3ZoczZCbDg3YUliSm5iTURwakpoUm9UUkdxMmdxRjl1eEdrNjdUVlhTUDIwbU5PM2dvNmdHZWZmaXFpZVFBbjlMZ0lIbHFfamhKUjZTcGlUY1d4Rnl2Q01tWUh6QUh2M0NkMngwYkdzN0NjZk52ZE1uM0lNdmRyd3M2WkNHU2lxSTh2UFJHRE5FNlYydGJzZ2RhR2dKbzYzdnJzc1pBRTBSQnZuYWp3OHllcVJtQnVjZkFqbTdub0syZ1RfYUhqS1hnQ2lLN3pWSTdud3c?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Rs",
+      "matched_queries": [
+        "AS/RS"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-11-13T08:00:00.000Z",
+      "summary": "Rs 161 crore Delhi University loan under fire as Rs 221 crore grant remains unused India Today"
+    },
+    {
       "title": "Helping robots fit into the human workplace - MIT News",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40Z1dvcEpVRVZCQkVZYnRNV1ViM0ZaaHVGZkNBTDd2RXpHQXdxMXRmcDY5T3labDZBUER6TFg4N25xNjFlYVVPdFlsUGNQQ1dmRkV1M0drazJUVDV6Q01ENzZJU1BHZC1DWnloeEFtU2xoZ3NvVzYwSVp3?oc=5",
       "source": "Google News (RSS Search)",
@@ -4521,24 +4236,6 @@
       "summary": "Why Warehouse Automation ROI Can Fail Before the Robot Starts Working Logistics Viewpoints"
     },
     {
-      "title": "Balancing Brick-and-Mortar Expansion and Omnichannel Fulfillment - Mexico Business News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS3FIbmtJU0dpX29CUWhsdGU2emRCZ0tOZUdOMlJ5VXF1eDBOZkVxd2hGUlE5SFlOdW9GcVphcnVCME9UVUlxa2RTaG1rcTVablVDdXdSVHRRbW5WeHptODV6VnljVjl0RU1YZTBVZEtYY1ZWVWtqbU9UR2hHeWplb1FpbzI5OW55cWVTb3Y3b3Z5amcwdTlPNTdCdHpoZXd4aEkwN0plaDNqUjA?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Balancing Brick-and-Mortar Expansion and Omnichannel Fulfillment",
-      "matched_queries": [
-        "distribution center expansion",
-        "e-commerce fulfillment"
-      ],
-      "tags": [
-        "expansion",
-        "ecommerce"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-11-12T08:00:00.000Z",
-      "summary": "Balancing Brick-and-Mortar Expansion and Omnichannel Fulfillment Mexico Business News"
-    },
-    {
       "title": "French logistics company opens new distribution center in Northampton County - WFMZ.com",
       "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMnRieHh4djBORXNIdERpamxUS3ZJQmhwVGRRVDBjV0pJZ25fbmhmdUtHOUpQd0dTZkJKNjdFSFpZcnZ2bGJvdlZNWWFfNFJtdHdrc2paN2p4Mk5ONmRLMjBVVU15OFpCZm9abmtvZjVzWnR3d1gwZFZtamlJM2xEZWJhTDJFc0dwLUZtcmc1ZkNHRTAwNV8wcWVDbzRoc1FnTHpFSFN5cGhaRDhTSVhVWTgxajBON21PNXpwYkNoT1pqYi1iaGYzdVZoOUQ2MVlob0p2WDlFRFlCLWVwelM1Mm9ockQtMHJRdTZwWGt6a0ZleWlUUnJfTkhxTWx2UG1JU1NQSk5JNG9UM1dwOW1BcmtYajNJbklZSUt3Ti1QUFpLUndQZWc0Rg?oc=5",
       "source": "Google News (RSS Search)",
@@ -4568,6 +4265,23 @@
       "signal_bucket": "low",
       "published_at": "2026-11-12T08:00:00.000Z",
       "summary": "Aegis Logistics Gains 3% As Rs 3,500 Cr QIP Opens; Plans To Cut Debt, Fund Working Capital TradingView"
+    },
+    {
+      "title": "Balancing Brick-and-Mortar Expansion and Omnichannel Fulfillment - Mexico Business News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS3FIbmtJU0dpX29CUWhsdGU2emRCZ0tOZUdOMlJ5VXF1eDBOZkVxd2hGUlE5SFlOdW9GcVphcnVCME9UVUlxa2RTaG1rcTVablVDdXdSVHRRbW5WeHptODV6VnljVjl0RU1YZTBVZEtYY1ZWVWtqbU9UR2hHeWplb1FpbzI5OW55cWVTb3Y3b3Z5amcwdTlPNTdCdHpoZXd4aEkwN0plaDNqUjA?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Balancing Brick-and-Mortar Expansion and Omnichannel Fulfillment",
+      "matched_queries": [
+        "e-commerce fulfillment"
+      ],
+      "tags": [
+        "expansion",
+        "ecommerce"
+      ],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-11-12T08:00:00.000Z",
+      "summary": "Balancing Brick-and-Mortar Expansion and Omnichannel Fulfillment Mexico Business News"
     },
     {
       "title": "Beyond the ROI Spreadsheet: The Real Economics of Warehouse Automation - Logistics Viewpoints",
@@ -4707,23 +4421,6 @@
       "signal_bucket": "medium",
       "published_at": "2026-11-10T08:00:00.000Z",
       "summary": "Cutter & Buck, Kardex, and AutoStore: Why the Second Automated Warehouse May Matter More Than the First ARC Advisory"
-    },
-    {
-      "title": "What’s Rising on Old Pasco Road? Inside North Tampa 75’s Warehouse Expansion - Wesley Chapel Community Website",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSnA0TzA0MWlVdWNLaGIyZkh0QjlBT3pQY1RlcGRGWkthWk1PVmJaOVRPT19IQWlISUNqZ2dmbUVSbDA0YXh6TVRxZ013X3h3bGIxSHMtcWExS3JFdG5KTEZfVmpkUHluOUhCMzNEek82UmNLZnNGeTl5YUh6Z0tUZ2k0SEdnMnAxZ09aYU9RVThuVFJzR3hQdjZXbGtWU3hLeUxEN2J1QWI?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "What’s Rising on Old Pasco Road? Inside North Tampa 75’s Warehouse Expansion",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-11-10T08:00:00.000Z",
-      "summary": "What’s Rising on Old Pasco Road? Inside North Tampa 75’s Warehouse Expansion Wesley Chapel Community Website"
     },
     {
       "title": "Where is CM Vijay? BJP demands answers as Rs 22 crore of govt funds siphoned off - India Today",
@@ -4881,6 +4578,20 @@
       "signal_bucket": "medium",
       "published_at": "2026-11-06T08:00:00.000Z",
       "summary": "November 2026 Issue: AI, Warehouse Automation and the Future of Logistics Logistics Business"
+    },
+    {
+      "title": "Warehouses got smart, but the yard outside did not - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkhmUXdjOFRRS21vWEVqRFFjbXlNN2NxalNuV3A4cFlzTi1tblllMDN0Q19QXzdKZGM5MVZuUzQ4QWZkSEsyX20zMW9oYkdpLXAzZWNwem9rLTZiVUFPR1R2QVVadFFjUHlMTlhZSmk3NktoUm1hZzhrZ2pKMWUweFd6cw?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Warehouses got smart, but the yard outside did not",
+      "matched_queries": [
+        "automated warehouse"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-11-06T08:00:00.000Z",
+      "summary": "Warehouses got smart, but the yard outside did not The Robot Report"
     },
     {
       "title": "en-trega Opens New Monterrey Distribution Center - MEXICONOW",
@@ -5160,37 +4871,6 @@
       "summary": "Hai Robotics - Case Handling Warehouse Robotics yespress.io"
     },
     {
-      "title": "Andy Jassy Says Robots Will Replace Many Repetitive Warehouse Jobs — Amazon Already Has Over 1 Million Machines, and the Impact Could Be Much Bigger in Five Years - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQY1pjWlB4aVBwaXJhUmNESHBQemh1Wld0bkN4NVBHakk4dGMyMFFUSmVJbXhsWUV0T2xWM3VJdVZaMUtFX3FvdHN4UWdoQlBOS2xkb0lTOExOVktQWmx3LXVwekRLVzM4ZGJDMnZoVnZOSFd2Y1dpMmtRWGI2WWNDUWFQWFVEcUdFYnk0Smt3b2d0d0wtblBlQi1R?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Andy Jassy Says Robots",
-      "matched_queries": [
-        "warehouse robotics"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-11-01T07:00:00.000Z",
-      "summary": "Andy Jassy Says Robots Will Replace Many Repetitive Warehouse Jobs — Amazon Already Has Over 1 Million Machines, and the Impact Could Be Much Bigger in Five Years Yahoo Finance"
-    },
-    {
-      "title": "Publix Pushes $200M Lakeland Warehouse Expansion Past Key City Approval - Hoodline",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUEZIWWN6T00wa2xld2ttSTRXMW9oYnd3UklnTDd1NzZTellON09iNkNKWmtYMFFnTnFULVFlcjctS2M1SlhJTk5mVmFyTU8yMFVQQlNrN3pLRm9fN1NvcVExN25IbTFLTExXX011SnRla0EyRE5GN2ZraWtCQjAzY01UdGUydDdyeEpQR3FjY3RERzlkcHZNVGN1ekNTTjNQZFE?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Publix Pushes $200M Lakeland Warehouse Expansion Past Key City Approval",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-10-31T07:00:00.000Z",
-      "summary": "Publix Pushes $200M Lakeland Warehouse Expansion Past Key City Approval Hoodline"
-    },
-    {
       "title": "What Walmart (WMT)'s $6b Warehouse Automation Deal Means For Shareholders - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM0NvNUVvMTZYd25taThOeXEyTkhQbDkzSTNFMGdQb0pZUmVkZDFSeGw3Nk5uYzMyd0FSLTFiQnJ6Y0RlNXBHLVB5SEJoVXJ6dnJJekNybmVTZ2EwdjlIaTRwMkpIWVdJS28tSHFuVGQ2YTFwTGpGYnF0TXNzTzRYdnZCOEFSaHlKM0M1Z08zYTZjTzFwMEdPM09Ja2FjWVlyQ2c?oc=5",
       "source": "Google News (RSS Search)",
@@ -5221,57 +4901,6 @@
       "summary": "Walmart to spend $6B adding Symbotic automation to 25 distribution centers The Robot Report"
     },
     {
-      "title": "Publix Advances $200M Warehouse Expansion in West Lakeland - LkldNow",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSkRYckxjRlZEa3gxUmIzQl9idDlMWWFWMlhkaDNpVUN1TXNBanlDcWVybWYzRXJYcjl1NFhrYUJ6ak9QeVFQeF9EWloyQTlUNlBXOU4zYjNveEtqcjd5ZWxvLXNaVFY4cmhuUUFKaUc0TEpRU1I1TW9MX3Qyc0hNVnNXZm44U2dOblE?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Publix Advances $200M Warehouse Expansion in West Lakeland",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-10-30T07:00:00.000Z",
-      "summary": "Publix Advances $200M Warehouse Expansion in West Lakeland LkldNow"
-    },
-    {
-      "title": "Walmart's next San Antonio-area expansion carries $400M price tag - MySA",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZThSLWV3Z3lqQ2tPdzRiR0RWaTdDZV9GRlVMYWZCYUh1NzYwa1F1bjBCYzZ3MlNhdUdienlRTUJqcEZLTG81STd0UmJXcHFhUHNvQmxyWHpNT09BdmNrTzJQZVp4ZENqbXlQODNPMXRRYVIzYVd5VjJ2T0ktQXgyc1Z0YzNkUkxnU0gtckR2bzFMVDFqXzRuVg?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Walmart's next San Antonio-area expansion carries $400M price tag",
-      "matched_queries": [
-        "distribution center expansion",
-        "new distribution center"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-30T07:00:00.000Z",
-      "summary": "Walmart's next San Antonio-area expansion carries $400M price tag MySA"
-    },
-    {
-      "title": "Publix Moves Forward With $200 Million Warehouse Expansion in Lakeland - Florida Daily",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaEZnUGcxM091TVZibHBCbDVXa09jYmFIZ1pZUU5QT2ltSVdZd19DbU02cHZDbVYtY19qLXNrN1NBYndLeVlTajBpdl8wZ082ajRZbF8tWERWYl9vMC1tSFZoSGFnRWRXNERCaU5GYUd4d084U0QxOWVYbHNBRDZIbzcyUFJySFFSOTQ0VHpYVHFQSDFFY09SY0xEVQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Publix Moves Forward With $200 Million Warehouse Expansion in Lakeland",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-10-30T07:00:00.000Z",
-      "summary": "Publix Moves Forward With $200 Million Warehouse Expansion in Lakeland Florida Daily"
-    },
-    {
       "title": "Walmart plans $400M Texas distribution center - Supply Chain Dive",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ0VMajBoOHljd0NwYmV5X1JaWWhfZ21sV1VEYnVXb1pkM1o2eW9sVE9fRXBvMlhIYXZfVzZJNU1BMUlONldZejFzRGp3VFpHa0pTOVdiZWp5RGl2N0ZRYVJkZW90YWVJaHB3NV9fZm53X3E1VThqMWZGZ2FEbzNwX0VoNUp1SzcwSHlYVGFVdGdEclE?oc=5",
       "source": "Google News (RSS Search)",
@@ -5284,6 +4913,22 @@
       "signal_bucket": "low",
       "published_at": "2026-10-30T07:00:00.000Z",
       "summary": "Walmart plans $400M Texas distribution center Supply Chain Dive"
+    },
+    {
+      "title": "Walmart's next San Antonio-area expansion carries $400M price tag - MySA",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZThSLWV3Z3lqQ2tPdzRiR0RWaTdDZV9GRlVMYWZCYUh1NzYwa1F1bjBCYzZ3MlNhdUdienlRTUJqcEZLTG81STd0UmJXcHFhUHNvQmxyWHpNT09BdmNrTzJQZVp4ZENqbXlQODNPMXRRYVIzYVd5VjJ2T0ktQXgyc1Z0YzNkUkxnU0gtckR2bzFMVDFqXzRuVg?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Walmart's next San Antonio-area expansion carries $400M price tag",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion"
+      ],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-10-30T07:00:00.000Z",
+      "summary": "Walmart's next San Antonio-area expansion carries $400M price tag MySA"
     },
     {
       "title": "Bitter cheer: Hoteliers in Bengaluru mull price revisions as Rs 8 milk price hike adds to input costs - The Times of India",
@@ -5390,39 +5035,6 @@
       "summary": "The end of de minimis doesn’t mean the end of China-based fulfillment Supply Chain Management Review"
     },
     {
-      "title": "Publix to invest $200M in Central Florida warehouse expansion - The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN1dGdVZaMGxqTzAxZXVQR3U4bFZibEFhWVpMTUxvakJsalFjQ1djcjFaUmpuVTRNR1VOZElDZzRKbVNBN0FoYUNaMU5uMDhITEVlbVU1Ykw4VlpyZ0VseTVPNVkzODYwREZFamZ2MFR6UzFMd3RnYVVXYnlDbG15TGpFcENYODVBeUk1bGNwRWZld2dTTnlxTmVOems5NGd1am5pd09USmM?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Publix to invest $200M in Central Florida warehouse expansion",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-10-28T07:00:00.000Z",
-      "summary": "Publix to invest $200M in Central Florida warehouse expansion The Business Journals"
-    },
-    {
-      "title": "Sun State Builders Begins 100,527 SF Expansion of Chamberlain Group’s Tucson Distribution Hub - Real Estate Daily News",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd2h1LTA2MmVDUWpfU0k0NEhMUGhzY2gyUm8tVmVvWFZicnhQUFRuRHhkVnlpUlpPNEotdnliTlJ3ZWxXQm82RFlreHlrb0dFSV9DcDdYSTV3aXBIcDFkQWRZaUpQMm41WEFGVTdzdWlpTWVHWDY4TTd4eDBra09NcGNRa2ppUmFJVXI5NXBkaWdiT25OWG9nM1E3eTRWR3BfN2dpanJkWXR1NHFIYjk1c2d0d0twZlVpbHFoWXlLXzJBa0E?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Sun State Builders Begins",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-28T07:00:00.000Z",
-      "summary": "Sun State Builders Begins 100,527 SF Expansion of Chamberlain Group’s Tucson Distribution Hub Real Estate Daily News"
-    },
-    {
       "title": "Border States Opens New Regional Distribution Center - the Electrical Distributor magazine",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WbFc0b0pwaDVsQXhnMTRGbzhxNGhZSzZwQzM0SV92ckFNZW9wUHZOV0E5Mk1rd01hdi1saVhoNVAyUDViSTZQck1pdV9wZ1JhdEpMMURmcklJZFVtMm5IQnZSRGl4ckdDNjNUeXVTUmp0VGo4UzVNQ2I5Nlo?oc=5",
       "source": "Google News (RSS Search)",
@@ -5477,6 +5089,23 @@
       "signal_bucket": "low",
       "published_at": "2026-10-28T07:00:00.000Z",
       "summary": "Supply chain tech firm Korber buys stake in robot fleet management startup DC Velocity"
+    },
+    {
+      "title": "Distribution and Logistics: Walmart opens new distribution center in Dorchester County - South Carolina Department of Commerce",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWWV5ZzdiUzFKaEoxVlRfam5RR2hwanplOF9FZlRuT2FERU1oSklTb3dqMTRuYzdSYjJieFFGNUk5aEdrY1J5Mnh4YTlkSjE3VE52eHBLNzlMQWVpem9GaTJxb1V1WkRha0hZWk1IV1JqTjZRemNSRm5TWDlTNmdLXzZBTnBnR0pBM2RxeWJCUVJHbW5LMTBhUHllS3dNOFp5UTV3TWxqcTlfLVl5bEpIckl4NEJ6TDVHSnc?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Distribution and Logistics",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-10-28T02:35:25.000Z",
+      "summary": "Distribution and Logistics: Walmart opens new distribution center in Dorchester County South Carolina Department of Commerce"
     },
     {
       "title": "Intel and SAP show physical AI and the autonomous warehouse in action - The Robot Report",
@@ -5570,22 +5199,6 @@
       "summary": "Jungheinrich teams with Automha to provide “entry point into warehouse automation” DC Velocity"
     },
     {
-      "title": "Publix Building $200M Expansion at Lakeland Logistics Campus - Connect CRE",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLW1vU3pEUFhiZWJ5X1k2cl9adTVmSzNKcXZIMURCVUZ6dnhRSVpRNXBLcVNfWUZvVmpFZVJvSmNVQXN2V1lybmkxa296Nm5zMVM0cTBGMkRsRDd5QjJ1ZHE5d0l3VmdjMWN6TzN4Rk9BX29aLU5WSTBaNUZ4b0JzV2l4dV9LVWpyLTF0UjlGOWstWU0zLVAwOWZ4aw?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Publix Building $200M Expansion at Lakeland Logistics Campus",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-26T07:00:00.000Z",
-      "summary": "Publix Building $200M Expansion at Lakeland Logistics Campus Connect CRE"
-    },
-    {
       "title": "Coats for Kids begins collecting donations for new distribution center - Oil City News",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdldJN1dYQjF6MWQ4MjlHNHlrT1Q4YVNFa1hPMHc2SlhBVl9rdDNVdmNUXzRNX1dicnc5d2trbGp6LVAyWDVqenZIQU80Y21MRHhGQWdnaWVPY1NrSGw1YS02MkFjekJUU1lFNGlpR1FiVms0OUM1aENzYTNXbHlYX21iSHowRkJjQUp3TmJuS2FyZERxUzZzRHJTa2tKU0lrQUJhd09CQ3FhamJ0RFVZWA?oc=5",
       "source": "Google News (RSS Search)",
@@ -5615,20 +5228,6 @@
       "signal_bucket": "low",
       "published_at": "2026-10-26T07:00:00.000Z",
       "summary": "Top 10 Fulfillment Services in Texas to Scale Your Online Business ClickPost"
-    },
-    {
-      "title": "Warehouse Management System Market worth $14.48 billion by 2032 - Exclusive Report by MarketsandMarkets™ - PR Newswire",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTlV6QVUzMFVQaHlRSk9ySVE5bnFqeWcyN0dER1BYZjNQeVU1a2QyV2RtcnN2Ykl0T0lLMmc5OVprMG01Z3d0X2gwQUlFWUh4XzdOWGFGdW4tZzNaSjAxODhXUWJvVHJBUUVqblJMTlEzNEJZLV92ZmQ4RjlXUGRmckdmVWV0VEd2YW9TbHhlQ3Z0aHhPc3RvZlNkNHZ3MmozdndtSXE0M2J4bGNIYXIzVi0wMmtVcmxxRGxNdkdiR1JSaTU2QW1yam9tSXFDbzVpQ3Z5bndBN29IbjRZRm04bHhzbnBid05LUnlMNl94UQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Warehouse Management System Market worth $14.48 billion by 2032",
-      "matched_queries": [
-        "warehouse modernization"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-26T07:00:00.000Z",
-      "summary": "Warehouse Management System Market worth $14.48 billion by 2032 - Exclusive Report by MarketsandMarkets™ PR Newswire"
     },
     {
       "title": "Signode Expands Autonomous Mobile Robot Portfolio to Advance End-of-Line and Warehouse Automation; Shawn Semer Comments - AndNowUKnow",
@@ -5674,39 +5273,6 @@
       "signal_bucket": "low",
       "published_at": "2026-10-25T02:25:13.000Z",
       "summary": "Giant opening new distribution facility near Manassas; compa... InsideNoVa"
-    },
-    {
-      "title": "Publix Launches $200M+ Lakeland Distribution Hub Expansion - - Lakeland Gazette",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeFdQUjVlWEJaMy1tMGRoZW1TYVV3WV9NTWd0T3dlRk94VXc0VEM0bUZmVkJ3RmIwVTBTTDAzUmNzcDNWdTM2VnpCRjY2OG9KOEtvWm45MVZhY0lNcnNSTjQ5bDlxZi1iMzVtejQxQ0ZPMnpuX0d4XzBEaVlxYUxUYkNGZndKU3pDUW13ZVl1bEFBbDN4SldiamVsdHFLbHZEUlRZQg?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Publix Launches $200M+ Lakeland Distribution Hub Expansion",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-24T07:00:00.000Z",
-      "summary": "Publix Launches $200M+ Lakeland Distribution Hub Expansion - Lakeland Gazette"
-    },
-    {
-      "title": "Publix to invest $200M in Lakeland warehouse expansion - The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQjdrSHVCVkxpSHF0MF9IVmJWbTFqYlU5UzEwY2RwUGJNZ3JWVlEzbGFGS1dPZ2tBZ1FrU2ZxS2ZiUXg4ZC1nWE51S2h4VVRmek1wOGFwaUZwakdxQ1c2bVFqa0pSMm5HS1NFQXlidUNweUg1QUd5UzhSWXZKTjd6XzQydWxYWGxUWDhkY3h6U2EtY3JId1psdA?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Publix to invest $200M in Lakeland warehouse expansion",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-10-23T07:00:00.000Z",
-      "summary": "Publix to invest $200M in Lakeland warehouse expansion The Business Journals"
     },
     {
       "title": "BendPak Opens Third Distribution Center to Accelerate Delivery - Work Truck Online",
@@ -5800,20 +5366,6 @@
       "summary": "Why Complete Automation of Warehouses Remains a Dream The Food Institute"
     },
     {
-      "title": "Microsoft buys shuttered Sturtevant warehouse, eyes conversion to data center - The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSG4wRV9aeFVDLXB6T2hEZTlMcXVINVp0TkdqLWk5LThiV0ItS3ZGUEg3dC1GQnNja0N1bFhaNUZFSlEwWVVTVmNUemlSbXlMOURqUExkaF9hTGRLSWJZY283U3ByMHpUcW5Ka2tjeTlLSmNiLXV6VjhWM0FSamZzQWxsUHZfT01JNnZhdzhNYw?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Microsoft buys shuttered Sturtevant warehouse, eyes conversion to data center",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-21T07:00:00.000Z",
-      "summary": "Microsoft buys shuttered Sturtevant warehouse, eyes conversion to data center The Business Journals"
-    },
-    {
       "title": "Arijit Singh sells tickets as high as Rs 12 lakh for India tour; Diljit Dosanjh’s capped at Rs 18K - The Indian Express",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVTZ1RnZiaW0wX25FNGxfVWNKckV2dmhIbmRjVmJNZGdOZEZLWDRsbHRHek1kelg1c1R3Y3RmVGZPWGFGY0F1OGl1NE5HYjMzZWJzVFI1a1JFOFg0cDFRUVYxTjN5V0JoU21GaXRzdlJDZ2JhQ2hQZ1FraVc3OTJuQmxISGxSSE4xS21qTVMzdl9Lbkh4STdiR0w5cnB4M0ZWSTRFUG5scnlIV2xDaTNLV3ZkMHVBSjNnQWNYZW1hVko4OTNIRm1sQnViQWQzYnR4WklCTEctMEFFTFZWR2RCTW9kc2MtN03SAe4BQVVfeXFMT0JDZnRpcTV3U2ZjalJ3c2JjT2xGaFczM1NYS2t6ekdyYkNockxJQlYwd0ZNUTJuSmZBQ1N1WlRQbVAzWEotbzIzcGxvcjhuODlYWWJNMzdEb09iQjNUUTFsTC10UDRjSUFXMUtpNUVtbExNdDNScVZyTWRnb1NsS0FCVHc4R2FmQWFZRS1uNUthUEl4MDRCdDI2THdNWFh3a2lXcERBWktHbEV4clFMbGdxZlkwVWRxMGpJVU12bk1GTTRyZEhpazdXSHFnQUFscTByVXplRDJ5MTBoVEx0UmtITEJyenZWNU5qeDFTZw?oc=5",
       "source": "Google News (RSS Search)",
@@ -5872,21 +5424,6 @@
       "summary": "Napa Auto Parts revs up fulfillment efficiency with automation Supply Chain Dive"
     },
     {
-      "title": "Publix distribution center in Jefferson County among new $1M+ building permits - Bham Now",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMDFtYkhlMy0zUGpLX1pBaUtoM1kwcy1ScE5TNWh0VGlBdmdHUWJTUFh1WHhXaHJSQ0FhelRibzQ4aHFsLXpKbzM0NnlEVjVybmM2enJDNGFhZ3FWS1AycU0ycnlEemhuLTZXVmdGYjd6UEZSek1jTWtNTm1meVNiTw?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Publix distribution center in Jefferson County among new $1M+ building permits",
-      "matched_queries": [
-        "distribution center expansion",
-        "new distribution center"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-20T07:00:00.000Z",
-      "summary": "Publix distribution center in Jefferson County among new $1M+ building permits Bham Now"
-    },
-    {
       "title": "Medline plans new distribution center in Michigan - HME News",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUVZhOEp2LWJ0YkdzZWYxajBKb2NyV3lkVWNscFF5UkIyaEJZTTF4SGtBNU0tblJYb09Ja3A4NkMyYjB1U0ZfdllyMUl0dTV5eTJ6czhnR21ob2QzdDltVTVJU01NM3RibE1SclVtT0VtTmpKVVZxUF9jRnViZTl0SHhNNUFValRP?oc=5",
       "source": "Google News (RSS Search)",
@@ -5902,6 +5439,20 @@
       "signal_bucket": "low",
       "published_at": "2026-10-20T07:00:00.000Z",
       "summary": "Medline plans new distribution center in Michigan HME News"
+    },
+    {
+      "title": "Publix distribution center in Jefferson County among new $1M+ building permits - Bham Now",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMDFtYkhlMy0zUGpLX1pBaUtoM1kwcy1ScE5TNWh0VGlBdmdHUWJTUFh1WHhXaHJSQ0FhelRibzQ4aHFsLXpKbzM0NnlEVjVybmM2enJDNGFhZ3FWS1AycU0ycnlEemhuLTZXVmdGYjd6UEZSek1jTWtNTm1meVNiTw?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Publix distribution center in Jefferson County among new $1M+ building permits",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-10-20T07:00:00.000Z",
+      "summary": "Publix distribution center in Jefferson County among new $1M+ building permits Bham Now"
     },
     {
       "title": "The 7 Best Ecommerce Fulfillment Companies in San Francisco (2026) - SFist",
@@ -5920,20 +5471,6 @@
       "summary": "The 7 Best Ecommerce Fulfillment Companies in San Francisco (2026) SFist"
     },
     {
-      "title": "Winsupply to Substantially Expand DC Space in Atlanta, Oklahoma City, Dayton - National Association of Wholesaler-Distributors",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNVFJeEZmM0RsNmFkRENFVzJjZUVsX3Z3azd2MHNJVUdXLTFPd0FZM3JKMTJrZXI5RmdHZllCMFZ2M1ZTN0FyQWVqWVhHRHlIczBkQi1kYU5rS25nLU04NzFicEc0MUszTGJNbXpPMWYzemJwbG9mejFCMWJ5eWY2R1QxMm9hUFN4RVBUd2pfWFc3Y3RyTEREWE9oLVV3UjQyTDgtOWNMVQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Winsupply to Substantially Expand DC Space in Atlanta, Oklahoma City, Dayton",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-19T01:13:06.000Z",
-      "summary": "Winsupply to Substantially Expand DC Space in Atlanta, Oklahoma City, Dayton National Association of Wholesaler-Distributors"
-    },
-    {
       "title": "Home Depot Acquires Warehouse Automation Startup SIMPL - National Association of Wholesaler-Distributors",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSTMtSTgzVzBhQWpzWTFpTnZNWWY5T3VIYlh6WUdCTUlRU2gxZk9MLWQyM1JNTTJmTmI1ZVdUSy1iNVZ4OElzX0dYUjFuUUZ2cEZianlhU2E5Z0tIb3ROY1E3VF9kYjV4a2NDVHJuclplUngwY1VGVXZfVlpyOGJjSVpXb2Y0cFBCZGEweA?oc=5",
       "source": "Google News (RSS Search)",
@@ -5949,22 +5486,6 @@
       "signal_bucket": "medium",
       "published_at": "2026-10-18T07:44:35.000Z",
       "summary": "Home Depot Acquires Warehouse Automation Startup SIMPL National Association of Wholesaler-Distributors"
-    },
-    {
-      "title": "Van Meter Begins Major Expansion Minnesota DC - National Association of Wholesaler-Distributors",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQXZKdWdFUU04ellaQUhWUUZ4T243R2lVaDRKWjZfTDMzemoxbUdGM2JJVHBVUTZPSzVfYXg0bXpwdXJsRW9YUktfZ0x0WTcxZ0NzWmgzaWZIaHlWVWVTbXZPQWZxTXFfaUo5ZnkzMDBHTWJqeEFINU1oVUxhUVlJag?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Van Meter Begins Major Expansion Minnesota DC",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-18T00:50:35.000Z",
-      "summary": "Van Meter Begins Major Expansion Minnesota DC National Association of Wholesaler-Distributors"
     },
     {
       "title": "Symbotic Is Building More Than Warehouse Robots. Its Latest Acquisition Shows Why. - A3 Association for Advancing Automation",
@@ -6011,20 +5532,6 @@
       "signal_bucket": "low",
       "published_at": "2026-10-17T07:00:00.000Z",
       "summary": "Amazon Has Now Deployed Over 1 Million Robots, Which Is Bad News for Its 1.5 Million Workers Futurism"
-    },
-    {
-      "title": "FedEx plans $55 million Cypress distribution center project, adding to its local footprint - Houston Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa2JEZnljRVhoU0lNMGJWLTlDQ25iUFFOc1hYSWJEYVR5TVhHYkNUM1BKLWxqMF9OY0RMT21xbW1JVnQxMHlSTFBmQjJPdy10MGRyZldaOG9aMjNRRWVrcGs4R1gzenBEWVNqbXhfQVBVLU1MaUlvdVUyQXZvZXVpMl9kTUEzVnpRNTBzRkRmREZYUmhlSVBjNElGUWQxOUF6QjlhckVQR1hRYU9ra3NpNG00SnA4eFA5RFFXUTlR?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "FedEx",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-16T07:00:00.000Z",
-      "summary": "FedEx plans $55 million Cypress distribution center project, adding to its local footprint Houston Chronicle"
     },
     {
       "title": "Medline Plans Large Distribution Center Near Detroit - National Association of Wholesaler-Distributors",
@@ -6084,85 +5591,6 @@
       "signal_bucket": "low",
       "published_at": "2026-10-16T07:00:00.000Z",
       "summary": "PM Modi Launches 500 MWh BESS as Rs. 170 bn Green Hub Planned Construction World"
-    },
-    {
-      "title": "DigiKey Invests $100 Million in Distribution Expansion ... - eeNews Europe",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLWxqSnI2MVl2bmJGRkVKZWJyU3RnQTg0Tm80ZVhTUjBXeFk1ZFh3V0lyekl4YXk4SFptYmgwVGl3MnE4YjRLM3VCa0h4cGNjcEMwMTBnLXdXcC1KajVOT2xRRFVXMWJERFkxSUlVLXFDSGxMeVBnb3JDaEVsMGN1UWJULUZoanlVeG12VHNzbw?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "DigiKey Invests $100 Million in Distribution Expansion ...",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-15T07:00:00.000Z",
-      "summary": "DigiKey Invests $100 Million in Distribution Expansion ... eeNews Europe"
-    },
-    {
-      "title": "DigiKey to invest $100 million in distribution expansion amid 50% growth - Evertiq",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcjY3ejh0bTI3N0I0bDNVQ1c3ZUtVSTE5S3BIaXIwV3FOaWlUWFhZaVZtNWtWMVN4QVRWZmRMZm9jRENLYVRLdHFrcTRCUzVmeklMMWEyRE9yTFFZZFZRdHFBTVM5eXZJTzhQdno2aG1QY0dsSl9aMnBpdjNXRkRnd2J3RVlCd2xLQzg3c2FTQjBtRzcyM3h5blFzeFROSWtiSU5lN2ZYajlJOC1Z?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "DigiKey to invest $100 million in distribution expansion amid 50% growth",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-15T07:00:00.000Z",
-      "summary": "DigiKey to invest $100 million in distribution expansion amid 50% growth Evertiq"
-    },
-    {
-      "title": "Oct. 8: Sweetwater tops off $36.7M distribution center expansion in Fort Wayne - Fort Wayne Business Weekly",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR1IzaEZrc3dIOHhyb3pKVEV3cG9XS0xJYzlOY0NaOFFBQndxeWlrcDBCc1ZXeE9tUVFFOEg3R2pTV29uM0N2SU9faVJ3SkhNc3N3alFxOUlaV3IxRk5EUWFaRW9nZmdwRVhEb3BjMGV2SjRMM0VWQUR2VnRvcUxrOC1DSTlUS2xq?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Oct. 8: Sweetwater tops off $36.7M distribution center expansion in Fort Wayne",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-10-14T07:00:00.000Z",
-      "summary": "Oct. 8: Sweetwater tops off $36.7M distribution center expansion in Fort Wayne Fort Wayne Business Weekly"
-    },
-    {
-      "title": "Wakefern Food Corp Eyes Huge Expansion at its Keasbey Warehouse - TAPinto",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPN0E4ZnJZOTFBS2Zva3NFNjE2bTh3by1lNHViUFVFVVlmNFNVZkR5TmZyYk9oajUzNEtBUXBVSkFicUNzZmU2RTBSN0RBWkN3RVY1Nzdia0lsUUNoUUxETk1NWlNFYXdMWmRyOUpvSUZWTk1PdGxzd1U1TjdLMmRVSU54OWtoZkhDOHBRVVo1SUhTTm4zX2xGRERGYmpRR1A2OXktY3dZUFdGZDB3d0h5TkR2eHpxWnNTeXJrTzRCNnQ0OTMwSzdxcU1zMVFiTWp0alJGSTYyMDR1MkpJSTNTNkFqVFlwUQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Wakefern Food Corp Eyes Huge Expansion at its Keasbey Warehouse",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-14T07:00:00.000Z",
-      "summary": "Wakefern Food Corp Eyes Huge Expansion at its Keasbey Warehouse TAPinto"
-    },
-    {
-      "title": "Bear Distribution Center Adds Health Center To Campus - First State Update",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNlVxZUY4dHJXR1FsRkVWQmZ6OUxGTjVSLWVxQ0JPTkY1c01PQ1Y0WTdUOXZxNHRUWThIdzhYM1ZlcFlVTExWcGZjLVpuWHJrQm9na2ZBWDZqcVJiX2ZkVDRHbklCWVVqTnE3cW9veHJLWmREdUp6ZmY2bGdzYUhUMXRkRUpyQTZUeThBOEt1SVpNZ1o0ZVE?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Bear Distribution Center Adds Health Center To Campus",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-14T07:00:00.000Z",
-      "summary": "Bear Distribution Center Adds Health Center To Campus First State Update"
     },
     {
       "title": "New Southaven distribution center to create 400 jobs - localmemphis.com",
@@ -6277,54 +5705,6 @@
       "summary": "They Came to Russia for Work. Now They Are Under Fire. The New York Times"
     },
     {
-      "title": "Sweetwater tops off $36.7m expansion in Fort Wayne - LSi Online",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYXF6VVdGUkxXNGpJUjRnQWVVbTB5X21EbGNSTHVDVmZ6NU9SbElVUkdjdUEwc2tYVkp2emhwSGNtRi1rOGNaR2hNSTdiU3dHV1NuczRrc2lNREF1NDBYT2gydTdpdzlmYzVFSmlNSDRaeVNQWk83bmxhU2tmRlM0aU81aDdxM2VQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Sweetwater tops off $36.7m expansion in Fort Wayne",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-12T07:00:00.000Z",
-      "summary": "Sweetwater tops off $36.7m expansion in Fort Wayne LSi Online"
-    },
-    {
-      "title": "DigiKey plans $100 million expansion at Thief River Falls facility - The Mighty 790 KFGO",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM1VhaGNvQXZ5VFNrTDdPdE9ZMUY4OTFKM2xhbm5STnNBY2xseWxOSk1BUml0dDNaTUpQNEd0NFA5TGJnNzgwQ2ZwckFGVl9SeHdkRTVNMmJaZU1Pa0J2Yjh4WEZNckQ4bE8wMjBCdFJsbERWdnZSc3BGeTZRQkRuWTlYYlRrTXZ3XzN0ekNncTlRRmx5MzhLSzFB?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "DigiKey plans $100 million expansion at Thief River Falls facility",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-12T07:00:00.000Z",
-      "summary": "DigiKey plans $100 million expansion at Thief River Falls facility The Mighty 790 KFGO"
-    },
-    {
-      "title": "ShopRite supplier seeks major expansion of Woodbridge food warehouse - Central New Jersey News",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOenc1bURkX2N1SFFQM3I4UWZ5OVRCcjlhM1B4dXNrRnJBWlNNcUNwTE5kU2dyQ21SX1hteTdBTDVsQmNHZ3NDMnI0dW4wWXZfbHM4elp3OG5NZ216TzlpZE5jR3FKRU5Ka1loalI1d1otLWxrYzlpbER3NnZSSmthV0FXM0dKZmR5ejlCWHNWWnNpT3JhQUJLWUstREtQU053Z0NpSUNUUmZWc0NhR2YyQUgzWFdfbHJmUW1Od0NERUZIQ1UxcjcyQkI5bw?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "ShopRite supplier seeks major expansion of Woodbridge food warehouse",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-12T07:00:00.000Z",
-      "summary": "ShopRite supplier seeks major expansion of Woodbridge food warehouse Central New Jersey News"
-    },
-    {
       "title": "Walmart's Fulfillment Center to Boost West Coast Delivery Reach - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWTBZemlGYjBBTFdwWHk1aGl4ak50cVJwNVRyZHFaQVVHUkdpMlYxSjdpMVNoa3ZabXM1b0tKZjdZclItVFB4c3o0YlpCUWRHdUVwdkhnOTA3Vy1BdC1XR0VycENBVkpkSnQwYzEwWTlva3AzNkoxSGV5Z1VEX3hvampRZjlLbEVWb2w1d1lPU29iYVNWN1Zia092Q1dFM0FCLU1xSm9n?oc=5",
       "source": "Google News (RSS Search)",
@@ -6409,22 +5789,6 @@
       "signal_bucket": "low",
       "published_at": "2026-10-09T07:00:00.000Z",
       "summary": "Walmart is wrestling with the high costs and complexity of automating its warehouses Quartz"
-    },
-    {
-      "title": "Sweetwater marks milestone in $36.7 million Fort Wayne expansion - wowo.com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaEgybjhoV3o0RFU4NnZvbnlBVDBqbzA5WEZ3LVlha3FkWWhWS0EtZEhyTGN6eWU5SzlEZi1UUVM4NVFmNElMU2RjTTU5ZVNCSEg3R2RxSkxDVWJPTTc3WHduRE1jeGlaZmk0TlZ5UGpKenpEUEdkQlFqRlJSRTdKemRWeUl6eGll?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Sweetwater marks milestone in $36.7 million Fort Wayne expansion",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-09T07:00:00.000Z",
-      "summary": "Sweetwater marks milestone in $36.7 million Fort Wayne expansion wowo.com"
     },
     {
       "title": "Warehouse robot maker Ultra Robotics bags $62M - SiliconANGLE",
@@ -6517,70 +5881,18 @@
       "summary": "Walmart opens automation-infused fulfillment center in California Digital Commerce 360"
     },
     {
-      "title": "Sweetwater tops off $36.7M distribution center expansion - WANE 15",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVXI3Vm5sNmc0UmFKWnBNMVpjVnJTSjRnbHNORU9LTkVabEU2bnFnMnJ1blpHbjJ4d0x2WmtMSlNvcGkzdnJmZ0FYcV80MGZsRVg1dVlGX2NUYm05cGpVWDZjQUlEZFNoUVY4SWJaTktEaWZjdFFaQUZwNWhmQUNCNW5zdkZuT2dEWnNxWFFFSk1QR0ZJSWNmQtIBngFBVV95cUxNTThvdGFnc1AtMVMwN190T1pPbHVhaFBJQVNZcEhPQnVVQWw2bENnU3M5Si13MXpkcW9DWkplTWVEMkRTZXFNRTB2azhWVF85N1dpU0dHSmE1eTVfOUlmWEV6WmZiVVlzdEMyMEs1MG00ZHdTeHdDV2hFVUhLS1hLZU95UFZsRFd5ZTd5UThZam51SldRYVkzQmFVYTg2Zw?oc=5",
+      "title": "ITC stock falls over 4%, among top Nifty losers as Rs 9,437-crore block deal follows GQG stake sale - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOOS00Zm9ESm8xVnpjU3ZQdVZjWVIxWWlhLVRZM1UyZF9EM3Y4V2owazFjQ2JxU3ZtQUQ5S280Q01veWVKbnlXanBaRndRLVpSVTZ4QnNyeDRSRks2Z2lOd1pveFhoc0JDb0N3bVZ1RFVhTGNNdTlHYlRQQnNyQk5tOUdvZ2dpNVY5YUhtX0NKdDhlUTl1a21oZVc4MGRoc0tBbzcyOTdMNk9ZOXJNNW9WU1Rsc2NMMzV0OC1Ja3JqV1h2dTQybkxQb1NieURSWEJleG44ZnE3eTVVb25HR01xLTB1MXZpSGRyX3Z6RNIB8gFBVV95cUxOeUJIcXlVWU90ME5xVVpwZ3NueHdrbWFaeWNkdXl3YnE5bjVYSVZRMFlGY1ZRTHQtUFdEM2g4ZWRnOTZCSnAtNnFnYXdhMXNRU090bXdVd3pLdnZ5ZDEzZDV3cHlFUXJSejE0anZXSHVxYllaWHU4VWVCVi00ZWM4YUNyajNtcGN6UV94Zy1nc3MwcDRUOEtpYnpRSndxR2dzeTh6ZHczczlPYVA0ZDVkeERsczllNEhmYzFuWVZPYjNmOXZiY2NsMEx0NWt1T2pFRFJKQzIyTDJPX0ZMMHpldEZrY2l6LXdMM0xOUWpLOENsdw?oc=5",
       "source": "Google News (RSS Search)",
-      "company_guess": "Sweetwater tops off $36.7M distribution center expansion",
+      "company_guess": "ITC",
       "matched_queries": [
-        "distribution center expansion"
+        "AS/RS"
       ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-10-08T07:00:00.000Z",
-      "summary": "Sweetwater tops off $36.7M distribution center expansion WANE 15"
-    },
-    {
-      "title": "Sweetwater tops out $36.7M distribution center expansion - Inside INdiana Business",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMHAzdU9wSXdDZFJvM0JfZ1JEbFNyVG1LU1FFZ0dESHNCeXJjRmFzbXdHUlZyWU54VTlERXRrX1hiREczUlVvY0JnXzlBQkFXcDhXYkJVeDhKdU8xSEhpblFmbGQ3a2M3cVdDZFltX09GNEVQeFFKVTRuYmJaMkVBMlZHRWVDY0ZsdVRiMHFzUFE4ejZuM1BCUS1VM3dtYnllWG90aQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Sweetwater tops out $36.7M distribution center expansion",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-10-08T07:00:00.000Z",
-      "summary": "Sweetwater tops out $36.7M distribution center expansion Inside INdiana Business"
-    },
-    {
-      "title": "Clark Distributing plans Owensboro expansion, opening space for hunger-relief nonprofit - The Lane Report",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWl9aUlpDdGJGdHNWUGZxeGpFYWMxaDBUR0dOdnc3b2xBaGtxWUV6OVBlSjc3S3pYb0VsVVhfX19YeWNDdlotd2JSOEw3S2hpVUsyMFZLOWJLT0tnWVY4UHBoUEtiY1dXdzN1eGFGdFJXV2NhUWxxVF9vZHRvM3Z1dklsMXNtamFETmVCcFRkUTdlRE9xcU1yR3RmYTJfWWZVbUE?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Clark Distributing",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
+      "tags": [],
       "signal_score": 0,
       "signal_bucket": "low",
       "published_at": "2026-10-08T07:00:00.000Z",
-      "summary": "Clark Distributing plans Owensboro expansion, opening space for hunger-relief nonprofit The Lane Report"
-    },
-    {
-      "title": "Diversification helps fuel expansion at Sweetwater in Fort Wayne - News Now Warsaw",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVlRtSDBWbmlYS2F3bjdFa19KMmd6UjZ4MlY4NXR6N0VPYnEzZldYMGhpWWcxd3lxSGhMY1RfUDYxUmNXb2ozdkNETFB3Y1lKUkRDMkJDbW9MSk1QZndKOHpFWUo2UnRzYko1OFVRRGJLUWY1RTY0U3V6Q1RheWY4Y2thYW5TWFpFVXF5ajgtV1FjTjY2YWZ1NWdDaw?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Diversification helps fuel expansion at Sweetwater in Fort Wayne",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-08T07:00:00.000Z",
-      "summary": "Diversification helps fuel expansion at Sweetwater in Fort Wayne News Now Warsaw"
+      "summary": "ITC stock falls over 4%, among top Nifty losers as Rs 9,437-crore block deal follows GQG stake sale Moneycontrol.com"
     },
     {
       "title": "For Walmart, Replacing Humans With Robots Is a Multibillion-Dollar Struggle - WSJ",
@@ -6662,23 +5974,6 @@
       "summary": "Global Material Handling Equipment Market to Grow at 5.5% CAGR as Warehouse Automation, E-Commerce Expansion and Smart Material Handling Technologies Gain Momentum, reports Maximize Market Research PR Newswire UK"
     },
     {
-      "title": "Sweetwater places final beam for distribution center expansion - WPTA | 21Alive | Fort Wayne, IN",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa2s1SGZQYkh4Y3FlcWpEbGNyYnNBVTROZXZfSUxDRm5kSzMtVk03MVJqSENzTTg2eEp3aDgxMGNNTTdDNW9BTGJfTGRrc1ZGQW9xeDFnQUpfSG11a1luMG04MF9IM3FtN01BdFZDbXNNZWtXaHVYc2daLWxEdGFmME8tbjJQVFFaMXgyYm11c0VwTGNocFA4enZPXzRyeGM?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Sweetwater places final beam for distribution center expansion",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-10-07T07:00:00.000Z",
-      "summary": "Sweetwater places final beam for distribution center expansion WPTA | 21Alive | Fort Wayne, IN"
-    },
-    {
       "title": "Tractor Supply opens Idaho distribution center with automation, dedicated AI team - Supply Chain Dive",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWm84SkR0eHMtTjJRU01sMWVYbzR2Z0I1d1Q2T09YMTZnN1lPaGw3M0RNWEZRWVFUU3ZSbDF1VG9MOHF5cDBfT09pQjVFS09DUUNNanZxU2dESGw2blBGMmZLMHptdS10WE56bXFhZXpHOWplZGN4dDBheEJqWlhRdVRyczZSMkhFSEpHaVE0cXI4dGw1SENraDhJaXktTmVGaDZfb3ZUdUg1X3JKVU41NnRyeGs1TDRGRHBV?oc=5",
       "source": "Google News (RSS Search)",
@@ -6753,53 +6048,6 @@
       "summary": "Davinci Micro Fulfillment Expands Network, Opens New eCommerce Support Facility in Pennsylvania The Des Moines Register"
     },
     {
-      "title": "Amazon’s Chicago Expansion To Continue With Same-Day Delivery Hub Near Goose Island - Block Club Chicago",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOLXVPdnEwWHBNUVpuNEtLZ0NudTB3dWpON2ctWEtQRHlJSVFOLWVwQzdvcGs0azdWME4zUFMxQXdhdGYwR1ZDeWZKbHRfeGhDVjVrSk5qbHdWbWp1bEVfajNoeXVaRklLNjI4eDgtQUNhczk3OHVUaENKZ1lucVg4WXhUV1V2ZkNqZmRIV2xHWmVMcDQyMnM3TlFwemFpazFpNTd2c2Y3Vi1TMDAwd1lGX2RaN29iWTYwRzRzRFpOOW8?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Amazon",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion",
-        "ecommerce"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-06T07:00:00.000Z",
-      "summary": "Amazon’s Chicago Expansion To Continue With Same-Day Delivery Hub Near Goose Island Block Club Chicago"
-    },
-    {
-      "title": "Industrial Supply Company Plans Salt Lake City Expansion Amid ‘Record’ Growth - Industrial Distribution",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOFZIUHB0U0lsTXNkTFVrbENuXzEzU1VKR3VFWmVra2Q0WmpMa2htRjlUdFdRYnhjSEN4YkU2b3QySTllSm5vZGdwYk9XVUJhTUFzaU1SZ29OR0lBQ0NoVndXdUJQelI2OHJrWlVrRHF0V20yYmpJZG9UU3J0YUtwZkpCOTNlSUJDTDMtZGdFaU5vUFRSemtZVmhSX1VtRzBFa19Wazc3ejVRNTkyYkF0MUx3RnVPaXhIZTJVWWp2Unp1dlplVWNHbFNSOThHXzdLUFI5WGlXcDhGV29PaUE?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Industrial Supply Company Plans Salt Lake City Expansion Amid ‘Record’ Growth",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-06T07:00:00.000Z",
-      "summary": "Industrial Supply Company Plans Salt Lake City Expansion Amid ‘Record’ Growth Industrial Distribution"
-    },
-    {
-      "title": "S&S To Open Distribution Center Near Phoenix - Advertising Specialty Institute",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUk8wWmRyaWRNejRpeFJUR3lfaE9zRjF5QUtpYzB2WDRxcmhLcWM1NXBjVURIRzU1d3J6U3JtRUZSWXltTXM0MVFkOEdqR2UyaU10Y09kbjcxMXk4TGZzRFllVFFVeUxYcU9Lb3JDcUtVTUVhSGIyRlUxMHY4VzBnYlM1c1NaM2hEeGV0czJZeThSRm0zcWJWRGpaV2EtbnA3cWlLVVluOURpR1k?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "S&S To Open Distribution Center Near Phoenix",
-      "matched_queries": [
-        "new distribution center"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-06T07:00:00.000Z",
-      "summary": "S&S To Open Distribution Center Near Phoenix Advertising Specialty Institute"
-    },
-    {
       "title": "S&S to Open New Distribution Center in Phoenix - SGB Media",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lYlNoZXYxSXhkMzI0ZU5Lb2dIdVlHeEZ1S2xOVmRhUDNkUDlrWmkwVGZ2aUt0SmpoNDFLVmR4ZWdSTU5ZZW01ejRVeXJPOVQ2TG4xM1RMdmpwMVBuUHlkUjhWbUs3Y3JPbkl2aTBXQWxWZXhWaERvbQ?oc=5",
       "source": "Google News (RSS Search)",
@@ -6817,6 +6065,20 @@
       "summary": "S&S to Open New Distribution Center in Phoenix SGB Media"
     },
     {
+      "title": "S&S To Open Distribution Center Near Phoenix - Advertising Specialty Institute",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUk8wWmRyaWRNejRpeFJUR3lfaE9zRjF5QUtpYzB2WDRxcmhLcWM1NXBjVURIRzU1d3J6U3JtRUZSWXltTXM0MVFkOEdqR2UyaU10Y09kbjcxMXk4TGZzRFllVFFVeUxYcU9Lb3JDcUtVTUVhSGIyRlUxMHY4VzBnYlM1c1NaM2hEeGV0czJZeThSRm0zcWJWRGpaV2EtbnA3cWlLVVluOURpR1k?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "S&S To Open Distribution Center Near Phoenix",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-10-06T07:00:00.000Z",
+      "summary": "S&S To Open Distribution Center Near Phoenix Advertising Specialty Institute"
+    },
+    {
       "title": "S&S Strengthens Distribution Network Through Investment in New 500,000-Square-Foot Phoenix Facility - Business Wire",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUHBqbjhNYXVDd1VoXzVVbzRMcTZ3R3RTZWFFdlBFYU9jQ2EydHBTZnFsVkpUWXdfeHh4VkVLWERSZVdjVU9HN0VpSmJDYS1OLTFrRGhUaV90dEMtOXJ0dnZ4NFRzSGY4NjNEWDhTajhZd2pDRk13LUxNRTExaFhuWTJfLWNPWDJVazBBRXhERnhnV0FmZXBUYTN2TDExQ3duMkJnSmx1dnR2MXN3UEQzVmlaTnlhRGZscDBaV2puWXQ5YnNjQUk5QThTVEFnY29TellSODJhYzJuWXluSTBvOWlPQ05fRVI1bUE?oc=5",
       "source": "Google News (RSS Search)",
@@ -6829,22 +6091,6 @@
       "signal_bucket": "low",
       "published_at": "2026-10-06T07:00:00.000Z",
       "summary": "S&S Strengthens Distribution Network Through Investment in New 500,000-Square-Foot Phoenix Facility Business Wire"
-    },
-    {
-      "title": "Expansion of Wrexham Distribution Center / Thermotraffic Ltd. - ニチレイロジグループ",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5DcjVUQmZJWDd6dU02WmdZWWRnV3Vualc2cUI3Yjh1NDRVUjE4RnAyWmQ4aUtUVmloZ0dhVm92dThOdWEtVGl5amhxeVpPeldaeEh6RXVBeXVpNnZQX2lVVjhtSkNaSUdtVVVCUXg3Y1c?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Expansion of Wrexham Distribution Center / Thermotraffic Ltd.",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-05T07:00:00.000Z",
-      "summary": "Expansion of Wrexham Distribution Center / Thermotraffic Ltd. ニチレイロジグループ"
     },
     {
       "title": "Hanuman Ansh effect? Kainchi Dham sees massive devotee rush as Rs 423 crore movie's director urges caution - The Economic Times",
@@ -6903,53 +6149,6 @@
       "summary": "Tickets for India-Uruguay football match now as low as Rs 199 The New Indian Express"
     },
     {
-      "title": "AutoZone hones in on domestic distribution network - Supply Chain Dive",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcjQyaUN1dXYzc2VfQjUybXN4cVZvaXdROWVKdW96ZlRQS2d0X1FTTFNmakFqdGswa2dhemZTNkJWOEIxeUFnUWdsZXJ5eHh0V3JGRHlXYTBYUGpXaVBPbEU2NUthNFREYUtQTXNWeGZKQkV4VmZZRHdaRlYzTEJNaU42anNDRzZnVTB1MVZCOGhZbThOV25VZWJCZw?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "AutoZone hones in on domestic distribution network",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-02T07:00:00.000Z",
-      "summary": "AutoZone hones in on domestic distribution network Supply Chain Dive"
-    },
-    {
-      "title": "Riverside County Planning Commission Delays Mead Valley Boundary Decision Amid Concerns Over Warehouse Expansion - ie community news",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rX284SVIxNkZWbk9OanZMZXZNN29NUTZvdHk0MWg4OVpyNkJKbFlPUm56NkNuRXNCQjFveHI2eDZMM1FKZDNTY0hSb3FQeVVtWVJGM1VkQVNzQ0p5R0xOcU1qODNJQ0JxQlU2bnpGLTlGUQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Riverside County Planning Commission",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-10-02T07:00:00.000Z",
-      "summary": "Riverside County Planning Commission Delays Mead Valley Boundary Decision Amid Concerns Over Warehouse Expansion ie community news"
-    },
-    {
-      "title": "Economic development: Southwire breaks ground on $256M cable production facility expansion - Commercial Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZkxiMjZDVGxjRVBwV3l6TklhaWFUci1IYm9rOERGbDVvcHBQRE5FVUlYekE0N0hHQkExQ09BdGtoOW54MV9kUXFvaWJFNnBnb3c1WllJaGtlemFUcEFuYlVhN1EzNk5JdnUxUjA0WjRwRUZjRW1fZWJJWnFCaWlIbGR3bGktRDZETlNUZW9XNDlyUGIyR3MtUlV0U2ZCclV0NGlEX0RQYThzMndCR28wUW1wUGRLMnM?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Economic development",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-02T07:00:00.000Z",
-      "summary": "Economic development: Southwire breaks ground on $256M cable production facility expansion Commercial Dispatch"
-    },
-    {
       "title": "Now Open: A New Home Depot Flatbed Delivery Center in Westminster, MA - The Home Depot",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPajFvdkxvQWxrazlwMEZ1TU5iNlNCWFVGdjU4STg0YjE0YUVzVlBoeGNxUEpVVkVYYUh3VDBNOGF2QjlzQWxFRjNfdnlYWHdodEwyTng5QjZRTDZoTEdRV2oyWEpCZ0xGVjJSemR2MVljUnQ3Z1ZYSmJpV1VCbV9uWVg3bzJqLWFqalZGMlVjcDl2SUdMNF9wdnl2Y1hkZGhROFEyc2dWNk9uZEE?oc=5",
       "source": "Google News (RSS Search)",
@@ -6964,28 +6163,11 @@
       "summary": "Now Open: A New Home Depot Flatbed Delivery Center in Westminster, MA The Home Depot"
     },
     {
-      "title": "Can Chefs' Warehouse Margin Expansion Continue Through 2026? - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNd2NCdkhQcE1tWTJfMDZTVkRFakFXV1B4Y0ZEdzFxZ0lnLVFoQWlEQ3NVdkFJS2xkbE9iSk1HNHd3dFhwNDRXYkZDRGhQMW1RbEotQXM1cVRNS3ZOMFo0NjBRekZ0X1NxRlNycER4ZDc0LVYyRFktQjJ5dkpvaC1FLWZvZEl1Tm5SU0JpNXNfN2tBN0M2Rlp5Z3gtYUJuaGZzQzdrUlp1MXRuQQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Can Chefs' Warehouse Margin Expansion Continue Through 2026?",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-01T07:00:00.000Z",
-      "summary": "Can Chefs' Warehouse Margin Expansion Continue Through 2026? Yahoo Finance"
-    },
-    {
       "title": "AutoZone Invests US$183 Million in Guanajuato Distribution Center - Mexico Business News",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWjg5QkdaZGlBU2NyZHJHZVBiaFNrVGJ6Qk1xMm9yTVhOV2x1dDdlM05DOTBia3BQM1FMbzJHMjhlR08yRGEzX21wN29SdTM4b3Rxbzk3NHFsY3ZGdXVWWkpHNmlpWWZkUEN0dmZEWTNJaTZ6aTdUN1pyR0xhZGstUHNXLWxNdWR6Qm1sdDd0VndkWXh4OGc4dXRXQ3dRT0ZqZmtoN1hObk9ub2U5VUQyam9pclFhZw?oc=5",
       "source": "Google News (RSS Search)",
       "company_guess": "AutoZone Invests US$183 Million in Guanajuato Distribution Center",
       "matched_queries": [
-        "distribution center expansion",
         "new distribution center"
       ],
       "tags": [],
@@ -7056,71 +6238,6 @@
       "summary": "Destro AI raises $8M to coordinate mixed robot fleets in enterprise warehouses SiliconANGLE"
     },
     {
-      "title": "New Sheetz distribution facility in Findlay anchors company’s Midwest expansion - WTVG",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd2I4YzhmZ3JQRHlCQXJDTlhMSFpySzlfZ1ZqYVQ1alZSUTRrZ0tEMmI3QllBc3dWanExSzhHQi1LV3pTaTg2SXkzeFFjbmNucU5kbHdNMFIxZTBQRVJVMlZtNEptX0FPWmRCYmJYTEYydzdWM05hOUs2d2c4SHBqQnNGWm0zU3E4ZDE5MVFheXRWNEZISkNzM0YxX1NoWXAzSW5OSV82cTVZQzFVNkHSAcIBQVVfeXFMT1Z1M2x5d3dBcUh6S0hnWWg2ZGdVVWtIM2RCNjROU2E5ZmVhYjV6Y3JVSElfWURPQ2M0WUhRWi00UmlPdW0talA0Snd0LUlRMjYzeVlCZWhZaks0aHZPY3BWY2Y0blZWZkhia2NwNXp5UU5XcGNjaVhURTB3Zzh1dE1DMTBuN2h6VGk4MGo0SHN4OHFldGtWUEJMLVZrbEJzU2tmcy1xcW9iempfOXhkMVFRWlZaZ1BuallINnVQZkdYWHc?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "New Sheetz distribution facility in Findlay anchors company’s Midwest expansion",
-      "matched_queries": [
-        "distribution center expansion",
-        "new distribution center"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-09-29T07:00:00.000Z",
-      "summary": "New Sheetz distribution facility in Findlay anchors company’s Midwest expansion WTVG"
-    },
-    {
-      "title": "Sub-Zero wants 800,000-square-foot warehouse expansion - In Business Madison",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPM1FxUnJOZG1RLUJhakFWb1A4Z1E4MW1sdWRrY3lBYk9scGl0cEo4T1M0aGNTcnYxaFZzU3lxRkJWR3NjcGpxRTRSSWlPTVdjSXhjaXUwVWRsRDYwQllTMG9NSl80eUlsUkxlUTlnOHFqai1IRm9Bc1BRWkVXc2diQkFn?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Sub-Zero wants 800,000-square-foot warehouse expansion",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-09-29T07:00:00.000Z",
-      "summary": "Sub-Zero wants 800,000-square-foot warehouse expansion In Business Madison"
-    },
-    {
-      "title": "Food Bank for NYC secures $6M to expand, modernize Hunts Point distribution center - Bronx Times",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QUmdvN21fSFMxdDRGTy0zR25jSU15S2d3NnY3U0p0Yl9hTjJBd0taOXRGXzR4QVM2c05La01HQUlVc1E3VXE2MkxJWHRobzFrTGlUN0oxaWRDbjBzcGwxWTVoMklVLWFyR2phWkN1VTVKa1RGOUE?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Food Bank",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-09-29T07:00:00.000Z",
-      "summary": "Food Bank for NYC secures $6M to expand, modernize Hunts Point distribution center Bronx Times"
-    },
-    {
-      "title": "Sub-Zero eyes behemoth 800,000-square-foot warehouse expansion in Verona - Wisconsin State Journal",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaWR0cjFxTkhoVVJMbkVEQ2pSMEQ5WXl6R1B4b3JsWl9NQ1lyUDY4Vm5idkdETWRzUV94VUlTcjMyQ1dnd0VyNUMya1c4dzBlZHk4dF91UjlrZEo2S3dCNFd2cEpFLWNPNF9CNUd2aV9vVjc3Yk8zYmJNS0RodEJxaW1pLVNwMUVJTEQzMzhSLWhUZUU?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Sub-Zero eyes behemoth 800,000-square-foot warehouse expansion in Verona",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-09-29T07:00:00.000Z",
-      "summary": "Sub-Zero eyes behemoth 800,000-square-foot warehouse expansion in Verona Wisconsin State Journal"
-    },
-    {
       "title": "Sheetz shows off new Findlay distribution center - Toledo Blade",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWTR3ZHdMTExwTWtWR3pGRjMtWUpGNUhZYXB4RmsxTF9hdHV2UWNGUGVmM0F0d1dQUWFjTHJpdjhsMk5wRzhSN1cwY0k5ZVJpaG53UEVoUXVIT2c1NE1KSDFKVnZ0STM3NDh5Z1hwSGE5dDUxZEt1LWdyU1JRb3hlc203dnNscnhRSk83N0xxZzZ5aVZQTi1FeEg4N3lzSENKQW4ySDNRQ2FBdnNJbC1rRUM2UUNfZkw5X19HQ29sNWxEUDNJMm1R?oc=5",
       "source": "Google News (RSS Search)",
@@ -7133,6 +6250,22 @@
       "signal_bucket": "low",
       "published_at": "2026-09-29T07:00:00.000Z",
       "summary": "Sheetz shows off new Findlay distribution center Toledo Blade"
+    },
+    {
+      "title": "New Sheetz distribution facility in Findlay anchors company’s Midwest expansion - WTVG",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd2I4YzhmZ3JQRHlCQXJDTlhMSFpySzlfZ1ZqYVQ1alZSUTRrZ0tEMmI3QllBc3dWanExSzhHQi1LV3pTaTg2SXkzeFFjbmNucU5kbHdNMFIxZTBQRVJVMlZtNEptX0FPWmRCYmJYTEYydzdWM05hOUs2d2c4SHBqQnNGWm0zU3E4ZDE5MVFheXRWNEZISkNzM0YxX1NoWXAzSW5OSV82cTVZQzFVNkHSAcIBQVVfeXFMT1Z1M2x5d3dBcUh6S0hnWWg2ZGdVVWtIM2RCNjROU2E5ZmVhYjV6Y3JVSElfWURPQ2M0WUhRWi00UmlPdW0talA0Snd0LUlRMjYzeVlCZWhZaks0aHZPY3BWY2Y0blZWZkhia2NwNXp5UU5XcGNjaVhURTB3Zzh1dE1DMTBuN2h6VGk4MGo0SHN4OHFldGtWUEJMLVZrbEJzU2tmcy1xcW9iempfOXhkMVFRWlZaZ1BuallINnVQZkdYWHc?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "New Sheetz distribution facility in Findlay anchors company’s Midwest expansion",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion"
+      ],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-09-29T07:00:00.000Z",
+      "summary": "New Sheetz distribution facility in Findlay anchors company’s Midwest expansion WTVG"
     },
     {
       "title": "Recruitment for huge new distribution center in CT includes $5,000 signing bonuses, up to $34 an hour - CT Insider",
@@ -7301,7 +6434,7 @@
       "tags": [],
       "signal_score": 0,
       "signal_bucket": "low",
-      "published_at": "2026-09-23T15:21:10.000Z",
+      "published_at": "2026-09-23T17:46:12.000Z",
       "summary": "New 200,000-square-foot distribution facility is coming to Ascension Parish WBRZ"
     },
     {
@@ -7310,7 +6443,6 @@
       "source": "Google News (RSS Search)",
       "company_guess": "Tractor Supply Celebrates Grand",
       "matched_queries": [
-        "distribution center expansion",
         "new distribution center"
       ],
       "tags": [],
@@ -7332,38 +6464,6 @@
       "signal_bucket": "low",
       "published_at": "2026-09-23T07:00:00.000Z",
       "summary": "Bad Ass Coffee moves headquarters to Lexington, opens East Coast distribution center The Lane Report"
-    },
-    {
-      "title": "PRP Purchases Hyundai Mobis-Leased Distribution Center in Montgomery for $66.5M, Plans Expansion - REBusinessOnline",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc3Q2U0xhV2EyR2l5SER4MGFZYW9nNjRGcHA5UDd6VnJGX3g2Wm5kNk1UWm03a3gzWS1KbFI0TkRac1JOd2tHMEh2V2xjeTBFZ0htNDMzUEViR2tNR2pSTTlkMEI0NkRHSmIteUIwMG55a25pWlZBUEJRd1NjYVdOT3E2YkxqRmRpcnJZdmJ5R2U4bW5sTi0zUjl4UjdoSnBwcDdsMGQ4Ql9FeDNfZzVIYzRWZGZDand4R2szSmpYcWdWQQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "PRP Purchases Hyundai Mobis",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-09-22T07:00:00.000Z",
-      "summary": "PRP Purchases Hyundai Mobis-Leased Distribution Center in Montgomery for $66.5M, Plans Expansion REBusinessOnline"
-    },
-    {
-      "title": "Educational products company hand2mind gears up for expansion in Vernon Hills - Daily Herald",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORVA4VjhNcUVHUVRSY3NBNFRnZmhQUk41SGVjTlY3RHNwMDQwNGp3R0t6dzVBYVJHTnJBdzJudGNib1EwY1NDLTd0YUV6SWxaY2RyUTV6dGx6ZlFTeGtiSW4zZVd0OXVfSGc5b2VickNrYWpMcUtBTFpMeTZSczBwVVBLbTdqSHJ1TjFrVzZVTTA5c2x5RlltLUlfbUR0OFNsQUZRSFc2M0dfb1lJNmYxcjNJVFpuOThRLXRNWnllY1hmc3NManVad0R3OW9kQQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Educational products company hand2mind gears up for expansion in Vernon Hills",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-09-22T07:00:00.000Z",
-      "summary": "Educational products company hand2mind gears up for expansion in Vernon Hills Daily Herald"
     },
     {
       "title": "Sterling And Wilson Renewable Energy Stock Gains As Rs 985 Cr Solar, BESS Orders Boost Sentiment - TradingView",
@@ -7428,36 +6528,6 @@
       "summary": "ECMD, Inc. Announces New 135,000-Square-Foot Distribution Center in Ocala, Florida Red Book Lumber Data"
     },
     {
-      "title": "Camco Chemical breaks ground on 130,000-square-foot NKY expansion - LINK nky",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVVVuamZmNnI5a1g4Q3pqaENJZ2pZWjhOM0cxOV95ZjNJVHpNdmo3Z0hmUVpjdDNMYzZ5eFRwZkZsWU1jbFBYOGI4UXA1d2RScTdKRzVKamdvUWZFOERzQ2FGZFFITmY0SThIek81WnhDOUtTNHlQdDBOTkNpUzBqT3RVLVdyanFnOWZMSWdtbVJKbU13X2x4Zg?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Camco Chemical breaks ground on 130,000-square-foot NKY expansion",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-09-18T07:00:00.000Z",
-      "summary": "Camco Chemical breaks ground on 130,000-square-foot NKY expansion LINK nky"
-    },
-    {
-      "title": "Second Harvest sets ribbon cutting for warehouse space - Manteca Bulletin",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbks1SlNQU09VSGVCWTQwNDg0c0NjWEY5ZzVjaURHM0EwS0RYd2NHNW9fbnM1UmRORkxYRTB0OEx3VHJyRGZweUJ5cmxLVlhMTzQ5dmlLUHRHWng2Qy1jNHNVRGd4ZDhNOWs0dXVlcTF4NWU1SDM1Q1FJMTV6QjBXdmpldms1QmE0UXpvOHBtYXlVMGxlTm1fLVlmTlhOYUoydUZmOFp3?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Second Harvest sets ribbon cutting for warehouse space",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-09-18T07:00:00.000Z",
-      "summary": "Second Harvest sets ribbon cutting for warehouse space Manteca Bulletin"
-    },
-    {
       "title": "FHC Opens New Distribution Center in Chicago Area - Glass Magazine - NGA",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcjVROFZFbDQ4TnJGeEp5aEc1Q3czS0FwRWFVSlpVbVJncms4MDI3Q1ltclN2YWNyenpiVmU5UjV2Wl9CdUwxTWxqak9aaGtFRWwxWjF3T2NxWW1NX2ZkMVRtZ2x6NnZ3dTMxRDUteGV5eFVUaTYyeFZMc3ZkVkpOTzYxREg0QnMxMW8zOVJnYw?oc=5",
       "source": "Google News (RSS Search)",
@@ -7489,20 +6559,6 @@
       "signal_bucket": "low",
       "published_at": "2026-09-18T07:00:00.000Z",
       "summary": "A Leader Emerges in Warehouse Robotics Nanalyze"
-    },
-    {
-      "title": "DLA finishes global logistics system rollout after years-long deployment across 24 sites - Federal News Network",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNDBIdHA4a1RIRlEwdTIzZGNKS3ZGM3g5eVNXOG5qbV93dl9GdF9PTkc0VktiUVdwaVk0U0dzY09nYmJPak5IWTRsaTlRRVM5dlV0WGxsZkdaTlVySTJDYXV2UXlSS21qZ0xRN3ZyYm93UlQ1SEZWYldfeWUzTWozSVE2a092VzExWFJzX2Jrd1VkRmo2TTNwRDczVHFaN3c3RmM5Rm5KMkxrMjQzY1BsNnB4eTJmTmtaMG9Xa05ZS1Q0Y3VncldmRk1oeW1ocUczUU44?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "DLA",
-      "matched_queries": [
-        "warehouse modernization"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-09-17T07:00:00.000Z",
-      "summary": "DLA finishes global logistics system rollout after years-long deployment across 24 sites Federal News Network"
     },
     {
       "title": "Ross Stores plans to build new distribution center in Bakersfield, investing $500M - KGET.com",
@@ -7567,6 +6623,20 @@
       "signal_bucket": "low",
       "published_at": "2026-09-16T07:00:00.000Z",
       "summary": "Tutor Intelligence launches second-generation intelligent warehouse robotics with a classroom to teach them SiliconANGLE"
+    },
+    {
+      "title": "The Importance of Balancing Technology with the Human Experience - WWD",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHJfMEdSWXFTcU1xWmtqRGp5NUdDMUVwQkw0TmNOLWNCQ0k2bWhvNVh6TlR5TzFSOGZpSmM4aXJhOVctSzZwb0RYSHZTeTg5TUNKbEN3TXpsZGlVVDJoSEtPaEllQzhCRVhQdm11ZjJESk1kSnpaMmlkTTdDUFVxd2FUa1IwR0tKMDF1NHpmcGJuZkRPSzdZcTF5NWgyenJmeTR4MGItZnR6S2VkQTUw?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "The Importance of Balancing Technology with the Human Experience",
+      "matched_queries": [
+        "warehouse modernization"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-09-16T07:00:00.000Z",
+      "summary": "The Importance of Balancing Technology with the Human Experience WWD"
     },
     {
       "title": "Look inside Central Oregon’s first Amazon distribution hub - Bend Bulletin",
@@ -7652,6 +6722,7 @@
       "company_guess": "Automating the mess: What a million warehouse robots can teach smaller operators",
       "matched_queries": [
         "warehouse automation",
+        "automated warehouse",
         "warehouse robotics"
       ],
       "tags": [],
@@ -7659,20 +6730,6 @@
       "signal_bucket": "low",
       "published_at": "2026-09-11T07:00:00.000Z",
       "summary": "Automating the mess: What a million warehouse robots can teach smaller operators Supply Chain Management Review"
-    },
-    {
-      "title": "Saval Foods breaks ground on new headquarters and distribution center in Maryland - NottinghamMD.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSkM4SDJFNS1mTTRBaVBVVnk1SkVOekVfb2swQ1M5RWVxRTBmQ3hEWGJZU3JaWjRZS1dSajF4bENMLW42TnFWT3JONl9jNllncGl5aVNEWGtJVHBQZVdmOG53bFd0ODVKV2FHZHIwYnpFUFNHaHZmdXlvd2IzWlU4Z0h1amNleURxa2w2YV9CaUR6ZlRkeFcxQXpjcUY4RWRGSXNLRnZLRVptMDN5VzMzWjE1eWJqM1hKSEE?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Saval Foods",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-09-11T07:00:00.000Z",
-      "summary": "Saval Foods breaks ground on new headquarters and distribution center in Maryland NottinghamMD.com"
     },
     {
       "title": "Uline Prepares to Open Massive Connecticut Distribution Center - Distribution Strategy Group",
@@ -7731,23 +6788,6 @@
       "summary": "PU achieves milestone as Rs. 4.15b revised PC-I approved by CDWP... Punjab University"
     },
     {
-      "title": "Canac selects UgoWork to power its new Drummondville distribution center expansion - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTTUzVHFZMDBSU2dpNUttY0RlVVZEdDhCdGVma1cxaWJjNk4zY3BBSDZyYmpNWGtpcW40aWpoMkgyVVF4b1ZpeEVzbUp4MUpRMXkwZWxWcmNxRGh1aS1JTkE3c3UyTDlmOTJ4SWVaaGRtMEY4ZlY4TDB1TnpXZ2Rna2ZVX1RuQ0hocmJGU2lLcEtoWGJ5cGlhMC1IbXFsZHM?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Canac",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-09-10T07:00:00.000Z",
-      "summary": "Canac selects UgoWork to power its new Drummondville distribution center expansion Yahoo Finance"
-    },
-    {
       "title": "Saval Foods breaks ground on new headquarters, distribution center in Howard County - WMAR 2 News Baltimore",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbUEtZ1B3NE5YLTdSNnlpOEg2RkJNZlV3cGZGTWdJdHBqUS0wRGZhaDNCeF8wZE9LN2YtY3FKZ19kWWpDcnNObFpQMXhmYkhtYmNmb2xjZmJoTjRiVG55ajk1LW51RHNBX255dE5VSloycWZFc3F6bVk4ODFsREJpMVJLZ2RwLU4ySXM0MDFiTy16SjF5b001YVdlendBaG9sQWdJaGxWUHRIcGhBekphTnNBY3pZYUsteGc3SjB1RkUyTjRianF5azEtcXpvcUU?oc=5",
       "source": "Google News (RSS Search)",
@@ -7796,28 +6836,11 @@
       "summary": "Shein opens huge new distribution center in Indiana Yahoo Finance"
     },
     {
-      "title": "Albert Heijn gets space for substantial expansion of Geldermalsen distribution center - Warehouse Totaal",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRzVHRHVobnNQYjFGdmx2SktIc1lrcm53QnJiVVdCdWVDaTRUWjl5M2NvWWs3eTE4ZllUSG85ZzRINDIzOTFrMXJzTUluVTAwaVhQbDFMVE5sRmhrZ0pILU5oS0dqN1VGM09KUzdNRzZUMEk1bjl3ZlFzaUpROTN6OGMyc0NndVJkazVtSkhEdGMzLTVvWVR0Q0wyS3FoYy1NdC1JeEItb1VQbFZCRk1SMk5JN1Y5blM2Y3o0VzhsZzE4eDhLWk9lTmEzX2o?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Albert Heijn",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-09-09T07:00:00.000Z",
-      "summary": "Albert Heijn gets space for substantial expansion of Geldermalsen distribution center Warehouse Totaal"
-    },
-    {
       "title": "La-Z-Boy plans $23M Missouri manufacturing expansion, distribution center - Supply Chain Dive",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYW14aS1yMTNNbGpycUN3Ni1UVVFMQXQ4cnpoUmRrV1p6bURUdXM3eXZfTFlqV2tFaUEtQTJfRk1ZcmNYWFBjeWdMamdaSWdObGtab1pjNTZydGRaRTBtb2R4SHgxQWgySDd3SHQ0RVBYRWZCUHAzR0pWTExrdWZsaGx1RGVudTliSEVkWG44TkxYak5jVjcyM3NwQVBFb2JCNkhjUkpwRWlFOGwtUF9KY2VGRDhaYlE?oc=5",
       "source": "Google News (RSS Search)",
       "company_guess": "La-Z-Boy plans $23M Missouri manufacturing expansion, distribution center",
       "matched_queries": [
-        "distribution center expansion",
         "new distribution center"
       ],
       "tags": [
@@ -7827,22 +6850,6 @@
       "signal_bucket": "low",
       "published_at": "2026-09-08T07:00:00.000Z",
       "summary": "La-Z-Boy plans $23M Missouri manufacturing expansion, distribution center Supply Chain Dive"
-    },
-    {
-      "title": "Tesla Austin expansion rolls on with new Mustang Ridge distribution center - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUWpiVWU3NERWT2E5VlhIYkZtaVBCQTh5T3VGOE14amVwZ0ZKTFdXUkpxLUtJY3lVTk01NHB5ajRyM20tdjJvMVA5cW42MHJnTWpVYjRWSTdISDl4cG54VnVJWjlXeTVrZXM4cGM1a2ZxUlowLVFia2M2dHRGX3djdjVOQWxMaWFsUVE1WkktczNsWGs0N0VaeDhjNmJIQQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Tesla Austin expansion rolls on with new Mustang Ridge distribution center",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-09-08T07:00:00.000Z",
-      "summary": "Tesla Austin expansion rolls on with new Mustang Ridge distribution center Yahoo Finance"
     },
     {
       "title": "Morrisons Partners with Instacart's Instaleap to Boost UK Grocery E-Commerce Fulfillment Efficiency - finance.biggo.com",
@@ -7875,22 +6882,6 @@
       "signal_bucket": "low",
       "published_at": "2026-09-08T07:00:00.000Z",
       "summary": "Yo Mama's closes on $2M armory site to build e-commerce fulfillment center The Business Journals"
-    },
-    {
-      "title": "Lidl Launches U.S. Expansion in Virginia - VEDP",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51N3U3QlBpcHc4WmtoWmhva0NQVmtUTVo5Q095OGx2WTkxV0Rtd3hNQVJJWHoxVnhOQnlpUXhQbmtiNmFCQUpGdk43MzBGWWJBZ0xLYzhsZ3BCQUpJbEZTa0hrZXZ4bDgwNzRzX2dvR0ctaFVVMWdWX0ln?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Lidl Launches U.S. Expansion in Virginia",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-09-07T07:00:00.000Z",
-      "summary": "Lidl Launches U.S. Expansion in Virginia VEDP"
     },
     {
       "title": "India Smart Warehousing Market Size, Share,Trends, Growth Analysis Report, 2030 - MarketsandMarkets",
@@ -7939,36 +6930,6 @@
       "summary": "3 Things to Understand About China’s Warehouse Automation Market Supply & Demand Chain Executive"
     },
     {
-      "title": "Winsupply Adds Ohio Facility - Industrial Distribution",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdXdraDFyemFVeUNubm14MGpTdnVRQXloMnpBT0U2LXJJSWF0cnFCS01lVXpJd015LURXblBEbzlYTkZLU1ZxMWRlQnU5Z0hrNFJfSU5NX3NsWi1YQ2lUTjZJdkVELVd4MUpLMXh2R3BEek1ISEJham9TTGtUWjJ0bExwc2ZDN1BmSXlKdlpIdzlPb2M1Y3RQaFdWanZfREU?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Winsupply Adds Ohio Facility",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-09-04T07:00:00.000Z",
-      "summary": "Winsupply Adds Ohio Facility Industrial Distribution"
-    },
-    {
-      "title": "Winsupply Adds Ohio Facility as 1.6 Million Square Foot Distribution Expansion Advances - Distribution Strategy Group",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSWMzVmIzdTR0Q2ZfaUJTLWdFSUlyMEVza0YzQ19iVlp2NDRHMldzQ0ZMU2ZlVHl5SnJGR1NxMEdZOWlyZlhuN0NGSGlVd3JEOG9tNVgyekRxVGhoTkRHNTBlWGhRNjNVSnJOZTUxU212djA1aGNwb1RISGlhYkdvNXVxMi1INWk4UGlwVno3RHQxOUdPd2QwdlUtdmFfN0pvcEZOQXNnaHNkSnFFeHhaaVh4ZHlwcW5uSUh4bjlGVE1ucFFickRiRQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Winsupply Adds Ohio Facility",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-09-04T07:00:00.000Z",
-      "summary": "Winsupply Adds Ohio Facility as 1.6 Million Square Foot Distribution Expansion Advances Distribution Strategy Group"
-    },
-    {
       "title": "WOODLAND DIRECT OPENS NEW DISTRIBUTION CENTER IN RENO, NV - PR Newswire",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaVRQVF9YTGdpVFVXQU01S214STdVQk00NzgyM0NUOEwtVFMybHlsY3Zpc01OREY3OXpSS1BOTEM0Wm9pR2ZrVVU3X19PNXlfYjFNV195QU42MnN2NG9ZdmR5emxuTTlyM0hGYWEtLXZlWWFFY0Y5VzNHeTVqRUF4QXlvTVpZb2NjSV9rZXJORGJuVVZQWFRlODZZN1JTUjJ6TEhwUERESkJQM25MZ2FOTVpB?oc=5",
       "source": "Google News (RSS Search)",
@@ -8001,54 +6962,6 @@
       "summary": "When Will Dark Warehouses Become Common? Forbes"
     },
     {
-      "title": "Richelieu invests $15M on distribution center as part of expansion spree - Woodworking Network",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMTVzbmJHVEI0T3hZYmJPTHFqeE9BVTRNNW95X3piRllrV3NJdVNnb29MbVdUeFJlcTFoRTFmMW5OazVhNF84Wm92WmZXckk4N3Fka3czbmRoZ2doN25jdThsWkRjeExiNkhaOWZBVUxZbWJQdTNUOFVSaFYyVVVTSURwRERsNzNZTW0tbnNzWEhlY0pmX2x5NDRRQVg1N3A1WC1ZNzJIN1A2NEJqNnNXX1g1WjJfVDh2dzNuai1SSjdkbHl0bE1v?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Richelieu invests $15M on distribution center as part of expansion spree",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-09-03T07:00:00.000Z",
-      "summary": "Richelieu invests $15M on distribution center as part of expansion spree Woodworking Network"
-    },
-    {
-      "title": "Greenheck Group plans major expansion with new Owasso facility - News On 6",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeGdCUDRfcG1WQUVGT2pWSDRvbktST3FtZ3poNjR0R3NhWk9EQWxwbW1KOVotb3hiNEc1Rm01bC1fXzM2dURUQ0RKMllzaGFJMzZpVXpnWFFOSTkxLTNJcjdyZjlfekhOQTNuQ0VzS29OdkZiU2RMUUpSRHhtYUxRNkdGLUExLUNiWXpTTTFVYjduT3hrV0dsNHlpTQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Greenheck Group plans major expansion with new Owasso facility",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-09-03T07:00:00.000Z",
-      "summary": "Greenheck Group plans major expansion with new Owasso facility News On 6"
-    },
-    {
-      "title": "Winsupply snags Miami Township facility amid major national expansion - The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV2FnTTRZcFVDQmdjVHBJWFNXTEwyNGxIeU04NjItamhlUTV1SGNtODZsSWprUm5keFdoR2FIeDdUdy1QQnZTY2N4RXJNUGwtcFhwZ0JXam1ZUjNuU3R3aGs2dGd5Yy1KNFFseWExTGpSS0VEVFQzNGh0OElQVkdQeWZFU1dJbVQwZjMzUEFQWGZuWlFTMmg0b2QtYlRUOHYtZGFWWU9XVU4?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Winsupply snags Miami Township facility amid major national expansion",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-09-03T07:00:00.000Z",
-      "summary": "Winsupply snags Miami Township facility amid major national expansion The Business Journals"
-    },
-    {
       "title": "Cardinal Health leases Sacramento building for 100-job distribution center - The Business Journals",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHk1WE9yV1ZYdzdOZ19Vd1Mybk5jeEhyNlZkM3NpbGJTM3I5d256dXFsZkxuZFY2VXMyeC0yd3hta2JBUUVjdGhMUFRiQWRzLXNFcWJES2xwUjEyRVJQaktHOER5R1BQaGx1MVQxakxwT25GT2J3WFV0b0RkVWY2Y21HMlk4YkxXR203Z0lPMVlUTjZsbDNTMllvNTJsYUN2ZVFwQ0c3ZEw1aDg?oc=5",
       "source": "Google News (RSS Search)",
@@ -8077,60 +6990,13 @@
       "summary": "30 Warehouse Robots in One Lab? Kenco Tests the Future FreightWaves"
     },
     {
-      "title": "La-Z-Boy plans $23M Missouri warehouse expansion - Woodworking Network",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR3hZVHFpY2I0TkhteXlRMDRIcmpPVjh5OFJrUzk4akpOYmhqeUVOUWxldU9nSnZrQkx2Y0pWUWZ4OXROVnFwZGJpcFpHSFpKTTBvWjV0Qmw2RDBMQmNqOExsal95MjhEc19XOFhJbDVuQ28wNjlwT0IxWkhTUFNrU3F0aFFMaGQ4OEs0RGJYSkpPVldiRzVpYW9GRG1QczVlLWlWWVdZNjhQMHAwUllwM0tZVQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "La-Z-Boy plans $23M Missouri warehouse expansion",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-09-02T07:00:00.000Z",
-      "summary": "La-Z-Boy plans $23M Missouri warehouse expansion Woodworking Network"
-    },
-    {
-      "title": "Plumbing supplier proposes New Haven warehouse expansion - Hartford Business Journal",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1BFTUhfMk05XzNRN1BOendDekxjTHBfTjJOZ0wtVEU5V3ZXVHg3cGNhYnFXYWJJdkZhQ3hpTlhad0RlVVdMU19nUVFCclhrWm5ScHZEc0R1UzA1X25nYzFwX0JraXp4enF4LUhKV19NY1NJN1U5a0NGM2pEUzBtNFpvOWJ5QkpNZzU5NTRvNVZveVRNX190Q2d3?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Plumbing supplier proposes New Haven warehouse expansion",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-09-02T07:00:00.000Z",
-      "summary": "Plumbing supplier proposes New Haven warehouse expansion Hartford Business Journal"
-    },
-    {
-      "title": "Camco Chemical plans 130,000-square-foot Northern Kentucky distribution center - The Lane Report",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTXVpU3RTazAydjFMRTFHcDQtbjhHZEFBUnI5Ql95aXpVbThGSk5wTS15ODR6aG9XamJTSVl5WnZEckwyaFZjSEZhcWg3Z0tBaFp5aXlPbVlPSzQybnZ5R0hJTDcybDFhX0ZqemVJeEpCVjVKUTBndmZ4ejIyOU9jOV95ZkotVUhLTEE2dkxzRnR5M2gzOGFGWkd6Z0JlWEJxcXhWVVZSZw?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Camco Chemical plans 130,000-square-foot Northern Kentucky distribution center",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-09-02T07:00:00.000Z",
-      "summary": "Camco Chemical plans 130,000-square-foot Northern Kentucky distribution center The Lane Report"
-    },
-    {
       "title": "Top 10 automated warehouse developments of August 2026 - The Robot Report",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSEpCY21HZDN1X3B3eFZab3ZuT2ItSzByZFdiOFYwY19DazF0bDZBTjdEQnVsM2huTmVGY0Y2SUZiLTB5aEdnOUJ2alNYbzRxYUoyRFNvWDhXMUR3bl9BcEhvenBLT0FrdzFnQlNmR083Y0VYWnE5YkxnbHZZM3l5ejdkY01kVl9HbzBR?oc=5",
       "source": "Google News (RSS Search)",
       "company_guess": "Top 10 automated warehouse developments of August 2026",
       "matched_queries": [
-        "automated warehouse"
+        "automated warehouse",
+        "warehouse robotics"
       ],
       "tags": [
         "signal"
@@ -8139,22 +7005,6 @@
       "signal_bucket": "medium",
       "published_at": "2026-09-01T07:00:00.000Z",
       "summary": "Top 10 automated warehouse developments of August 2026 The Robot Report"
-    },
-    {
-      "title": "ECU Health finances show gains; cancer center expansion planned - Business North Carolina",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ25IU0FaS3pTZnZiR2NUdnNiMGNyYVA4c3VWZVU3WlNKLTdzX1JRcm9hZWxoQWE5aDVKX293RXdhYmZuR1FfSTFrd2tWZHJfRE11b3Y0QVM4TS05WGdaSDF6ZmJWYzdrQTBoVGc4VFFsNU83NjV1ZmhxbkwxUjRNNFc1eWQ4cEQzZHM3MGlPOA?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "ECU Health finances show gains; cancer center expansion planned",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-09-01T07:00:00.000Z",
-      "summary": "ECU Health finances show gains; cancer center expansion planned Business North Carolina"
     },
     {
       "title": "Amazon's groundbreaking event on new Sheboygan distribution center to bring more than 200 jobs - TMJ4 News",
@@ -8282,37 +7132,6 @@
       "summary": "Walmart to build $1.3B fulfillment center in Georgia Supply Chain Dive"
     },
     {
-      "title": "Fastenal poised to add 250,000 square feet to High Point distribution center - The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZHp4Xy1hUmdpS2wzeGtXemI4RjJsbnBhcWVFRkFCa0JwTVNBR09oeDAwV1VFNXFqNlBuU0dxZmVyQTZ4OS1LOUNvT08zbUJiZEhwOG5TRW82VnJrSDViQmQxZmZRZ0UxQkhKN3NJZFNlQm5JNWc2Um5RN3NVdUlOMWJjZ3lNQURvaTVjaU5VbURrdlhMUGxiX3pQb0prUjNrcTk1TmcxVQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Fastenal poised to add 250,000 square feet to High Point distribution center",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-08-27T07:00:00.000Z",
-      "summary": "Fastenal poised to add 250,000 square feet to High Point distribution center The Business Journals"
-    },
-    {
-      "title": "Guilderland ZBA denies warehouse expansion - The Altamont Enterprise",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcnlmT3VGTEFTVF9LNVlJVU93SlU4Z0tiMUZrRWEwWFJyU2I0NGZ4Z0c2b0pEbWsydTlJbHg0UlRsT1BicndQQ1NQSVJfOHhaNXpDYUNmb0RGZURxb2NZQjVNQ194Z2dLTHhldU1xMjJfV19DQWFYVXRuZmNNdkozMXpYTzllU3QxUlHSAY8BQVVfeXFMTUdKM3NlZEVuU3BZcFlvSzhORmdnQTZSa1gtSGhZbUtlZGNlTDVwTmRrSmhWaVdEb21NMzBZZUFScDY1dmNyRS1MSnJkYjBPckpCTGVCNG5xcGRpcWR2b29ESFM1b1ppeG1GV2Vvem9rR1FIaFctQVFjZHhzaHdLclM0cVJ0Z2phR0NoTHZ5M0E?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Guilderland ZBA denies warehouse expansion",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-08-27T07:00:00.000Z",
-      "summary": "Guilderland ZBA denies warehouse expansion The Altamont Enterprise"
-    },
-    {
       "title": "Meta Smart Glasses and AI Drones Open Warehouse Jobs to Blind Workers - BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94OE0xQ0VpeW41MGZlQWlwclR3OVFEbzBmeTZPaWlrY3FCLUN2bFY3cHpZaUhUUV80QWY1NUR6RkN5ZzZnMnRWd2RoUFlKTnUtMnY4OVg0bEZVbzJGaWhRbnZaVVpQMWtXbkJqT0RUQ3k3SExXM2c?oc=5",
       "source": "Google News (RSS Search)",
@@ -8325,23 +7144,6 @@
       "signal_bucket": "low",
       "published_at": "2026-08-27T07:00:00.000Z",
       "summary": "Meta Smart Glasses and AI Drones Open Warehouse Jobs to Blind Workers BigGo Finance"
-    },
-    {
-      "title": "API International Announces Major Warehouse Expansion - Industrial Distribution",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORW9GQjYxcUpQOUZwT2dYTXRKbEI0dXowMUJMRFlHRlRJbTUtODZacV9sNE9QRjVBQXRQN3NIdl9TdF9uOGdybVBaQ2VzRUJGWDMzMXFZbV85alkydWk4azRJRnloYWNVOUFxb1A0WGJ0RG85Y0NnR2FWLTRjbXJ6dV84bWo5cGhfWVhJUDJELWxNQjVPZ0JsM0I4ZGQ4SVo1NmpyLQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "API International Announces Major Warehouse Expansion",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-08-26T07:00:00.000Z",
-      "summary": "API International Announces Major Warehouse Expansion Industrial Distribution"
     },
     {
       "title": "Amid warehouse staffing shortages, Meta glasses help visually impaired workers get the job done - Business Insider",
@@ -8575,20 +7377,6 @@
       "summary": "Continental breaks ground on automated warehouse Centralia Sentinel"
     },
     {
-      "title": "Grainger Opens Oregon Distribution Hub - Industrial Distribution",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdTN6d0Z4eUQ3cjR2SlRhUE9GcjNGemdsZUV1QTYxc1RacTFoaHlKd24tSkVXcHFqRURnWThFazZwdkVrdzZENVhCa0FnTHNCRGt4VVdLb0Fnb3N0SWs2Sy1XSTZaU3NuZFFrdnpiSzgweUJBT2pqNWJyVGR5Wnk2NjUyRlBZS2NHZzdrS2VyUUtGNzBpMkdjSjZMU2ZCM0VwWS1YVTdHbjVDZHRt?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Grainger Opens Oregon Distribution Hub",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-08-20T07:00:00.000Z",
-      "summary": "Grainger Opens Oregon Distribution Hub Industrial Distribution"
-    },
-    {
       "title": "Warehouse robots are becoming contracted capacity in 2026 - MarketScale",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQVllJTjFhTFo2WlZVOFpYdDZveHdSZzJuUDhkXzJBVmZRVWNBcHdrM3pzRGoxZmp1clRrTEJSSGRlclVXX2hiUnZYc185OUt5blZZRGJWUUlKSG1SNHVkdEpzSnFaZlEtWmpVN05qVU1LZlR6cmFiWll1ZjF4S01HUmViR09EVjNXMzlyMDd5azVNc3EyMFdQY0c0Tlk4ZDFXZUhjT1l3SzVXeGJvWlhfdmRsME5JVVBxX29ESHl4aGxKV3gyR0VTd3kyX3dDSHJSbVlQcVU1Y19jZVBWSHlfaXBXMmRaRW1GUzkwZWdMTEVvcFRtZDNZemU1aTZRNDZVQnc0b2xsOA?oc=5",
       "source": "Google News (RSS Search)",
@@ -8724,22 +7512,6 @@
       "summary": "Pudu Robotics launches new MP2000 autonomous forklift The Robot Report"
     },
     {
-      "title": "National strategy fueling FCP Euro’s $30 million expansion into Jacksonville - Jacksonville Daily Record",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaGZTV1lPM1hZcnZOcnU4d0lYOTdWcGVZMTJodHF2WUk1QjVsVGtPWW91OWdQQmowT2lWMWc3VDhNX3FyUkstMUhzTTJ1WkhNeDRmREZnOWx5Qm96N00xbERRbm5mNXdkdzVrN0M0cVJNd0NjYmdRNXMxTlEwNkZZWkJZa292X1NvRGVBejA4bktvRm90dmZDUm9qNFBzcDRnR3Vob1FqY0dHcTFiQTNqXzJvcWNUTWZXQnZsMHZZZ1E?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "National strategy fueling FCP Euro’s $30 million expansion into Jacksonville",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-08-18T07:00:00.000Z",
-      "summary": "National strategy fueling FCP Euro’s $30 million expansion into Jacksonville Jacksonville Daily Record"
-    },
-    {
       "title": "HelloFresh to Close Swedesboro Distribution Center, Cut 374 Jobs - New Jersey Business & Industry Association",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fNVNyMFBkbnY4M2hVYWtXRThXZDZXeWdMaWhvMEVFMndfRktHOFMzX012MFRBMHJtTF9SdFRiSjR4cnJmQVh0MkhrNW54ZlZCVzRWY0Z6ZE9wcHlCVTM1SUNtWHNNamkzb2UxUWFHWG5vUHVodmk5TDlhNA?oc=5",
       "source": "Google News (RSS Search)",
@@ -8752,6 +7524,20 @@
       "signal_bucket": "low",
       "published_at": "2026-08-18T07:00:00.000Z",
       "summary": "HelloFresh to Close Swedesboro Distribution Center, Cut 374 Jobs New Jersey Business & Industry Association"
+    },
+    {
+      "title": "Hand2Mind Expands Operations with New Distribution Hub - The Toy Book",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HengwLW9pb0x3TE81WndxcklsR1NuSlZwVVZ3Z3dFTVZESXNwWmR3YVhZS1hPaTQyQUxuNXNMdC01MWNwS1YwVWd4NlBhbFZMRjhQdWxhMUg5bUdiUEVlamtHSnpBSENYMjRxeG4zekg?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Hand2Mind Expands Operations with New Distribution Hub",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-08-17T18:23:35.000Z",
+      "summary": "Hand2Mind Expands Operations with New Distribution Hub The Toy Book"
     },
     {
       "title": "Warehouse Operators Accelerate Automation - WSJ",
@@ -8796,20 +7582,6 @@
       "signal_bucket": "low",
       "published_at": "2026-08-17T07:00:00.000Z",
       "summary": "Why Warehouses Are Rolling In More Robots WSJ"
-    },
-    {
-      "title": "Monsma Marketing Expands Distribution with New Fairfield, Ohio Facility - LBM Journal",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQc0kyeVY4d0NZQUphREt0TEtRcF8yaWFCUmw1YjhkR3QtbUtybk10YUp0UkJqSHk2eXc0TDBNN1YwNElhTFRITmtOS19xcXN4N2Y4ZkV4dHNCeWFZdVZEdEZUb0FQZnNSYmx2bjlKMVc2VldSamhNbnNMLV8zdFNFejhEdE1FZkVISnlncXRTRzQxUk94X0ZiYnhES204MGttZi1qVE1vajBDS2piY0ppTE1oRy1Qa1p2SmhydkFRSDRaWFpjUFJ0REdPR0hmY2V5ekQzYS1Eek5FMUdEdmRfOTQ2bGlzS3ZVS2VLMV90c3Jtakhf?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Monsma Marketing Expands Distribution with New Fairfield, Ohio Facility",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-08-17T07:00:00.000Z",
-      "summary": "Monsma Marketing Expands Distribution with New Fairfield, Ohio Facility LBM Journal"
     },
     {
       "title": "Cubbo Invests US$1 Million in a New Distribution Center. - MEXICONOW",
@@ -9030,7 +7802,7 @@
     },
     {
       "title": "‘Robotics Is Becoming a Practical and Scalable Tool’ - Bertelsmann",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcTBOTUg3MWZaeVJTdllQN1RqLW4tZmRlclJmM2VYMkIwRDBmWERnc3J4X3VaUHFVV29NbElNTWZTUzdJU2dYeHZrXzBCTHZqOFZMZW5GOEZ1Z3NpMkcwbms2ZFhVdlpaTS04UTluOFRSd2RuS0EtbkxkU1lLMGtuV09HTTFXbFpEZ05La2REWjJPMGpvbEp0NzJ0TXhfQ1dIUEM1WVJzRU54X1lZLWthUUFGRkQ5UWJGbVdUS2otWGVscGFK?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM1VtOUlNQVpUVXdjd1M0QXhlY1NUTVRYX2ZZbkxiTFdyc2NITjRGU0t3U0NuN0FJdDZxR2lFN1JLQzV6Sm83TkwzcllVS0NFYUlaeTZBV0paY3ZpeWJWa0xFWFMxd0FpWWV4VDJGaC1ZWTVQMUxoRU95aThETjhsbDI1dWJZZ0ZsZllSck9pQ1I0YUE5bkUyUmVPbnRtdw?oc=5",
       "source": "Google News (RSS Search)",
       "company_guess": "‘Robotics Is Becoming a Practical and Scalable Tool’",
       "matched_queries": [
@@ -9062,6 +7834,23 @@
       "summary": "Autonomous Mobile Robot (AMR) Market Outlook 2026-2035 Business Research Insights"
     },
     {
+      "title": "Great Plains Food Bank celebrates construction milestone for new distribution center - The Mighty 790 KFGO",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMjhPby15TnI4MDhEQjVtSGlaam1hVUNxd2xrbkhGMzNicXJ0NjVHMWtMVTZuTXd1a3FyaGhPNVUyUV92SDV0QURuZVZwVGtaLUxfNG5KekY2TWJ5Q0x1RGd6N0piMUdfUWszUEk5ay13eVZqTEc1ZldMbnprejBKaURXQ1ZqNGhtOVBYNkZiNDhLZw?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Great Plains Food Bank",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-08-11T07:00:00.000Z",
+      "summary": "Great Plains Food Bank celebrates construction milestone for new distribution center The Mighty 790 KFGO"
+    },
+    {
       "title": "Great Plains Food Bank anticipates fall 2027 grand opening for new distribution center - InForum",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaUJycG1xU3JUTGN3OHFuMDJ0NWZoaVFpM01zLU9UalkzVzd2R1BvTmhZRllUS1hlM2RVYTJReVRYd1FsdndiM3JLV0RtSlEyc2E2RmlKS1dleFd2bUdNOHNIbHhQMFc3TS1EalpVbUc5NGRlNVZtdXA3M3R5M2M2X3FTTktyRU03bzAzbEJCMkpJZS00NlUtYWJIOUczUjlGbFpwcnh0XzNUYVhVYUZrRUVWUTViTjdaa3QtMGV3?oc=5",
       "source": "Google News (RSS Search)",
@@ -9077,23 +7866,6 @@
       "signal_bucket": "low",
       "published_at": "2026-08-11T07:00:00.000Z",
       "summary": "Great Plains Food Bank anticipates fall 2027 grand opening for new distribution center InForum"
-    },
-    {
-      "title": "Ashley Furniture Seeks Major Brandon Warehouse Expansion - TBBW",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUOU9SOFpON2RJNDZvc3pfZ0pMUzYxdjZlMWdscmNmWS10SDcwUmY1SlkwbGlYMDhqbERGVVh2N0FsYkZ6ZU92ZW9Nc0pjeUpBYVlMQlYxRWpSdnh1aUdDMWhuLU5nTUlkczduLWZiaDdfTFl3?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Ashley Furniture Seeks Major Brandon Warehouse Expansion",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-08-10T07:00:00.000Z",
-      "summary": "Ashley Furniture Seeks Major Brandon Warehouse Expansion TBBW"
     },
     {
       "title": "Storix System Designed To Enhance E-Commerce Fulfillment - The Shelby Report",
@@ -9142,24 +7914,6 @@
       "summary": "From Warehouse to Lakehouse: A Life Sciences Playbook for Regulated, AI-Ready Data Modernization PharmTech.com"
     },
     {
-      "title": "Bob’s Discount Furniture opens new stores, eyes new distribution center - Hartford Business Journal",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSi11TWpNQWYxWEFEWXJURl9XTEwwcnJSbGNKTjgzLU9PQ0RsbGw0UmlnTEtKNDVza2F3WkFRcExCOUIyNGlHQzQtUE1TbnpoekpUNTVkdGR2VXJHLWY1ZjRhemtla1Vhc0lJUmFJLWlBVlpnVjVKVWI1R3JKYnBndmc3LVBRT1JDa0MwVjloNDctcEJqSmkxdmh1N2d6aC1EUnJ6TGYyOFFRWEE?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Bob’s Discount Furniture opens new stores, eyes new distribution center",
-      "matched_queries": [
-        "distribution center expansion",
-        "new distribution center"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-08-06T07:00:00.000Z",
-      "summary": "Bob’s Discount Furniture opens new stores, eyes new distribution center Hartford Business Journal"
-    },
-    {
       "title": "White Cap Opens 2nd Enterprise Distribution Center in PA - National Association of Wholesaler-Distributors",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeUEySDh3RTVDc3dPSzk5YnNRM2xpZ2hJRGI4cVhSckU4S2YtdFkxT1hNVzBuQWhDR210ellNQ050Mi1FMnB3TktjYklJbXhnelk1LVlCUExnZ0NmcEVfb0JJOE1PRHo0cGUtYjNUUUZXaHRFLW9sbm81ekZHWG54dWc0UFRma1MweGs3YVZXOA?oc=5",
       "source": "Google News (RSS Search)",
@@ -9172,6 +7926,23 @@
       "signal_bucket": "low",
       "published_at": "2026-08-06T07:00:00.000Z",
       "summary": "White Cap Opens 2nd Enterprise Distribution Center in PA National Association of Wholesaler-Distributors"
+    },
+    {
+      "title": "Bob’s Discount Furniture opens new stores, eyes new distribution center - Hartford Business Journal",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSi11TWpNQWYxWEFEWXJURl9XTEwwcnJSbGNKTjgzLU9PQ0RsbGw0UmlnTEtKNDVza2F3WkFRcExCOUIyNGlHQzQtUE1TbnpoekpUNTVkdGR2VXJHLWY1ZjRhemtla1Vhc0lJUmFJLWlBVlpnVjVKVWI1R3JKYnBndmc3LVBRT1JDa0MwVjloNDctcEJqSmkxdmh1N2d6aC1EUnJ6TGYyOFFRWEE?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Bob’s Discount Furniture opens new stores, eyes new distribution center",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-08-06T07:00:00.000Z",
+      "summary": "Bob’s Discount Furniture opens new stores, eyes new distribution center Hartford Business Journal"
     },
     {
       "title": "Publicis Sapient awarded $18M HHS HRSA Data Warehouse (HDW) Modernization and AI Enablement task - OrangeSlices AI",
@@ -9190,22 +7961,6 @@
       "summary": "Publicis Sapient awarded $18M HHS HRSA Data Warehouse (HDW) Modernization and AI Enablement task OrangeSlices AI"
     },
     {
-      "title": "Grainger Strategy Shifts Toward Data Centers, Customer Productivity and Distribution Network Expansion - Distribution Strategy Group",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMThRejMzb0R5a0NLY2sxazBiV21zUzNERy1Pb1Nhek13X1BVYWMxSjc5TlJLSEZXNjNwR1FhZ1h5ajdxNmRTVjktZzFicUlMMFVJTFF2TTU1VGp3UVkxNzA5c1ViVjMySGpXdkFyazMxeWhuc2dzZ0RTRHVCOVBLYjlEZWNCWURmelg1UWZuQTdydWlDRGJjQVJKd3k5bklYUDc3ZGhnWUhJTjNIX3hQYmUxOTlmTEJnV015ZzVWNnk2MkdrNVVsZFpJbHRfaWpkc2VfNjFqT0dwb1U?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Grainger Strategy Shifts Toward",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-08-05T07:00:00.000Z",
-      "summary": "Grainger Strategy Shifts Toward Data Centers, Customer Productivity and Distribution Network Expansion Distribution Strategy Group"
-    },
-    {
       "title": "Autonomous Mobile Robots (AMR) Technology Innovation: Key Trends, Growth Drivers and Opportunities - MarketsandMarkets",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVVhUeXR0Z1FXUGRWT3cxUTFKWDkyVmVjeC04VnB3TEpoRlNlU25rX1pPMl9PdnltZVlSNE5DR0s1Z09PUTUtdXlWSC0tTV90MU0zVmQ1Z1d4X0ZjQ2dzNHA3el9JQk01SER0d2ZNYXJCVUpheWQyUk5JODRRNjFXbXRjN3dTNVY4LTJnZ1lMZ2Mwdw?oc=5",
       "source": "Google News (RSS Search)",
@@ -9221,20 +7976,6 @@
       "signal_bucket": "low",
       "published_at": "2026-08-05T07:00:00.000Z",
       "summary": "Autonomous Mobile Robots (AMR) Technology Innovation: Key Trends, Growth Drivers and Opportunities MarketsandMarkets"
-    },
-    {
-      "title": "From Warehouse to Warfighter: How Navy Medicine Logistics Enables Expeditionary Readiness - DVIDS",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM0NxcGRZU0NNcUFOM0tVNlpCVkFPUmpZdzZYdHBiZ2NfdG1RQ2NnclcydXA4Z3ZDS0Iya0dxZ0FPbGhfb3p4M0cyaVRmbUU1N0pqdndvYXRKYWY2UnZ5T09IN3JoV2dINmVFWTRWZTgxeU9wZklpTVVlakhPeWdfWjZUVkNfd2QteFVkeC05MGptdDVDV3JSUzBoWUhZTXhiRDdYN3k4SUFYR0VrbVI5ODl0OA?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "From Warehouse to Warfighter",
-      "matched_queries": [
-        "warehouse modernization"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-08-05T07:00:00.000Z",
-      "summary": "From Warehouse to Warfighter: How Navy Medicine Logistics Enables Expeditionary Readiness DVIDS"
     },
     {
       "title": "North-America Autonomous Mobile Robots (AMR) Market Size, Share,Trends, Growth Analysis Report, 2031 - MarketsandMarkets",
@@ -9326,38 +8067,6 @@
       "summary": "Hyderabad Metro Explores Alternative Funding As Rs 13,600 Crore IRFC Refinancing Remains Pending Swarajya"
     },
     {
-      "title": "Post plans $32 million distribution facility expansion - Pet Food Processing",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSmtwaU8wZHJEb2p3NDNZQlNfcTNwQW4wdDFDb3FKUWZvcnRvbEdIdEZ6LVF1Zk96VXVDMDllY29aTlRyY2s4Q1FwODRiUF9LeHdVVHk1NkJWa2pCcVFiUkhna0duRzNRNWdydWJwc3FXNjlXMml4bXpYSmpzaHdDYmc4alFBZnEwalliWjlSemtZMW80TVdwZDNLMnV3Z2VVNkNjTA?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Post plans $32 million distribution facility expansion",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-07-31T07:00:00.000Z",
-      "summary": "Post plans $32 million distribution facility expansion Pet Food Processing"
-    },
-    {
-      "title": "Rehlko Announces €12M Expansion of Power Control & Distribution Manufacturing Facility in Cholet, France - Platinum Equity",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOTQxOVZ5b1JiZWNka1d6cmFhVDQ2RG5hRl96S3k5TERKYm1tVktDbWlHMnFSTFk0S1pSSXhtWk52dll5MFBtQkFFYzVVTDY3eXVMNWZnbEhpb0pVUkZJeFloX3lHMVVXVmdBaHNZQTVOdjhWWnlFelJ3NmRfSWY1YXgybUN2TklxN0xrNTZRR0pvZThMbHIzR3p6TzM5cnJpMkN6cjY3dGZKd3hPcXBRcWQ5UjNpdU9LamZodGVKUVRMN0Y5RmVPTGszczk1eXg0SUlPSQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Rehlko Announces",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-07-30T07:00:00.000Z",
-      "summary": "Rehlko Announces €12M Expansion of Power Control & Distribution Manufacturing Facility in Cholet, France Platinum Equity"
-    },
-    {
       "title": "O’Neill Logistics partners with Robust.AI on warehouse automation - Digital Commerce 360",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZjBDYk9XT1lwX1hyVUxHZ0ZPZXpaYkVlbjE5U3dHdnc4UEVrbE1IT2VZYU1KcGw1QjFNcmNfczNub0QxX1IzLUFBMWRDVGUxZWFWOVJQYTRnUGtKbEhhaC1QMHN1eTh1OE5JUkFUYVN0S21sSVhyNWl2UXp1dGVYZmhTX1hHV3hIV1VHVm9fWmRZRXB6eU9TSkZBcVFfYjQxWFQ4SFpEVURaeXZPeVNReNIBtgFBVV95cUxNWXRRMlpsTzRoQUk4T0ZXbDZJOFhvQlBlSENrS08tUmtRaFEtTTVQV1JNSVU4Z2ZrZldvRWFid0xqREdOTVlWV2Z4RVZiOEdGVDlBR09mYlhtaDQ0MWF6ZWZ5ODREaHdJdjJ2YTRLRGxTanRfWDBXbkNCWGlFRnVCRmx6UDVWN2wzZlZNdWI0RkRlNFBrbG56MmN3VFZDLXJmVTdBamJKUTBad3VKR3FKcVppdjBQdw?oc=5",
       "source": "Google News (RSS Search)",
@@ -9372,36 +8081,6 @@
       "signal_bucket": "medium",
       "published_at": "2026-07-29T07:00:00.000Z",
       "summary": "O’Neill Logistics partners with Robust.AI on warehouse automation Digital Commerce 360"
-    },
-    {
-      "title": "More Connecticut families need help. Foodshare is expanding to keep up - News-Times",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeVl6NkRDUllHX2w3TjlMcTFUR2JWTXBkYzVEdTlxYjBPa0xFMHBJSVB3dl94aF9xQWNoT1FzOUVtaVpQN292VEU1Q2p6d3RlTE5ZelRBMUdiV1hZZzBQLTdGOWRmaE5FMmJOMHd2Q0hVUElFN1NGTGx6R25YUnBqdmlORnMtS2lEeVZmbHdVUGNmaEZ2TnJYeXp6NUFfQ1pUdXFwSA?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "More Connecticut families need help. Foodshare is expanding to keep up",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-07-29T07:00:00.000Z",
-      "summary": "More Connecticut families need help. Foodshare is expanding to keep up News-Times"
-    },
-    {
-      "title": "Maker of Fruity Pebbles, Honeycomb to spend $32 million on expansion - The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObUQ4b0pvRGF2TDhKbV8wVHZHdUxfcmlNa0NXWEd3aFhtNUlOVlpZZ3RidmRFZjZ2dlItN2N3RUw5aDNWd1UwbnZLVFY5aUxuRU1veWllUGQwUVE4UGRyZS1pZ1pNM0hYX2lMZlJYT3pUM3VnN1hEYlhTUEhTN3h1NFVmY1VaT0FFcVo5UEZVN2ZXS1ctLUtHcDlOaVBHVC1nYnl6My13?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Maker of Fruity Pebbles, Honeycomb to spend $32 million on expansion",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-07-29T07:00:00.000Z",
-      "summary": "Maker of Fruity Pebbles, Honeycomb to spend $32 million on expansion The Business Journals"
     },
     {
       "title": "Skechers to Open Massive New European Distribution Center in Belgium to Support Regional Growth - WWD",
@@ -9478,36 +8157,6 @@
       "summary": "Intelligrated, Trew, Transnorm to Create Leading Warehouse Automation Provider Supply & Demand Chain Executive"
     },
     {
-      "title": "Costco (COST) Is Running A Florida Distribution Center Fully Off The Grid - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRkl2UHVHMDZkbjBZcUd0cnpJVVVId2lxaDZ0RVl4djMyRVQ1RE54LURCdUtwM3ZDalRzZ2lIQjU1bXh4Rl8wdVBUaUZfdll6MVdJZFRldmREMEdUd0x0dk5VZ3VGTkdQU3N5QXF4NXJpaVcwYUNRcHZTaWJWSERIR25HVnFEQ290aTdhbWtTNy0yWTNibm9TdUhnS296QQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Costco (COST) Is Running A Florida Distribution Center Fully Off The Grid",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-07-28T07:00:00.000Z",
-      "summary": "Costco (COST) Is Running A Florida Distribution Center Fully Off The Grid Yahoo Finance"
-    },
-    {
-      "title": "Dubuque firm plans $3 million expansion of Dyersville warehouse - Radio Iowa",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPU2p2bnFXYnN1aGU0b1hJYWFrM0M2aWxoem1acEQ5X3hpQ0Z1bFIzWXhQUVFkTEcxNjRoMFhXZmJhSUw5My1qUDZsYzB2aVpYdDlYUEItRGtGaURHWDhHX3ppMkNIaTg1dF8yZ1NVM2huMUFiMWtLRjVSRl9IbVVGa1NoT0VtdmVueDVqU1JlQnRlMnBPWlNQTEpYUVU4Z0NIOGc?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Dubuque firm plans $3 million expansion of Dyersville warehouse",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-07-28T07:00:00.000Z",
-      "summary": "Dubuque firm plans $3 million expansion of Dyersville warehouse Radio Iowa"
-    },
-    {
       "title": "Wetour Robotics to Enter into Warehouse Robotics Cooperation Agreement; Management Estimates Full Contemplated Rollout Could Generate Approximately US$5.0 Million in Project-Level Gross Profit - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRGcxT3dQR2RSN0lELUN5aW1FeXJ1SWZWSVBkU0lXNzF4eE96QXc1VFB1UWQ3aGlLOUVOZDdIcGhPdkVtTmJaeDh0OXB2Z3h3NzNEZEZTRjFHdG9QSkQ3YmRPODd2MjFuemdYZm0wOVh1Z2puakZuc0o2YnBtdnNJWDJsZDVxYWhyWTJhelVGZFA3VWd5VXVqT0lCSndhMHR4d2xaemhyaw?oc=5",
       "source": "Google News (RSS Search)",
@@ -9540,6 +8189,22 @@
       "summary": "Why Supply Chain Modernization Is Increasingly an Integration Program Logistics Viewpoints"
     },
     {
+      "title": "E-Commerce Update - Accelerating Growth Transforming Global Fulfillment Services - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOV0Zna0gzMkxMdXlDc05tT0NKemhzamNZWk43blRReExrVXhLSEtxbFNwX09SQ3FHTl9wVFQzRE5UWGtNZmtydzEzMGpCZTQ2Tm80UGhfd1VwSzM5WWRISnJsRU0zUWNlNFpqRWJWQWlueGRySXpFTm5hTDdPdUVWWk1tYTdmdXdMZ3lIV2JPOWN1Yy1wOTVrUXROb1lCNVEwYkttSGM0NzFoTVh3?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "E-Commerce Update",
+      "matched_queries": [
+        "e-commerce fulfillment"
+      ],
+      "tags": [
+        "ecommerce"
+      ],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-07-23T07:00:00.000Z",
+      "summary": "E-Commerce Update - Accelerating Growth Transforming Global Fulfillment Services Yahoo Finance"
+    },
+    {
       "title": "Today’s Warehouse Robotics Landscape - Robotics Tomorrow",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOERRYk5oaHIxX0l4SnBuWG8wUU1VbVR3Vzg5OUJuWFBzWktzWjlwaXlaWjYzMVpXdHUycV9tS2ZCUjRzNVhCZDNfWEZrYi0wUVVteEwxVGJBdmU1dVZ6NkI5ZGtwVHBFYUthSXJXRkFmZ2x2WTdLbTIxZ2FsenVLS21UMGlRbE14NHotR1psNnROaEZP?oc=5",
       "source": "Google News (RSS Search)",
@@ -9554,20 +8219,6 @@
       "signal_bucket": "low",
       "published_at": "2026-07-22T12:49:35.000Z",
       "summary": "Today’s Warehouse Robotics Landscape Robotics Tomorrow"
-    },
-    {
-      "title": "Iconic food brand is making another major bet in North Texas - Chron",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaVRUNjVMYl84S3NTcVAzRkJKQUV5UVV6SjhpUFcxTm9pZDBTS1RXaXNQdlRpaFJrbjlQd3JESHlVZENmS2FlU2ZLQ19fSEFoN2Nud2V5dDdhUzJlTWhTT2J6aFBhSmFGZ2k5MHhhbS1YZGZUendQb21FeEFJamxJMw?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Iconic food brand is making another major bet in North Texas",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-07-22T07:00:00.000Z",
-      "summary": "Iconic food brand is making another major bet in North Texas Chron"
     },
     {
       "title": "Zalando invests in Sereact, a warehouse robotics specialist - FashionNetwork France",
@@ -9600,52 +8251,6 @@
       "signal_bucket": "low",
       "published_at": "2026-07-22T07:00:00.000Z",
       "summary": "Zalando invests in Sereact, a warehouse robotics specialist FashionNetwork - The World's Fashion Business News"
-    },
-    {
-      "title": "Why Warehouse Orchestration Is Becoming More Important Than Warehouse Automation - Logistics Viewpoints",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQm40NFR0QnhCMFJKNFF4VFlsVEJOVkZpUVY2NDFQV2JOSTZLcXBIQnIyQVJkQ0VVR3Jlczgtbm95Qk03OGR6YlZUb3I4Xy11SzVTTUN1bm5yM3F0TW42TngyYVU4WGpZVEY4T2stQUhJUzdiaDhsd1JWMXVrMjlwdGRSa09YOFp0V0RLT0w5TEJLOTdmbWw2YlYtWmJxOEw3ZzA5R0JHRUhIcE5PUE5JaUs1YUYtOURIUGNCZ25FdVItdw?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Why Warehouse Orchestration Is Becoming More Important Than Warehouse Automation",
-      "matched_queries": [
-        "warehouse automation"
-      ],
-      "tags": [
-        "signal"
-      ],
-      "signal_score": 3,
-      "signal_bucket": "medium",
-      "published_at": "2026-07-21T07:00:00.000Z",
-      "summary": "Why Warehouse Orchestration Is Becoming More Important Than Warehouse Automation Logistics Viewpoints"
-    },
-    {
-      "title": "Packer Fastener Adds Salt Lake City Distribution Center - Industrial Distribution",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVENDYnNJcDBVNGJELUVKek1ZR1R6VEFvSFBSczFlZ3NBZHBUUHdOSnl2NTd1dnZwX25PVklkWmlUeVdmeFM1di0wZVFubExLUWFNRldobzdQenpxYUJUX2JBeTE4SDViVWhxd2FSZWRVbDlxNmVYWjJ5QUg0clV2enpXWGs5ZXpLYmNlRmVuVHNWdjEtOERsakpnMm9HcWFkNzJBdGhHeHNaUi1jQURkOGRKSV80T2oxTlhpejQtdFdkQW8?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Packer Fastener Adds Salt Lake City Distribution Center",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-07-21T07:00:00.000Z",
-      "summary": "Packer Fastener Adds Salt Lake City Distribution Center Industrial Distribution"
-    },
-    {
-      "title": "Quaker Oats eyes expansion at huge distribution hub in Lancaster - The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMkhKdGV1YnRaMlFGclc5U3hwVExuT1QwMllfemI0bHJUMDZnLU1EdnA5R2dqZmFvc2JaV002bHRJeUNpVllORk5PdElzaGdGbEVaZ3RtdTJpeHF3a3ExMGRiUi16SW4xYWtiQjRydHZCWUxRZExuN1dwSWFZODZfSVZwancwclEyLUtreHFRZk8?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Quaker Oats eyes expansion at huge distribution hub in Lancaster",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-07-21T07:00:00.000Z",
-      "summary": "Quaker Oats eyes expansion at huge distribution hub in Lancaster The Business Journals"
     },
     {
       "title": "American Eagle to bring distribution hub to Rowan County - Carolina Journal",
@@ -9922,20 +8527,6 @@
       "summary": "US e-commerce market projected to hit $2.28 trillion by 2031 as mobile and fulfillment reshape supply chains MarketScale"
     },
     {
-      "title": "WAI Global Expands Memphis Distribution Center - AftermarketNews",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWExUMlBnaU90NnpRenBEOTA0c0lYaTZWTUZIZ0EzMUhIS211N2U4aHlJWktNZWdKRVJETE5mRkswSzdGbWlCRUN6SkdFNmVUbG43ejg5VlE5NWxRMEE5UWYtcVI2RGR1a2F4OUk5N1ctdEJwbjNNeEctdm4yby1HOW9JTFM4Zw?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "WAI Global Expands Memphis Distribution Center",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-07-09T07:00:00.000Z",
-      "summary": "WAI Global Expands Memphis Distribution Center AftermarketNews"
-    },
-    {
       "title": "Element Logic and Lululemon open 1 million square foot Ontario warehouse - DC Velocity",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZ3FKcDRpVzVRX2c3WC03VWp5Wnhrd1J1ZTRqMFBUNjBncG5idTc2WXBGMUhPZzMyQ1lmY3hMMHdjcnlDUzlMN2FaaExoXzRsNGxyVWtsQXp5YUdaM3J5cTVaZFB3LU1id29BWTlsbHp5M0lrRE1yb2l2cWl4d3VZUXBEUGJqTl9jakIxcm0xQV9MU3BQYjB0RUFWVjFfUXhaamdoc00wa3Jxa293WVhlMDlXUmI1NUlSdk9oUldsRWJKNlJMZTlUdzN0VG90YjItZGlqV3VOOA?oc=5",
       "source": "Google News (RSS Search)",
@@ -10000,23 +8591,6 @@
       "summary": "ABB Robotics completes its AI-powered Visual SLAM AMR portfolio with new autonomous forklift ABB"
     },
     {
-      "title": "S&S Doubles Vancouver Footprint with Distribution Center Expansion - SGB Media",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZWRxS09qZmw2UGsycURoMGd6TUpueFh0aGM3bWR3dHRLNjM2MUxOdVNPRm9yV083S3ZJZEhIak82WG5OLUROQkR4X0JMaVhiZTc2Z3FwaDRuOUJLNnRiTmszX2pfdnAwdTlHblRkOFlRNDIwaWk1Yklyb05GSXNjRnNrV0tBMDFxN0V3bTBaNHJJQQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "S&S Doubles Vancouver Footprint with Distribution Center Expansion",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [
-        "expansion",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-07-06T07:00:00.000Z",
-      "summary": "S&S Doubles Vancouver Footprint with Distribution Center Expansion SGB Media"
-    },
-    {
       "title": "IERA Award 2026 Goes to Flying Warehouse Robots by Verity from Switzerland - IFR International Federation of Robotics",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSDlOcENmNDl5MXNDT3dKYzdKb2ctajdkUEJJaTQ1T19xSFFramNuUTE4eV96SzFidG1zU25rSW5ZOTZLb21HWHdxRTdYZklkMU9xR0Q4blUyRjFnWGloSmU0TUgxMkZ0bEt2T29YWGJrcEFseU5UaGlIOVZVbkpvOHFaV3RsUQ?oc=5",
       "source": "Google News (RSS Search)",
@@ -10031,34 +8605,6 @@
       "signal_bucket": "low",
       "published_at": "2026-07-04T04:35:08.000Z",
       "summary": "IERA Award 2026 Goes to Flying Warehouse Robots by Verity from Switzerland IFR International Federation of Robotics"
-    },
-    {
-      "title": "Nebraska-grown, nationally-known Scooter’s Coffee to add $40M local facility - Nebraska Examiner",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZDNGaTVyMHBoNnJfZnR5bGhoN3JTbm1Lc2R4bXZsZGE1eXhZRHhYSGI1aW1DWHJrSmtwR0V6b3JtQlJGNjNUdUR3TTlGTzB2Nm9na092SzJEelBWdW9QV3BFaWxmTzJuNXVLeTI1LS1HNTZMY1pPaUJjWTNQWHY1UU5CZDRUelM5dnFZTmw1aHRIWGExT1VHWXMtLTRJbTlyZDRULXpsZExMWEFwTFgzTjVacVk?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Nebraska-grown, nationally-known Scooter’s Coffee to add $40M local facility",
-      "matched_queries": [
-        "distribution center expansion"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-07-01T07:00:00.000Z",
-      "summary": "Nebraska-grown, nationally-known Scooter’s Coffee to add $40M local facility Nebraska Examiner"
-    },
-    {
-      "title": "Amazon’s latest complex rises outside of Amsterdam - Times Union",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZVBjZXJ3VmZORkg2dHFsQ285TTBzMkQybFpJbUpUM3NpTWlHZUphamFZdkYyZHY1elBKc2tKTkNwYkFXODNHZGtMaS0yUHRveHV6Nl83R2l1OTFDQmNQQmtIdjlRMDZwX2EwcU9mR0ZQWVk2Ymd0LWVSTXltNGxybkk5SkJBMll0U3pnaE0xV25fU1VQTUpqQmMweFdPVVVUdkF4UFJweUQ1c3c?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Amazon’s latest complex rises outside of Amsterdam",
-      "matched_queries": [
-        "new distribution center"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-07-01T07:00:00.000Z",
-      "summary": "Amazon’s latest complex rises outside of Amsterdam Times Union"
     },
     {
       "title": "AI Drones Bring Real Time Intelligence to Warehouse Automation - Tech Briefs",
@@ -10423,7 +8969,6 @@
       "source": "Google News (RSS Search)",
       "company_guess": "Applied Automation in the Warehouse Boosts Value Across Stakeholders",
       "matched_queries": [
-        "warehouse automation",
         "AMR warehouse"
       ],
       "tags": [],
@@ -10949,6 +9494,22 @@
       "signal_bucket": "low",
       "published_at": "2025-08-13T07:00:00.000Z",
       "summary": "Offsoar Becomes the Partner of Choice for Data Warehouse Consulting and Modernization Projects USA Today"
+    },
+    {
+      "title": "Honeywell and Teradyne Robotics Team Up to Automate Material Transport and Scale Automation - Automation World",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUFlRQzc5a1ItN3pyUl9zMlRFalZzbTVPWFpaTkJnQ3NjMk9vVENuTWgzcktSYXE5bVVuSnR6MDRuOU9USVJwQXd1V2ZyT3JJd1VwYzNCMnNfMGNzUmExUHZVMDhKeHk4a3hrb0cydFFWcklnaS1BUHFER19fYmVXQlNIWFRKNmlmeDJuSUExYndQTjBNSkNkUmFsUGlMRWN1anZJNXpieEwwcE9saE1KZWw3MmQ3bEVCVXljU21Cdjh6ZWNXeUQ1eTN3R3ZLTmtWYXRiU2hyT3Z3Uk1ycmJ1ZEJxZlgtd2Fpc1E?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Honeywell",
+      "matched_queries": [
+        "AMR warehouse"
+      ],
+      "tags": [
+        "robotics"
+      ],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2025-08-12T07:00:00.000Z",
+      "summary": "Honeywell and Teradyne Robotics Team Up to Automate Material Transport and Scale Automation Automation World"
     },
     {
       "title": "Meet, Find, Follow: Comparing 3 Ways to Automate With Order Fulfillment Robots - Robotics Tomorrow",
@@ -11478,20 +10039,6 @@
       "summary": "Fleet of robots deployed in Warrington warehouse Warrington Guardian"
     },
     {
-      "title": "Amazon uses robots that sort, lift, and carry packages—see them in action - About Amazon",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbllaRWF2aFFIdl9DZEt1bmdYWnJxUmFBdmxISEJfZkRjd21KcERNN1VOWlJ3ZWl1QmNxVmI4M0c4WVQ2RGRublVXeGJwdnF6NmRPSmtmdE9yZ0NXbDFsOHBiY3VqeVpMSnR1bjJGcEJTenVnVmZPYk1Tb0sycUE1LThPSXhwNmg4X3lkNzZB?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Amazon uses robots that sort, lift, and carry packages—see them in action",
-      "matched_queries": [
-        "AMR warehouse"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2024-10-09T07:00:00.000Z",
-      "summary": "Amazon uses robots that sort, lift, and carry packages—see them in action About Amazon"
-    },
-    {
       "title": "Companies are starting to wake up to smart warehouses - DHL",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sbTJvOGtlZ2tBdzZrUWtHcDJpZ0FuODlnbGJqMHg1RTZfT0lyM1lCc09iOG0wZ05pSExyU3VWaGxGcDRZbHVDRGZwdW1WSEx6VnFnSmNXckVrSjJ3SWxuRFAxS1R2cEd0R1hWdWlEeEZacHlCLUVibw?oc=5",
       "source": "Google News (RSS Search)",
@@ -11565,6 +10112,23 @@
       "signal_bucket": "low",
       "published_at": "2024-09-13T07:00:00.000Z",
       "summary": "Applied Materials automates warehouse ops as AI accelerates chip demand CIO"
+    },
+    {
+      "title": "Addressing Labor Shortages in the Logistics and Transportation Industry - Global Trade Magazine",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU3A5ZGN4SnB0WWszb2Ryb0JTb2tCTWhUbml6RmdsbUJkZHFXam9mcnBFMmRQNW0zLVh2Zmd2TFpTX1VYOVUxMFlvM2pSRTRCeVpSX0VvVXlfcV84aU9nMHhJQXBUOHdWT1cxa0FNYm4zTXUxbC1yR1FEUlhyakpwdDFKeURuZUVRSkNCcWdEbEpQNHZnY3dNTTlKaVZvUGJianVZQlJB?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Addressing Labor Shortages in the Logistics and Transportation Industry",
+      "matched_queries": [
+        "labor shortage warehouse"
+      ],
+      "tags": [
+        "labor",
+        "signal"
+      ],
+      "signal_score": 1,
+      "signal_bucket": "low",
+      "published_at": "2024-09-05T07:00:00.000Z",
+      "summary": "Addressing Labor Shortages in the Logistics and Transportation Industry Global Trade Magazine"
     },
     {
       "title": "Army director of Enterprise Support visits DLA Distribution - Defense Logistics Agency (DLA) (.mil)",
@@ -11961,6 +10525,20 @@
       "summary": "DLA’s Adarryl Roberts on leveraging automation to improve warehouse operations FedScoop"
     },
     {
+      "title": "Geek+ Introduces Tall Mobile Robot - Food Engineering Magazine",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVl9SQVFKWVlRUWltSHZYWmFEeHVzbkkxRlpISjVNZW9TdDRrTTJaVUI4R2tPVDBIZ3pqX0Q1c3prcGloOS1NamRhbG11V28xb2JLSllKZll5OEl5UUVpT29mdWZQMFV0b2g2X3NQaXBpbDgyZVd0Zi1GQVdzLU5qQ0hSWThWTVZfXzBlZA?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Geek+ Introduces Tall Mobile Robot",
+      "matched_queries": [
+        "goods-to-person"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2023-10-31T07:00:00.000Z",
+      "summary": "Geek+ Introduces Tall Mobile Robot Food Engineering Magazine"
+    },
+    {
       "title": "Eastern Distribution Center modernization to culminate in trifecta go live - Defense Logistics Agency (DLA) (.mil)",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOU21JXzRaclk3b1pCYWVpTnBUdlVkN0Jsc3pPQ09sVUZYSVl1cXFMSEtpdXd1ZjdELUZWNVh1Yk14bmtXNVBSZWhWSGNsOXFvUUU2eWJJN0ctTkNzZ241Ykp3cmJzVzNuWGFjN3JhZDZpaGc5V3plU2dpcXJmeXRld2plNFhvd3V3NmF1TzluZDFQTG1MMkFNNDEzZ2UtdVQ4YlN3dEJNVmFvX29ZR1Y2TnRtbnd2T0l0bnNreExwY3F2YlRqTmxVZW1wZmtQQkQzaXIwMS1TMTdHQkhP?oc=5",
       "source": "Google News (RSS Search)",
@@ -12120,20 +10698,6 @@
       "summary": "CEVA Logistics and Geek+ implement new AMR Solutions LM - Logistics Manager"
     },
     {
-      "title": "Why Forward-Thinking Companies Are Innovative with Data Warehousing Technologies - IEEE Computer Society",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdlViRTdiSUN6djVyQWF3eWpIVk9PYmNBSkN0cWEzQVp2bjdUQ0hXcndpVFNKMEN0SmkySm9TR1hFbjI2N2JCcEJteDdfSVU1bW5hUmJlZ2JsN1E4cWxDS1BuRlI1RmF0Q01YN3VHcFE0SG4yb3oyVnRINWhSSm5xNVBzdFJ3QUNfWmhTLXA1NndfVGUzQmpMM3pzSmNwUDQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Why Forward-Thinking Companies Are Innovative with Data Warehousing Technologies",
-      "matched_queries": [
-        "warehouse modernization"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2023-04-04T07:00:00.000Z",
-      "summary": "Why Forward-Thinking Companies Are Innovative with Data Warehousing Technologies IEEE Computer Society"
-    },
-    {
       "title": "The Pitch Deck That Landed Warehouse-Robotics Startup Exotec $335 Million - Business Insider",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ2VsTktwUTdmc01VVzg1YUVjeG9EUnNBdU1IQ0J0RzVOWThXTWhFbVV1UV9RRWpISTNCZmxIOEhUcnhMMy1YMmtsbVo2a2hZTFV4d3J1MTZacVRaU0FxOTJXWWsxX2xISTl0OVZMYS1CSlh4eFBhZFhBVG9qX3NtU2N6RHREWkdCZXFIbUhON0hMSWUz?oc=5",
       "source": "Google News (RSS Search)",
@@ -12148,23 +10712,6 @@
       "signal_bucket": "low",
       "published_at": "2023-04-03T07:00:00.000Z",
       "summary": "The Pitch Deck That Landed Warehouse-Robotics Startup Exotec $335 Million Business Insider"
-    },
-    {
-      "title": "Swisslog introduces next-generation CarryPick goods-to-person solution - Modern Materials Handling",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdXd4cFNkM094UVgtN2ZwbWd4X1lySmtYeWhFbGwyS3Y2QzdqTE9aTzFsd3pOVFFBVXpIV09aS2hEa0tBX3dGbUZPTHAzSkJtYlJJZHk1TElDbF9yRGRQSXFWWWlIaTdoQXBoZERLOG5VdnBlTUt2T0luV25WalBnbmQ1dnFXN2VBa2Zqb2JsU1FBNWxJaGdTR0gzYTBlRlk?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Swisslog introduces next-generation CarryPick goods-to-person solution",
-      "matched_queries": [
-        "goods-to-person"
-      ],
-      "tags": [
-        "robotics",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2023-03-22T07:00:00.000Z",
-      "summary": "Swisslog introduces next-generation CarryPick goods-to-person solution Modern Materials Handling"
     },
     {
       "title": "Vanderlande showcases goods-to-person picking solution - DC Velocity",
@@ -12992,20 +11539,6 @@
       "summary": "Warehouse employment hits new record after monthslong dip Supply Chain Dive"
     },
     {
-      "title": "Aldi to hire 20K store and warehouse workers in the US - Grocery Dive",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORENub2FsOHFzRGI0Sk1hdVBZaDcyNDJnRzlvR0dpVDI1YlZYVG1XbGN6bDRkaWxkbzdqV1pCQVNEOEdWWFM3dTZpV3VtTEg2cGdVTS1jUnEtSV8wdTlsVkN2SFFyMVNXTGR5U1MtU2dGWjBDdXAxS3cxd3dESGM3d1NLOWxtZFFIeUw1TE5Bb1lJdmdfbU01VWRpdw?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Aldi to hire 20K store and warehouse workers in the US",
-      "matched_queries": [
-        "labor shortage warehouse"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2021-08-16T07:00:00.000Z",
-      "summary": "Aldi to hire 20K store and warehouse workers in the US Grocery Dive"
-    },
-    {
       "title": "Having trouble finding what you want at the grocery store or a restaurant? Here’s why - Tacoma News Tribune",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yVkxPYW1Lckt3T1NUbzhmbTd1QXhjM05SOU01UTFSOTNta1JoYm1nX0tPNFhzOWRnRFV3QVpJNU9STE1RMWdFQkNxSTdLU3VkeE1iSzdIT2pYRkxFellEZlV5cnVqZWtOMC1yWXpPUHltdmlm0gF0QVVfeXFMUDdFVTNQYmI4NF9aa21DNTE3RUU0clJZMk9PQ0x5X3NJWUdHSVFvc0tBODRMeXRjYjNDQ2M4RUY2Qm9sV2VQc044d0lWOF9hSW1Cc3RfUkQyaXVIaXQyMTlyN0xwY3piUi1hRjlObkJYWUJSR0Y?oc=5",
       "source": "Google News (RSS Search)",
@@ -13234,20 +11767,6 @@
       "summary": "How IT modernization has helped HUD better manage its finances FedScoop"
     },
     {
-      "title": "Modernizing the IT estate to become a data-driven organization - McKinsey & Company",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONVQzVWdZdkxiemV5NERURERhNHhFalhnVzBQQ3JTMEZqRl9OUDhjdmJiS29wYzNXczVWbWZZYkNucS1SN2xhRHZvTVBSa1BINU5MUncwMV9CUGRLaWJ0VU42VnFRQjFWbU82RUUzRVlXZlIxN21yS2puQ3FoUXdvaU56ZjZ6UGl2VHFDbWozVkFxejl5eTN4WHNRTm5xTHB5RjBzTzJ3b29oX0R5d1ZkS2xNd05ZeU9jNk1IWEZNdjNZSTdoLURQZjBpeFJfa3cwYk84Tg?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Modernizing the IT estate to become a data-driven organization",
-      "matched_queries": [
-        "warehouse modernization"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2020-12-03T08:00:00.000Z",
-      "summary": "Modernizing the IT estate to become a data-driven organization McKinsey & Company"
-    },
-    {
       "title": "Caja Robotics raises $12M for goods-to-person robots - The Robot Report",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRzNOY2gwbzloVFNrVDJxeHFoakFlZzZIeUlheTJVSFlwcnFWc2lLekRUSjlybHVxZ0JCTlFGSzZwNjBSVU9rc2hUMmRGelFkX3RyZU9BU0FnaTBaV3ZKb0N1QkF4bGdPZnA5QlBCN2hxd2NIRmh4Q1hJOF9FQUVYeHM5NUxmUQ?oc=5",
       "source": "Google News (RSS Search)",
@@ -13263,23 +11782,6 @@
       "signal_bucket": "low",
       "published_at": "2020-12-01T08:00:00.000Z",
       "summary": "Caja Robotics raises $12M for goods-to-person robots The Robot Report"
-    },
-    {
-      "title": "Agilox Launches New Omnidirectional Counterbalanced AMR - The Robot Report",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQzdRcnFyS2owdXdQZ244YzkwY0k4NTZlYWlEWTFvSkxDbDhqTnJIbGNxdnZJUF8xa29RZnVmY2huRXE0a0t6U0lFbFJ5cW5DcTM1UGc4dThFdTdjLWJwLXNyaGJOUk0zTGFtRU5JTVhadmQ5Z0FsWnFYSHljaVJTUUs5QUhWYXg2WDllSnlEeHc?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Agilox Launches New Omnidirectional Counterbalanced AMR",
-      "matched_queries": [
-        "AMR warehouse"
-      ],
-      "tags": [
-        "robotics",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2020-09-08T07:00:00.000Z",
-      "summary": "Agilox Launches New Omnidirectional Counterbalanced AMR The Robot Report"
     },
     {
       "title": "Cloud data warehousing for DBAs - Google Cloud",
@@ -13383,6 +11885,22 @@
       "signal_bucket": "low",
       "published_at": "2020-02-13T08:00:00.000Z",
       "summary": "Geek+ and Nike bring same-day delivery to Japan The STAT Trade Times"
+    },
+    {
+      "title": "Autonomous Mobile Robots in Warehouses: IDTechEx Asks What Justifies the Recent High Valuations - newswire.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUl9ZWUhDSG5oeWMwUHpjN2t0bno4cFJnQjFuRDZTbGZad0o1MVI2aEpSRmZQemZuU2p3eU4xZUZpZ2ZYYWpzcEN1QlYtWlZscWhPcHZxR2ZYcTZDR1d1WVJlRmF4U2FTN01xNTF4OTY3SXZwck1kZkpydDJMMHlDNzFkeVNQVG5jaEQ5SGUzY21PQlBWX1VXSXhtZVZFRVBxRm9SaUI3QlI5Zw?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Autonomous Mobile Robots in Warehouses",
+      "matched_queries": [
+        "goods-to-person"
+      ],
+      "tags": [
+        "robotics"
+      ],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2019-12-11T08:00:00.000Z",
+      "summary": "Autonomous Mobile Robots in Warehouses: IDTechEx Asks What Justifies the Recent High Valuations newswire.com"
     },
     {
       "title": "The Future of Warehouse Work: Technological Change in the U.S. Logistics Industry - UC Berkeley Labor Center",
