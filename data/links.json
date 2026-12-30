@@ -1,16 +1,26 @@
 {
-  "generated_at": "2026-12-29T21:15:54.680Z",
+  "generated_at": "2026-12-30T01:56:50.910Z",
   "mode": "google_news_rss_search",
   "query_count": 11,
-  "item_count": 800,
-  "errors": [
-    {
-      "query": "new distribution center",
-      "url": "https://news.google.com/rss/search?q=new%20distribution%20center&hl=en&gl=US&ceid=US:en",
-      "error": "Status code 429"
-    }
-  ],
+  "item_count": 892,
+  "errors": [],
   "items": [
+    {
+      "title": "Court puts brakes on $607M Amazon robotics warehouse in Wawayanda - News12 | Westchester",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNekMyWFpOYjJzME5sanlFOFgwN0JVMExSUFdOaVd4RS04LU02MjhlWDg4Mi11WjMwY19udTdxT1FiTjNjSHRmRjk1VWRvM2JWQUVZNngyUDhBMU9jcWcxQkFiMUg1TkFkczlQdFdtXzAtTXB5U2FmRW9vbmRlcDVEMkM3NUZMVVQzMGRSaHJMek95X2wxQkFoTk8zLUNBT09ycVFpUHBNTVVsYkNqNlBtVjZWNUdfZjRWOHV4S0k2Mk55VmhLb2ROLQ?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Court puts brakes on $607M Amazon robotics warehouse in Wawayanda",
+      "matched_queries": [
+        "warehouse robotics"
+      ],
+      "tags": [
+        "robotics"
+      ],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-29T21:44:26.000Z",
+      "summary": "Court puts brakes on $607M Amazon robotics warehouse in Wawayanda News12 | Westchester"
+    },
     {
       "title": "Anyware Robotics and Saddle Creek introduce multi-purpose warehouse robot fleet - Robotics & Automation News",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNWNLQVZLWWstbWVGa2JzRDF2VXdMTGU0VEl2QUt5S2Z0X05Mbm42MHRObGhsQm0tX1ZpcDVzLVktU0k2T0wwand0M3VjbjVoOFRVVEF6X1UxaHZwOGJHMWdvM290dUwxZXl5NWd6QkQxYXNoSmFqLTRYVnRWbm5Ia0tFRV9IVVRuak05TDhDVll1VmY5TXU2elkzQ3lxVm0xSjN5RWgtSFdEZVRFQmNOekNYQzhianFrSERnRDExcFNGdFdvclZnRlh0RDcxazhEbUE?oc=5",
@@ -44,10 +54,10 @@
       "summary": "ChipMOS Contracts NT$1.68 Billion Automated Warehouse Build kalkine.com"
     },
     {
-      "title": "Year in Review: Materials handling system reports from 2026 - Modern Materials Handling",
+      "title": "Year in review: Materials handling system reports from 2026 - Modern Materials Handling",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOX2E3ZzhMeDZNamRZOFZNQVpVSklHdTlEXzNwdU9zMEdvVzBPbDJfRjEzdUtlT29HNEhZN00tQUdXNWtDNnNJaHdnZi1EMkRWR2JRZTQ5bHQ0bUJYMjFKdm1kNmdGN3BsWldBelV6VmdEek8taE4tbVNNOGg2MGdTRTE2VFkyMkpDSUJ0YWNkVQ?oc=5",
       "source": "Google News (RSS Search)",
-      "company_guess": "Year in Review: Materials handling system reports from 2026",
+      "company_guess": "Year in review: Materials handling system reports from 2026",
       "matched_queries": [
         "automated warehouse"
       ],
@@ -55,13 +65,13 @@
       "signal_score": 0,
       "signal_bucket": "low",
       "published_at": "2026-12-29T15:31:37.000Z",
-      "summary": "Year in Review: Materials handling system reports from 2026 Modern Materials Handling"
+      "summary": "Year in review: Materials handling system reports from 2026 Modern Materials Handling"
     },
     {
-      "title": "2026 in materials handling: A year in review - Modern Materials Handling",
+      "title": "Year in review: 2026 materials handling news - Modern Materials Handling",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwMDN6S1pTc3lpajQwU21vVWZzOXU1ZVpvR0Q2UGlmWG5iRmozR1BxNzd5MUZsSVI4dC04eXp6V0RReWZ1UjJ3N1hKS1VyQnFlMkw0eVNhSG5XWE14YVR3SnN6RTQ2MFhYc3VuS09JUkVEZmJiUExIU0Zzdw?oc=5",
       "source": "Google News (RSS Search)",
-      "company_guess": "2026 in materials handling: A year in review",
+      "company_guess": "Year in review: 2026 materials handling news",
       "matched_queries": [
         "automated warehouse"
       ],
@@ -69,7 +79,7 @@
       "signal_score": 0,
       "signal_bucket": "low",
       "published_at": "2026-12-29T15:19:01.000Z",
-      "summary": "2026 in materials handling: A year in review Modern Materials Handling"
+      "summary": "Year in review: 2026 materials handling news Modern Materials Handling"
     },
     {
       "title": "Inside the Robot Supply Chain: Who Buys, Who Builds - Supply Chain Digital",
@@ -131,6 +141,20 @@
       "summary": "Steal a train blanket, pay ₹2,000, and pelting stones means jail as RS clears Railway Amendment Bill Mathrubhumi English"
     },
     {
+      "title": "Firefighters Respond To Possible Structure Fire At Walmart Distribution Center In New Caney - Kingwood",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6S3c2a3kzZFkxUEJxM0tPOUVpY3hNdW5jZUkzdHNCN2JjNjRMZGQ0aTB5d3pVdE1SRGpiQUJwbjRxZTFWeThyRWc1QlJScDhjRjBCc3k0NjBjR09HempZQnJfbXZLS2Rt?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Firefighters Respond To Possible",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-29T03:59:44.000Z",
+      "summary": "Firefighters Respond To Possible Structure Fire At Walmart Distribution Center In New Caney Kingwood"
+    },
+    {
       "title": "He delivers Swiggy orders in Mumbai for just Rs 40 per delivery while pursuing BSc Physics (Honours) and - The Times of India",
       "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOWXhJWVRncWlhanRYZG0tdnQtY01WTnpQOVRuNzJaTWJfcGVnRFh3WmJhY0hIUmlqRzRYOFNXS3prd1U2VnBTSjdRRktOcHc0dHJXcVZRVlk1QU43MnZPeS05ampUN09UNGM5OVE5YjFWOGtqWDRqdVppUDZnb3E2clVreERHTEpzZmc0cjExaU5IWEd2b1ZROE01aTNHcU1FVWJxYWZKTWVRLWFZNTFSVXR6TzVXZXFGcjRfSmlaTEpkSVV1YUZVNGFoaVI4UEpzQUlnNE5LVGJZYWViQzc5UHJ1dVhYc1dvbDQzc0tNZ3E1NDlDcmUzYTFCLWdaN3dUYjlfVFhsVTA1UVFVVm9JZ3ZDelNEX093Y0lOTzM0UDljNnR3UGNwbENFYkhYZjE4bDVkOXQzelJ5emp2TEhjZndwZFFtdFRoRE9mNmlYNmVvT0sxSlRSczMwTmJyZXJfMFZNUXZBdEpTa0pGOGhPYXVKSVp2TS03cmdCRjFZTElRU0thc3psNWVubkNhM2PSAZQDQVVfeXFMTkVQUENmSDFtRGdDLU1weWMzeDMxdVlFTEhvUENZdExVMUhDc0J0dDNrN0FxUS01NndDblF0QU53VTRNV29WWWQtd28xSGdnTlhtVjlXb2s0SWxlaElDZExnQWxwTkpCTS1xeWVHOERsN2UtTEZFNFBQT3FWV1BiX3FPZFp5S1ZvYk1tTGFUVDdjVzE2R3ZuS1VkZ0NwWjFWcWY0TTJsRm1nMUt0bG4zSnRIcTJlakdZSm1WbkR2eXgxSVhEUVhBNmROZGdGVDc2UFBmM3J5NEE0ZjE5UmNBUDFxcDdEZWgzUHZ6SHI1SjJDSjlXZlFFNHd6OTdiZVJhdk5lVlJKTjJqSzAwQ0xGRzc0cHpES2ZLMjNRSDNuRXJVZU1JNjNBbHkza1FDU0FaYnZkLW8zdE53RTJSNHp6S29ONVdfaFJtRW5ReFM1R0RFMHBfTDgwaE1HSmxIT0hkb2l5eWFHRktWOU5vaHpmZm5GZWxGQy1pWnU3RUt1SWVOc0F2Y29lS1JvcGsyLTB4d1JEdHI?oc=5",
       "source": "Google News (RSS Search)",
@@ -161,6 +185,20 @@
       "summary": "The Vitamin Shoppe taps warehouse bots to boost e-commerce fulfillment NJBIZ"
     },
     {
+      "title": "News - New Employee Orientation Program brings together DLA Distribution, installation partners - DVIDS",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTzhCTC1weEpWWDZUZzlzdDZ4RUtQYjEwQ1ZLanJ4RDhUX2hpMDJrZEIyZlJKWU43M0ZJcFZSWTY0MWItcTBvTmYybXRILXlXRVVMcExVdlk2VEZvUHh4ZHQ5OWIwSzJsTUwxYWJiQ0RCd1NxQnJ6RWh2anp4dHRfVEpWSERMX043c2xUQ3B5bG1rZjRIckdBR0xPZVNsSDhocTZrc01fOUd1YVhiTEJTUnMzWVo1VTJTUkppZXJXMWg3dw?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "News",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-28T16:02:00.000Z",
+      "summary": "News - New Employee Orientation Program brings together DLA Distribution, installation partners DVIDS"
+    },
+    {
       "title": "India’s climate adaptation costs could touch Rs 72 trillion by 2030: Govt - The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR2FvQ3BFWl9jdnEydTJVNTJua2dlOXoweHNjRk03V3FLd01pZ1hUM1dvQXBkWF9IMUFpNnlNNng1b182OWxqa0o2SE1rblRFWlBIWVlNYUc1VW1iaTRmcFJkSXFMdnpxOGxyTlBRQy1BXzdjX2lOUFRYa1hESzZpU2dfR3ZYcWZxb0FjczNpSmZvQ0FqN1lDNmhBNXFtNVRDVWgyVXNvRVpHamFwNjBSb2RQU2lHUVFnQmlBY2UtTHJlcl9SZnpGT180M3JyOTJHTWfSAdcBQVVfeXFMTzFuWDBIT2tDR1RHYXdtZWhuX0NVUWU2YlR3ME1WZ2cwOW5CMWlsV3U2NlFZWGRUa2s3OV9uN3ZOanEwMFZDM3g0NlRVcndxRW10aU42cmdEdUpGSjFBVzYyMU5OM2FCTkU1THdkbl9HWWZyc0NaRkppQm9hUUI0ZUxSbEF5VjVnNjRBTGJnajltRHRWNjVXVHVycFBvbzl6Q3R3SmdKNktsNFVkRnBSc3VzOHlLUGRDZ2ljanBiYzJxQXpWZzc4S0R5dGY0OEFqc0RZeldTdVU?oc=5",
       "source": "Google News (RSS Search)",
@@ -187,6 +225,20 @@
       "signal_bucket": "low",
       "published_at": "2026-12-28T13:28:07.000Z",
       "summary": "Automated materials handling market to reach $57.8 billion in 2027 Modern Materials Handling"
+    },
+    {
+      "title": "ROC Karnataka Imposes Rs 90,000 Penalty on SDU Projects for Borrowing Without Board Resolution - CAclubindia",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOHhhR3JBR1RmOEMyUVBqYm85RkJYOFcxR2hXNDZsOXl5TzRvaGVCU2ZhMzZRRVVxd3JyaGVVTzF6ZDg5SUJHTWVpd0J2MEdrSVlaN1NXeDVfTDJkWUJDVmJMUURSMmFYWU9WTGtLR1c1R3ZlSWFuU2FNdW1BSlRXU2NSVkI1dGVJYUdKR0lyc2gxR3FBN3I0eTl4QjBwZ3ZVUTRjNU9fMDljVUNjUjh4amtJbzV4RzAycFRMUm13UF8zYXhhWVd2ZHdoeFVKcVI2U3VqSHM3NA?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "ROC Karnataka Imposes Rs",
+      "matched_queries": [
+        "AS/RS"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-28T03:37:00.000Z",
+      "summary": "ROC Karnataka Imposes Rs 90,000 Penalty on SDU Projects for Borrowing Without Board Resolution CAclubindia"
     },
     {
       "title": "Top 10 automated warehouse developments of August 2026 - The Robot Report",
@@ -285,6 +337,23 @@
       "summary": "Matthews International sells warehouse automation business to Duravant The Robot Report"
     },
     {
+      "title": "Top 10 automated warehouse developments of August 2025 - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeVJsUHpzbzVtalFPNG5LOXVGMmtScWpyVER2SUV1MUJMRjZlUEpjbGNIYVRNWmNPMU5nMUNkcnoyb0tpeWk0SnNsUnpEN0QxUHJDaGl4UlRGaVA1YjMwcDk5ZVFKcDVMT1hBMHFISHFrVGFSZ1QwY0piM1dISHNISzZFNDk5TTRySWZR?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Top 10 automated warehouse developments of August 2025",
+      "matched_queries": [
+        "automated warehouse",
+        "warehouse robotics"
+      ],
+      "tags": [
+        "signal"
+      ],
+      "signal_score": 3,
+      "signal_bucket": "medium",
+      "published_at": "2026-12-26T18:08:39.000Z",
+      "summary": "Top 10 automated warehouse developments of August 2025 The Robot Report"
+    },
+    {
       "title": "Wireless Connectivity for Physical AI Part One: What happens when a warehouse robot loses Wi-Fi? - Wi-Fi NOW Global",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS2FsS3M4ZEROclRQUkF5Tl92QVlMdUQ2SjF0NWRYSGNqclYtZUFsTWotSmRUaDJjaFY0QnRlbW5lbE5VX2VMVHFrMzRSTk00NlBxZ1BsX2ZBY1RCTS14NGJjTkNrWWg5WUs1TDQ0bFY2ZDRHeVJ6WXlxU1REZTAxM09Ma08wNXJZbWR0c0MzLW85S0Y4cERER1BVc0tNazNWU2dhVHJZLU5IVVo5Nk5QVkZCWUNpWlNjVG1sZnZ5NWdhVE5paVN2cHh5MA?oc=5",
       "source": "Google News (RSS Search)",
@@ -297,20 +366,6 @@
       "signal_bucket": "low",
       "published_at": "2026-12-26T09:40:05.000Z",
       "summary": "Wireless Connectivity for Physical AI Part One: What happens when a warehouse robot loses Wi-Fi? Wi-Fi NOW Global"
-    },
-    {
-      "title": "Amazon Showed Off A Reasoning Robot For Warehouse Work. The Evidence Is Still Amazon’s Own - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOV2NOM0EyblRDUmR6RF94bWxQR28zUWd2dzgwcVItdWZyVDZFV20tRWM2dFFaREFNRncwM0R1ZW1XdC01VHRIVGlkUEdsc0dncEU5S280OG1BQ1NxSmZRcVNiMXZnLVB0MjFmMkFPeE1VRU1ta0tzdV9DMHl1ZGdUME1SMk1Qbms0Yi1PVDRqaDlkbTFPbGotQVY4SC1CMWVmbWRNS1Z6LWpYZlBYRHVQRDBCS0wzZ29YODlRcGswNVdSUTZyT0FBY0FXemdGTXNLM1VMS1JFSmhYUQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Amazon Showed Off",
-      "matched_queries": [
-        "warehouse robotics"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-12-26T06:30:59.000Z",
-      "summary": "Amazon Showed Off A Reasoning Robot For Warehouse Work. The Evidence Is Still Amazon’s Own Forbes"
     },
     {
       "title": "MassRobotics and Chewy launch CHAMP Challenge seeking innovative warehouse automation - The Robot Report",
@@ -485,6 +540,20 @@
       "summary": "Warehouse automation companies open combined HQ, United States. News story in Forkliftaction News Forkliftaction"
     },
     {
+      "title": "Weyerhaeuser Holds Grand Opening for Nashville Distribution Center - LBM Journal",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOcXpLcF8xd0JVM083ekduVEhKWTI3V3ByV1ZRR3VRUHViUV9LdThWQ2JRd08ydmVQd25NdE1PLTZGbFZHUlI5TnVYYWpjdDNPazNxNW9xWnI5QllZN1daUVFmZkI2WWRuOUl4cXkyckZxeGFPcGtEVnVzaTB5Mzg5UWJTc0pTZFBlWGdFWGx4bGZQUnZtRU94QTBDcXlfVlB4WU1RVkFCN19YNmZiQWFWck9LbHUyUXp0amZ5SHZYYURRVTRTeDl5WWZTN0poWTI1VGpxRDl4RF9zOGYydEZOLUpyajI2TURXWmVxMldrcUVySEJTa0pyNXItSQ?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Weyerhaeuser Holds Grand Opening for Nashville Distribution Center",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-23T21:35:25.000Z",
+      "summary": "Weyerhaeuser Holds Grand Opening for Nashville Distribution Center LBM Journal"
+    },
+    {
       "title": "These Two Startups’ Robots May Seem Boring But They’re Earning Strong Revenue - The Information",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT2h1cVVFajA1R2ZHMDBBektwMUF4b1BuZjhuNlNUSExRYkxQdE9YeTIwQkx2VTlsdWVteE5ZMWdGSV9pXzJYVmFjUTR4M2FKdmFRWmVyMzRCNTBVS0JRUzgzVFFpYklhT2hfZUdXVU5ZZlVqamZ1Yk1wZ2RvbWg2QWV3R2ZxcTdnVk1DRXAtUkVITzlaQmpmQnZZRGRkTkV3TVNDN25EcmtqNFM2RkVzZFZoelg?oc=5",
       "source": "Google News (RSS Search)",
@@ -562,20 +631,6 @@
       "summary": "NYC Act Could Change Ecommerce Delivery Practical Ecommerce"
     },
     {
-      "title": "Japan’s Mujin Secures $168M in Series D Extension to Expand Industrial Automation - AI Insider",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNVptU0JoWE50WC1Cb2ZfeFNfdE9ZX2p6cm9mNmQyOGl2em5TbkpqVURGSVBwS0I5eXVFVENZWENlN1VVWk8zdkpBZmk4UzlmU2VvbnF1MHM2QVFDX3hVcUhmTlltWk5lNHd3MVNEZy1Ia0E3OGJGdGtxVDVqLVlwU3Y4NlM5eXRuV2tGNW4zdzVfYW04SGFKM29GWm5lT2NhdTUyVnduSGplcWxVNGNyWGNxY054VGpf?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Japan",
-      "matched_queries": [
-        "automated warehouse"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-12-23T13:24:58.000Z",
-      "summary": "Japan’s Mujin Secures $168M in Series D Extension to Expand Industrial Automation AI Insider"
-    },
-    {
       "title": "Agra sees 5.87 lakh women register for UP's CM Kamal scheme as Rs 10,000 first instalment reaches eligibl - The Times of India",
       "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxPNVl3OGZaWV9JbGsxenNQRXhrbFFPOUVUUGJlbWhDdmp2UFBQSmhnQ2R5eEd2SzM1UmljWE1fSHR1RVNKQXB5eXdYQm1jMzhkeGEycnFnQ2JpT3B2S3ljaW9iSVpYZVBkRjd4MnFZaGl4SFhyektJQ1d6cW5QakFtVnZwakhPZDItNDFyRWRGQVFFbk5MbXMwWlJEbmpUWFVRTURjMmxCNVQ0LUFZVHFjMy1qZ0I0a1duN3F6QnlPVldzbFduZ0dUd3otZVJGTXdNaUIzMTBjZTRmaGhoVXQyczkwR2ZzdElUQU1tWW1mX3pObm9zZzZ3UjE4amxVT0piLXBPdnpjTi1COC1YZ2RpeHFyZ3E3SWx0UDRSTmpybm1WUDJEU2NIS2pTdjhFY2RjRHlxZmU1SVFhc1B4OGNUZ0NEeEJCRnhDT09ickJPb2VVeDBfN1FZNFU0SGc0Z0pINzVRMGNrTmlWdWZocWtfVzE5Z2NyWVNERzl4dDZ6bk1vR1IxV3dCZTYyUGjSAZIDQVVfeXFMTlFXMlVGZHR4clAxS3lyOU5xQWRTcGFhY05UTF81b3dMcU40dmtKMDlGMUdwbnJaTzBpeXM1SGRjbG5wSFhUemJ3QUxzYkxtbHJHUW9DeDZiYXV2SVVzUW9GOGwxWmlMRkVYRGJHcU5tZndqUkZIRjFYUDhVYkFHTjY1SVJBN0xZQTFiYzNRWC1rLU1DXzJDUTl5VlJQOFJfVFVMZHlSeUFzRGRDNXZFRU5mQzZKSVJxQW56ejRESkJyUEN6X0lub05vbjV4OXgxeDRkUmJFMVNJZU5vLVVsbElTYkt0S2c4VWRHTWY3aDRxVXE2Z2dOd0FLRmhUZGpSMVZuRFYwaVRRVzZkUDY5bFRkY1BTWXVIaGJ0dDRXc1NYc2JiWElZQ2VKTDlTZkVzWm1KZVZiY1o0bVV1X3hJZ1NQSngwdXVnaUtGcUVIeGxCY3gzVlpRdDBsdGlmY1FjZlZ6VGU4YWZzZ3IzTGRvR0V0dklZS3VSSGtkMXhzQ1UzblFTSjZHc3RPQmhDQjJjOG93?oc=5",
       "source": "Google News (RSS Search)",
@@ -604,6 +659,23 @@
       "signal_bucket": "low",
       "published_at": "2026-12-23T09:50:38.000Z",
       "summary": "Leading Warehouse Robotics Manufacturers Driving Automation Market.us"
+    },
+    {
+      "title": "Licensable picture: Worker handles items for delivery at Amazon's new distribution center in Brieselang - Reuters Connect",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPNWVmeUtiVUJXRHRIWnJyZ094QUpsM1VRMHdhams4dGtCTW5sWXJWY2QtX0R0bGZqNF91d0xhcGRNaVRsdmZvakIxWmM1YnhPNFYxSUs4bHdxTF92NWNYeVlqQndWZzJGY1ZkMWRZMkRYQ1ZfMmdCUXV1d25wVk14akY1anVqZGI5bDZJcEVRRlFyalF1S0QxZjluMG5lY2FmaDhRc0JCUGROQjNXQUN6Q0JJdnA2Y1ktdlZvNEVVaHc5N0RrMTBUV3RvNXRhRE81Y3NKRGtSY21qLU1SMG13YmNPZW9xTHpFdzZpUXptNU5HRUEwdXZDZmtmMmF1eWJLSG1XRg?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Licensable picture",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-12-23T09:46:57.000Z",
+      "summary": "Licensable picture: Worker handles items for delivery at Amazon's new distribution center in Brieselang Reuters Connect"
     },
     {
       "title": "Around eight million euros for the modernization of the ammunition warehouse in Brezovik - vijesti.me",
@@ -668,6 +740,20 @@
       "signal_bucket": "medium",
       "published_at": "2026-12-23T00:03:55.000Z",
       "summary": "The hidden operational risks inside highly automated warehouses The Robot Report"
+    },
+    {
+      "title": "Aurora moves forward with tax rebate for Aldi distribution center - Denver Gazette",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb080QVBDeHhlV2ZRdEpfVHRZQ0pRSVZXcEtNN193ZlBfRThXRWVodzl1TnpiZXIzMnpjQ0g2dUVKcnVCY0hJS2JOVUduenVrYjlzM1RiSHNDZEtuUm14and1Tm1IWVM4SkpwUUVkSkFjM2FqcDk2cVlLbVh3SHZ6VVdhV3N5V1NkcmZlQWxOM2M2T1Uwek1NSTNNb0JDRU5pUWhjekRodl9nMTg?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Aurora moves forward with tax rebate for Aldi distribution center",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-22T23:02:30.000Z",
+      "summary": "Aurora moves forward with tax rebate for Aldi distribution center Denver Gazette"
     },
     {
       "title": "Wegmann Expands Tennessee Manufacturing, Distribution Facility - Modern Tire Dealer",
@@ -926,6 +1012,23 @@
       "summary": "Physical AI and the Next Phase of Warehouse Automation: What Operators Should Evaluate in 2027 Material Handling & Logistics"
     },
     {
+      "title": "Exotec sells more than $1B in warehouse automation worldwide - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONklWQUVLd1B5Q3dDQWtfYWdtbkZpZ05wQ1gxU2xCNzFaR1BtWUZ3Z1NLMlB5MVVQR2VaaGpGTVBjYWhQcGd4NWw2S1A1a0FQU216T1lpZ1FsUGJxaTBqM1R2dHVHMndDa19kclNzWFBodHhpSDRzS0dMTXlxcGFUSzhUSTRwVjVGM3BFRUlNVWprUQ?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Exotec sells more than $1B in warehouse automation worldwide",
+      "matched_queries": [
+        "warehouse automation",
+        "warehouse robotics"
+      ],
+      "tags": [
+        "signal"
+      ],
+      "signal_score": 3,
+      "signal_bucket": "medium",
+      "published_at": "2026-12-21T02:42:09.000Z",
+      "summary": "Exotec sells more than $1B in warehouse automation worldwide The Robot Report"
+    },
+    {
       "title": "Brightpick launches Gridpicker for high-throughput fulfillment - The Robot Report",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLUN3U0dodXJaRl9VdjhScXNSRmllY2tYb2VKaFBDd01BMHVtSkVYQU43cmU2dXQ4Um1GSG9nUG1FMmU1RmV4WHlsN3lBaGl3cjNCczlCTVNnTUZBMFhxTlBpaUJGVEZSY19GRl9uN2pFTGtlLW1uVzRkQW1rRUZ3Ny05Q3RZeG9lemdLMHhpbl8yZ1J0?oc=5",
       "source": "Google News (RSS Search)",
@@ -1090,6 +1193,20 @@
       "summary": "KONE announces expansion in Gujarat; Expands Office and Warehouse in Ahmedabad KONE Global"
     },
     {
+      "title": "News | Sprouts picks South Carolina site for new southeastern distribution center - CoStar",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMDVfMjFzVlFqU0Q2N1lQRzFjbmVTeW0xakdScFZ6QlFmblJ2c1NtZE9BVFExNU45aExEaVFheGl4WFJTNDhPaEI2UDVlRU5jbllieUNQWTFJSTBEUlVMeE5JN0daalluVjc4YUtaS0E2bUlCRk00X1NMdklaWEZucGRfbEZZRkRDMC1EX0tWVU1IRHJhcEJsVUpjOG10YVVnU05vZE5nbHB0aUgtWTc1NjhFRlljVmM?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "News",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-16T22:05:54.000Z",
+      "summary": "News | Sprouts picks South Carolina site for new southeastern distribution center CoStar"
+    },
+    {
       "title": "Unlocking e-commerce in Indonesia: what to look for in a fulfillment partner - DHL",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNcFpxVUY3R1BMeWVLVVhKcDh4eFFlZ1V4M0RHUEp6ZnN3eEdwdkpQQk84UGt2M1c1anBZUDRPbnAwbW1nVDNRYTBaUUlzMnBjY3Z1YUJiSHBkdVhOM2dIYTNLVnVZMmhUQXg2RnNLSGpFamNDc0VwcElyMUNyRHdURnNYUDNvTWVkUWFJZlJiQlo1SjJJN08zMXJHSUZYa3hub29DMVdHTzllV0lHdHlHSHU1ZUROd3RVNFlTYWlQNXFvT29BNWdWUmxKdXpTbGI2dllWSmNjaTdpMFprdVhBYkJ2TTBnNlAwNk5rRnlhcDAxU3lRenBV?oc=5",
       "source": "Google News (RSS Search)",
@@ -1169,6 +1286,23 @@
       "signal_bucket": "medium",
       "published_at": "2026-12-16T09:51:23.000Z",
       "summary": "Warehouse automation can reduce physical strain but poses new safety risks KVIA"
+    },
+    {
+      "title": "Sprouts invests $150M in new distribution center - Grocery Dive",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX1ZsQnhua1dpTnRYZUdweDlpVjNRRDRfcERSUER6MTNxcXp4VlFjWFJCanc5Mkl3TU9WMHlabk9oRl9ZZjE4TlZwN2NpTlhzYzVYVmhQT2c5M2c1V0pENWJ6SFJtMFktUzhqMkx6cHNlUnh4Y0pJVDkwSFJDUldxaE5rcmRzNWZsbFFqTlFnMzlVS0ZwOE9TaThETEdIQ3M?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Sprouts invests $150M in new distribution center",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-12-16T08:00:00.000Z",
+      "summary": "Sprouts invests $150M in new distribution center Grocery Dive"
     },
     {
       "title": "News | E-commerce fulfillment provider takes full-building lease at New Jersey industrial park - CoStar",
@@ -1345,6 +1479,22 @@
       "summary": "Nomagic Receives Frost & Sullivan's 2026 Global Physical AI for Warehouse Robotics Technology Innovation Leadership Recognition for Advancing Autonomous Warehouse Operations Macau Business"
     },
     {
+      "title": "Powering Smarter Warehouse Robotics with the Winmate WNAI-E600 - The Manila Times",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTC1UY0NyaVh6c0NuYUZZQlZfaVh3VkFqY0ZHNzhkaHI5MlJuSUFBNHV4bVk0c1JEbUZ4aVlvbFhIZjRfcU00U2s2VzVyNVRaRWN6UU1lQWVrQVR5Y3FmcHpkc1dzM3p1emdDX3d4ZTBMUVNxM2JnNjdpRzRERUhDRkZWNkRGWlhIb3FxSkpuUExxeTNKcXZ5TC1KYVI5Q01EMmFVSzVORU80cTlyZDVsLVpJcWpDcHpUdDBveDY5dm5RUEJXay1DeldYY2o1SnPSAdQBQVVfeXFMUHFMZjBUaFdPRWJYamxXb3VXckZCVG05dzN2NG5kM1EyVHphTW5qcjYwUFFoc0czdHphNEVXWC00NjBudk1YdWt5V181NTZwelRibjdQLTRXcUdXOUVBT2lsUFE4YXdweFFrUjFUdjFobG1SZU8zNmEtM3F6dE1fRzFpSWpwcUtqdktuWVNEODdlOEdKWFV0akFZaXBib2RiaUdZUklSVTh5Ti1kZHJpYnhKTGlORncwTWRZdi1JaEFMZkNYd3BqR09VbUFEUjJ3Z2VaZUM?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Powering Smarter Warehouse Robotics with the Winmate WNAI-E600",
+      "matched_queries": [
+        "warehouse robotics"
+      ],
+      "tags": [
+        "robotics"
+      ],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-14T12:00:41.000Z",
+      "summary": "Powering Smarter Warehouse Robotics with the Winmate WNAI-E600 The Manila Times"
+    },
+    {
       "title": "ODW Logistics Strengthens Leadership Team to Support Continued Growth and Expansion - Business Insider",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQb1NHQzBoWTE2SXVOa3FoSkZnTXpHMVBkcDY0SWpFSEZGazBubVAtZmF0VEJaYjkyVmFKMEg3OWpvTUNUQmpYdk1Td0l1UE83NTZJMVdDVzZIaFN3Y3RudHVycEpMMDdabUs3TDZkVDVoc3MxdzhwZXVjLWQ1T1pVbFRHOFNxX3JCSGdLaEd5SlpLalh5WTRjeFBXNXpqMWtGWDExRlBMLUc4Z3ljYjFJV3dKMkVMa2pLRTJadk9TSlJSeDM1MzB4VjVRcTRsZjdzTzd6VGJYXzlJbXctY2ZndHRlNzNaU2xBRGlLMERHZkhaVU1uSXc?oc=5",
       "source": "Google News (RSS Search)",
@@ -1387,22 +1537,6 @@
       "signal_bucket": "low",
       "published_at": "2026-12-14T08:00:00.000Z",
       "summary": "For the first time in decades, MP's Keradehi village gets electricity after Maoist insurgency as Rs 454 c The Times of India"
-    },
-    {
-      "title": "Powering Smarter Warehouse Robotics with the Winmate WNAI-E600 - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMlZGWFF5Y0FDSUtGbjZMQVdBRUozNUptbzNBaG9KY1lJdlpURFJWVFRNU1RSWURMUzZVSTVpNEwzZS1TaWRlbG5KQ01ZbUduemNiN3VOOEttLXhtMWhyTzdHQTdEV2ZLaGRHbGFmMkRQcm80SldPWWUxcXdHV01Zb2pWYTFlZXJTUllubmhEWWNKa1dJaGVtZklLbnZIZW5kY2luNnZWb1RqMmc?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Powering Smarter Warehouse Robotics with the Winmate WNAI-E600",
-      "matched_queries": [
-        "warehouse robotics"
-      ],
-      "tags": [
-        "robotics"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-12-14T08:00:00.000Z",
-      "summary": "Powering Smarter Warehouse Robotics with the Winmate WNAI-E600 Yahoo Finance"
     },
     {
       "title": "Svatantra Microfin to retain women-focused lending strategy as Rs 2,115-crore IPO opens December 16 - The New Indian Express",
@@ -1450,6 +1584,23 @@
       "signal_bucket": "low",
       "published_at": "2026-12-11T22:42:06.000Z",
       "summary": "Marvin Opens New Distribution Center in Dalton, GA LBM Journal"
+    },
+    {
+      "title": "Marvin opens new distribution center in Dalton, Georgia - Woodworking Network",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbUlWc3E4WGhKRktlTC10aGZTSEFxTGJxa3FWM2VWTkxuOEVaSlVrV284Wm9vbjAxN1BUdzB3NWhPTFB1bFpWdkNfWlgtNDItMkZGWXNhVE1KczZFM0J6dGRqNnE0UWZRZTRjdmRkUkY0RXBGTWd6UHBBdE9hSnRZZy14dHgwc1dqakhGWElCYWpLalFmWVZ4aUVIak56VXl3NUZvNmV6OTVoUTJoT0NoLUdMc0Q2Ung2?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Marvin opens new distribution center in Dalton, Georgia",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-12-11T08:00:00.000Z",
+      "summary": "Marvin opens new distribution center in Dalton, Georgia Woodworking Network"
     },
     {
       "title": "Passport Global to acquire UK e-commerce shipper with parent company help - FreightWaves",
@@ -1687,6 +1838,20 @@
       "summary": "Best Fulfillment Companies in Dallas: Boost Your Shipping Efficiency ClickPost"
     },
     {
+      "title": "Fulfillment services in Las Vegas: Meeting modern demands with precision - ClickPost",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vMk9VbUl3MXJoNVh6UExFYU5xQXg1VFZIZFFDNXlQNDFVNURmRzdONk96M1VHUURBWmZjdnU3RFZYNHBGT3h1dEhlVWZybUZQVlpCUkVzZ1FaRE9WeTR5MTVBYzV1RWpHSDAwaVFKcFNOTFBfSlE?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Fulfillment services in Las Vegas: Meeting modern demands with precision",
+      "matched_queries": [
+        "e-commerce fulfillment"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-10T08:00:00.000Z",
+      "summary": "Fulfillment services in Las Vegas: Meeting modern demands with precision ClickPost"
+    },
+    {
       "title": "Reinhard Mohn Posthumously Inducted into Logistics Hall of Fame - Bertelsmann",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPODdVSHVSOTRyaDZ2blR3d2FmbFlhc05PMnhTU0V4ZlUzX3llUkVNUGpCbUhmSE03U0I1MUEwRHN3RmhfM3Fmd2RBcXhrQkl5bEY0ZVhqdWl6dXdpd0E5Ti1fNVVEZ3cxRHQxcFdGbzAtSVZWVXc0UENIeTlHVTQwNEw4bUEzazdURkRjZ25VY3BsMFpNTVcwYzZaamFscU5VN09JZl9KajBCb29lSURQT1FB?oc=5",
       "source": "Google News (RSS Search)",
@@ -1790,6 +1955,65 @@
       "summary": "Robots help move mer­chandise at Puma warehouse, but humans still make the decisions Spectrum News"
     },
     {
+      "title": "Grocery retailer to build new distribution center in Upstate, creating more than 250 new jobs - WYFF",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMjkyQ3BPcjZNbUlSZERxdElabWFUaEpCZU0xVXhCekx4bEFOU1UxSkE5ZldHSjZXbkpNSkpiRWYxalQ5alRlUmVsZ2d1amk5Q0NueWxqYUNHenBUZWxjLTRRWWgwdFRvNEpZdHp5cmNfQ1JPZW0wZFF5bFNHRGVpcFdnMTk0aVdPZG9zQW52SXFaZw?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Grocery",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-12-09T08:00:00.000Z",
+      "summary": "Grocery retailer to build new distribution center in Upstate, creating more than 250 new jobs WYFF"
+    },
+    {
+      "title": "Walmart distribution center proposal raises concerns among Fort Worth neighbors - NBC 5 Dallas-Fort Worth",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTmVZOVpBQVNiMkpxR2gxdkIxcGxXdDFzMEJqU1BDNng5eUl3cmE0OTZtWFRyUldrNzlxLTA1ZWt4QXduQkhNM0dkOTJzLUQwQ2RVN3lXcFlPRnJOTndNaG5iZ1dVMFlKak1ETG02Mm5LYWh1blRmMFZzMEhQcXpBOGUwU1NLSXZpdW1qZ3hXRVotTFpOeTR5ZmM3S3ZTNnJhajJma0c3blZIUjd0NmtMcWp0dlpJNU5hTV9laUh2RdIBxwFBVV95cUxNVnpZeE5Zd2swVHEtTm85VENMcjk3UWFVbHZhYWxvSnJWMFg3Q1V6VE1UdGJFZG8zYnFsTkRaLW9nTG0yV0lPdFhlY1hnVFBlT2k1eFl6VUFRaEMyTTJUaGd4T3RlN2xYX1pkMloxSVNUWnZEM3B5QjBBWUN2NXFWWWZNVHFIMGItWDBLbXdwSUliNVc1Tm8tRXFWQ2FJQmU1Z0JSM0wwelpXbFVhY0E5MUltN01xT0htWWNHcm9WWkZzdnNKdE1R?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Walmart distribution center proposal raises concerns among Fort Worth neighbors",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-09T08:00:00.000Z",
+      "summary": "Walmart distribution center proposal raises concerns among Fort Worth neighbors NBC 5 Dallas-Fort Worth"
+    },
+    {
+      "title": "National grocery store chain invests $150M in new SC distribution center - Post and Courier",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMnRqcEhfR0ZNaFRsazE3bUYxa2JFbzhlZjNGeERNSXFiYk5ieTRqaHNYTXpOMGVHTURERUtXY0Q5Tjc4VDN5dmM4ZGZGUUwxT3pyVGJFRWNJbU9sdmJzOU12UUE3T0o0ajdzOTlxTTFlTzIwVEhGU1dfWTZFUXk3eWR1eGt0Y2xPUmlYcXVGcllCbjA0N0w2eFFmejhJcTdqQi1fdlhjRlJDSzBSWmo0NllCcmsyMFZ5YlJZanVmY1hXNlpqOVhEQjFvd082NmlNdW1xX2tuWlphLTh2N3FFUHRWOW5Wd2RySmc?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "National grocery store chain invests $150M in new SC distribution center",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-09T08:00:00.000Z",
+      "summary": "National grocery store chain invests $150M in new SC distribution center Post and Courier"
+    },
+    {
+      "title": "Family-founded Fare Foods to open larger distribution center in hometown - KFVS12",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWlsaHRrdzBEWGRsNlI3NUkyX3hJd05OV2dSWndBTEs4VDdLSmMxUlVjMUZuNkxOdEpCZnhUWlpkNElmdFhGNDdDTFhiTFRVc3VXM0lKcUdCaThvMnlhczZaTndJbGtkemRjWFZDYnBxVVpiaVFGcmdQRXBKYjZjZ3lUY2xCdUI2NkNqUzMzdHlhSFRnVDZzdjUtcElDaE5UZlhB0gG3AUFVX3lxTE9ROFdWSW9QTzF4NnZ6ZFFjMUJEVmxRaGdRd1AxQXZDajVjQnZOSHQ5cE5mUTNoWHk4WFYxOUxKamV3UmhmQk15elExek01S1dRUU94S0RPUi1lLVNWbjBydk1INFg0TnRWbkVDY3BaTXMwbFdsVDc3MXowcktKS0Nyb25YRmVFSk1TQW9rR1NmeDJidFZ3YnloZVBqUXNJRmkyb1UtSEh4OG42d0tqMmpZMUt4amdjMA?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Family-founded Fare Foods to open larger distribution center in hometown",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-09T08:00:00.000Z",
+      "summary": "Family-founded Fare Foods to open larger distribution center in hometown KFVS12"
+    },
+    {
       "title": "Paytm Shares Fall Nearly 4% as Rs 2,000 Crore Block Deal Triggers Heavy Selling - Equitypandit",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRG43dU9qRDgxVkJXTm82dXlrMlNoa2NVNUs1WVhxZjFzUnh4aEliRU55WlVtSnpQLUFhMkxHRVVRSDRQS3k4ZFQzNndWdkdzN0J4dWdVV0FEMzhQTDBEZWM5UDluZTEwN1JwaF9HbktkU2h1a19XWlpiTnFNVUpvTUpWVnR3b3IyeEVaS2poZmNFR1VKdkpSVlBlSUlNalpmdkZyS0FpT3A3X1k?oc=5",
       "source": "Google News (RSS Search)",
@@ -1863,6 +2087,20 @@
       "signal_bucket": "low",
       "published_at": "2026-12-08T08:00:00.000Z",
       "summary": "Puma Australia moves online orders to same-day dispatch Sporting Goods Intelligence Europe"
+    },
+    {
+      "title": "Marvin Opens New Southeast Distribution Center - Window + Door Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTzVYbFJHdmxvVHFpb2dnV0Y5ZUFMT3JfR3IwLVNaTkFWSE0zMnhoWTZ1YUpCRDVnVFU2eWduYUZpSUVVZHNxR2F5TTRUN2xGT0ZibUpaWTA1aW9zVTg1S0NLTmVPWFA1VjRZS3dIbDBuREpXSVZib0VVNDVMM09rZzVydWdIaWVt?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Marvin Opens New Southeast Distribution Center",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-08T08:00:00.000Z",
+      "summary": "Marvin Opens New Southeast Distribution Center Window + Door Magazine"
     },
     {
       "title": "Chemplast Sanmar Shares Jump 14% As Rs 1,600 Cr Restructuring Targets Debt, Losses - TradingView",
@@ -2255,6 +2493,20 @@
       "summary": "Walmart obtains permit to open Massachusetts e-commerce fulfillment site Supply Chain Dive"
     },
     {
+      "title": "World Electric Opens New Central Distribution Center in Lakeland, Florida And Two Branches in Homestead and St. Augustine - Greenville Business Magazine",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPOEM5MmFwUXA2T0Zmc1RDR1locjZFc2thUlRzRkMzZ3lBbTVNY3JuYXdJaEpxb3gtQm1ENHpmX2RCTE5aZXBCdkd6a2lYOEVINzFQRFFjTkl0ZVoyTmYtVFRwWWNBTnBFeWV1QWlfQnI0emxfUVJyS3FEYW9CTF9iTGFVZlh4OFZEYzMzQy1aOGt2RE8yWkR0WTBKSllSclVidUl1ckd1UWtLT3ZMSXduZkJhNVlHMmdQel9LUWZOM2lPYlRHZS1rOVo2T0N0SkxIS3VPbWwxS0tqd1pQ?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "World Electric Opens New",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-02T08:00:00.000Z",
+      "summary": "World Electric Opens New Central Distribution Center in Lakeland, Florida And Two Branches in Homestead and St. Augustine Greenville Business Magazine"
+    },
+    {
       "title": "Congress MPs go into a huddle as RS readies for Delimitation debate - Rediff.com",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNX2lmYUhlYm9XWkMwOVM1amgzblViVTVnUEh1VWxxNG53d1FRM3Z6NFAxaFJlS1JhU3lmcXl5X2sxdEZNX3VsM2llRy1MdFBQZUYtR2tJbjgxeFhNSnAta2V4N2dldEU4MlIySHhLS044X1JKX0k0Q3RHeFF1UEd5Y0JPSnB6MTFCZ0hrbWY5N3F2Tk82YlN1S0xIUUtDSmJwME10bTJ0MlV4OVVEc2VKamRvSlBIYnlaQWVWcUc0U1J6UXpYNVNLUGNuSFc0OUJuNDBUSXhpWVg0TjNIaUMxdmY5Zm5Tdw?oc=5",
       "source": "Google News (RSS Search)",
@@ -2398,6 +2650,37 @@
       "summary": "Robertson Heating Supply celebrates warehouse expansion in Alliance Canton Repository"
     },
     {
+      "title": "Walmart planning new distribution center in the Merrimack Valley - NBC Boston",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRWtuSGZtc2JsTUt5Q2k1aXlhT05lWGlJOGt1V0FQWlZVdklnbFFuYXljMmIxaUJubXo3bENIV2N5M2NZQ1J6M1hXX00ycFlFNW9pR0RhV0pTWkhBMVUzRVBKSklQSHNqLUV6NFRGQUZrVk5aTEs2S3NwejVIY0luelpNbVVjWV95NEltTEgwTWZLQnh1MFdGRnhDZlI1aVVyNWxoTjkyV1ZLa3FVMkdEc1pyTWxlcmVkempWWEFEN27SAcgBQVVfeXFMT1ZBZXRsRTcxTEtaUzVzaTE4ZmNPblhPdHV1MTEwcEFpOWdZMHVhYjB3SVV6OVpOR0xxZUUzalhIbjE1YTN2VDNlQVE1VUg3b2M3ckUzd0ZoQ3FjYjFTNmFveXl1WmZqZGJBS3ZsbE1mZm5XbnJrUW13amdEMW1JTXJGMUw5Wm1RbGJEeGhfcV9Cd2k3Q2dOR21DTmE0NG1RMlVDOUlVUUdXYWJVSXRZWXJ0aWdodzBRWDlPLVlSZlhpclZ6RWN4MG4?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Walmart planning new distribution center in the Merrimack Valley",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-12-01T08:00:00.000Z",
+      "summary": "Walmart planning new distribution center in the Merrimack Valley NBC Boston"
+    },
+    {
+      "title": "Nonprofit Breaks Ground On New Westborough Distribution Center - Patch",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeHcta0dlRHdzcUdtaVJEZ0xkVnpteTdVSE44X0JiQTdydWpVQlkyMmFzWnlXRWYwVXFvazZRQnZ4VFBneWhBVkx5dXl3LTBzXzRxZGdtc3VSUmZGZ0MteDdCbXdMbmwzdG1TeVVYWDE5ZHBFbnZWeDRRVHlhYTA1eldTMGpXZFoza1BRaFJzZnZhNG5aSVFFTFhKV1JLMERlTUlfOU5n?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Nonprofit Breaks Ground On New Westborough Distribution Center",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-12-01T08:00:00.000Z",
+      "summary": "Nonprofit Breaks Ground On New Westborough Distribution Center Patch"
+    },
+    {
       "title": "Retail Fulfillment: Putting 2026 in Perspective and Navigating the Year Ahead - Global Trade Magazine",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYThiazhCd05VNWRTUEM3amkxNnBfMXRHcVg0MUJQNmNheUJ2RTUtMXRVbTVaaDg5cHhHNTBuYl9GRlNzd0NDeEN6Q0xvNUdxZ0lMOGRtczVjZWhyRmZCdWltWEFnUUIydW9IUWtkWTJpcm52ZzZ6cm9qLTBrYWRJQU9JOTY1LXdPN2dwcC0wSVNITm9pNmplSzliRlhob3h5ZVFBMnZLSHBuUGtG?oc=5",
       "source": "Google News (RSS Search)",
@@ -2424,6 +2707,23 @@
       "signal_bucket": "low",
       "published_at": "2026-12-01T08:00:00.000Z",
       "summary": "Walmart’s in-store Symbotic fulfillment system going live in 2027 Supply Chain Dive"
+    },
+    {
+      "title": "McKesson Canada opens new distribution center - Drug Store News",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1RWENFNm5faUdFUFlYMnltakcwOFM3b2xFM25USGlqcUdscDNrYkoxVjJ6SnN5WUxfa0Q3djB1aXlNTWtYMDRvVHJaVzNQbXU1YWtlNVh1eEx6QXFkUXBPcUw0d0JZT0tZOFA2emxQeWdlVFlIVmI3RWNJcw?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "McKesson Canada opens new distribution center",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-11-30T15:41:36.000Z",
+      "summary": "McKesson Canada opens new distribution center Drug Store News"
     },
     {
       "title": "50,000-square-foot expansion pitched for Caledonia industrial campus - The Business Journals",
@@ -2573,37 +2873,6 @@
       "summary": "The Mobile Robot Company Marks Second Anniversary With DKK 840,000 Grant To Teach Warehouse Robots Human-Like Navigation Oshkosh Northwestern"
     },
     {
-      "title": "The Mobile Robot Company Marks Second Anniversary With DKK 840,000 Grant To Teach Warehouse Robots Human-Like Navigation - The Clarion-Ledger",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOcGRjNzJVU3pRT0RYT0Z4Yno1ellLb3NUNWg1ZkxnWG9YNC1DZ010ZGtRbnRmRExvcVFsS3VHVFcyYUZkTXpUSEphN1J0Mkx0SDZCeEF4WmZfN2JVb3l3eHdkUlVNdGhGRmdKUnBLTVRneHBmOFhjQXlDR2xIMklROS1oZ1dNamRzQVJ0bGw3XzJWWTJVeVV0WkdhQWdZZnh2U1BkckdZTlRJM29TTXdhc3dDWThjNmVLUUFrR0k0WVBaNHpJTDdsNjNTWV9USUdMOXd1OUE3VGF1QUFPT2RCTjRqTm9GTmhham9DS2gydndiTzFldjB2R0ROTE1sZnRRdWJ3N1VhN3c?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "The Mobile Robot Company",
-      "matched_queries": [
-        "warehouse robotics"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-11-27T08:00:00.000Z",
-      "summary": "The Mobile Robot Company Marks Second Anniversary With DKK 840,000 Grant To Teach Warehouse Robots Human-Like Navigation The Clarion-Ledger"
-    },
-    {
-      "title": "KLN, Hai Robotics partner on warehouse automation - The STAT Trade Times",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdkl1NTdyMl9DOEtlM21SajZ2YmN1eTBuckM0UTVWYzR5NkFUVnVVN2o1Mzl6S3RnZE1RTXNYUG5WblRyTlJlZ1l2NTFhV3VnTldMYWhrUE9pUU00OUIteGxkNmJzczlidE9kN0d5eUdjSDk1VWs4T2ZMM3FjWXBsUDNqTE8wMXhkbDdjU2ppbC1LWDRBWmVMQtIBngFBVV95cUxQa1RLVkRCc0xuYjBRcmV1X19ZQUNXbngxSENPSU1wZXJsRG9QQ1lTLUYwOGdhazdyZ0lDTmExV0tvNXFHQnNxV0k1emRod2Z2OFJ5VzNhREdtOUJzWjMxWU9CVHNKcG03bnlQSldieHVMYWw3bHMtVFFKeVh3cm9KaWJqUEREQVVMS0ozN180WHJjSlhNc01fVmlENTA4Zw?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "KLN, Hai Robotics partner on warehouse automation",
-      "matched_queries": [
-        "warehouse automation"
-      ],
-      "tags": [
-        "robotics",
-        "signal"
-      ],
-      "signal_score": 3,
-      "signal_bucket": "medium",
-      "published_at": "2026-11-26T08:00:00.000Z",
-      "summary": "KLN, Hai Robotics partner on warehouse automation The STAT Trade Times"
-    },
-    {
       "title": "57% of Organizations Expect AI to Automate Warehouse Decisions by 2028 - Supply & Demand Chain Executive",
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNN19FQ0RRRnZBVEhNV2FDa3hNd3JILXBvSnFZZEdmSmh6ZWpKTHJPOEhkMWZDREJjazZQT1Nob3dLeVR6dVFWVkJPN2RDX2FUb3ROM0VXcFJnU2stS25acjY0X1pZOTJPSDA4OFl6MjRsSi1lajVFZlpuUXR5eFVYNDl4Z3B0MUxqV0JTbFdDWGlnakNUalVwLTI0bzU1b1FnVnlKMy01MkRRRFA0Ui1hRWdTWnFCdXkxVVJ5ZnVZTGstZkVsNy1tVmRnWF91UDhrcm1qN1lxVE54SDhaOFE1S0RhR3ZPUllMMWZoQXY3WEJlQnhuV3FWaEV1cUgtcFJBSVcyQm9B?oc=5",
       "source": "Google News (RSS Search)",
@@ -2711,6 +2980,20 @@
       "signal_bucket": "low",
       "published_at": "2026-11-24T08:00:00.000Z",
       "summary": "Photos: Princeton's Ollie’s distribution center undergoes 430,000 square foot expansion Shaw Local"
+    },
+    {
+      "title": "Walt’s Expands National Distribution Network With New Jersey Fulfillment Center - CES | Twice",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbDlRQWxoYWdMN1ItUG1ZZWNLcmJsTG5VeVZEOHNreTloaTVPa0ZiLUwxVzZyMjR3UFBKLTY4Q1JGRTZwZFRyREh1N3V3OWhiZ1dURDJvN2FXRlpGbnVrNFg3SExsclBMN3paQ3d3bFNwM2Q4Wm85TkVLd0FDS0RDdFkzeEVaYlA3Sm54ajI5WFRtMnc3NG1TOWdiN3F1SG9hVlJfTjJZeG9rOWU0R1B4LUVvVldURHhEdDRycFN3NTg?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Walt’s Expands National Distribution Network With New Jersey Fulfillment Center",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-11-24T08:00:00.000Z",
+      "summary": "Walt’s Expands National Distribution Network With New Jersey Fulfillment Center CES | Twice"
     },
     {
       "title": "Aeromexico Cargo Expands Capacity Through Digitalization - Mexico Business News",
@@ -2833,6 +3116,23 @@
       "summary": "DHL Supply Chain and the End of Peak Season: Can Warehouse Robotics Flex Fast Enough? Logistics Viewpoints"
     },
     {
+      "title": "‘Dignity and hope’: Provision plans new distribution center in Westborough - Community Advocate",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOM2pBWGE4WjZrVmVkRGlTMTNCbVVlU1lTNURQVHd1NUdwc01FQmZVbTlIcmNoU2htV2kwN3FUSUh1UjFUVWpYeUdHVlhPU042ZTVzOWNUenV5bzhVMkV5RmNCQmhqZVlfUjFfbnNMMlQweVgyUUJNVW1TWHl2dGw2LWQ3NEhWVno4MWRJcG9UQVRuckpaZWFJNWFvNVE5NmpORURsX0c1aUZJYl9aRFlMTXVHZDBLNm9jUy15Ni1DODVucE0xR2NESTA1WklXbnY0X2ZNZVVIcmRLdHM2THQzY05SeHBURl9zMzdXaDNnLVZlZw?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "‘Dignity and hope’: Provision plans new distribution center in Westborough",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-11-20T08:00:00.000Z",
+      "summary": "‘Dignity and hope’: Provision plans new distribution center in Westborough Community Advocate"
+    },
+    {
       "title": "Bengaluru taxi drivers are unhappy as Vietnam's Green SM plans 10,000 electric cabs with fares as low as Rs 8 per km - The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPYWdkQjJBVTJEOWMxN1RuanhIY09RVWFoT0pjMXZRNTBTUTAzX1VyVy1UMmRlQnkxSVZrdnR5cG1VNEI3QWsxMjJ6dms2ZmkxWWphUy1nWm9VczFKd3g3Vm9tWlduLVRObENSSEhBeFgzWkZfQmhwMU5pNVhWRUlodFJCbXhVUnhLWHJTblA4TDdPWEFkcjFSV2pidnBqZHNZRmVLVHhQM2pzRXVuZzZDTlVNSHhBei1SdDZlaDdjeWZPOXAyTENZVWxtUmthVjBYUy1Cb0owNElobnQ1WWZ1SDUzbVN4UE5tb0pIb2ZVLVJKTUlwYUFzVEw3U2VnMmtHaWxtNHV0SjlYNzRzVUpoSW5EVQ?oc=5",
       "source": "Google News (RSS Search)",
@@ -2910,6 +3210,20 @@
       "summary": "Inside Symbotic’s automated warehouse: robotics, software and Rockwell integration Putman Media"
     },
     {
+      "title": "How Home Depot built the missing logistics piece for its Pro business - Supply Chain Dive",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUTc2RGZBaC15Vzdka2NuNFUzRGZDd0VJZkE2MmRRbG1KQzJyd3hKb3dHdVlHellNQzdvRktEeXpLR3d1YmNaSHlEd2tkZFNiRmN4cDgyaGFDUl93TlFYMXpXUGZoMEJEVE5GeFRqWEtzZ2M4a0ZrNk1pSVNoeDZhWVFXSXNDUlFQa2c3a1YxNFhKVlh4a0xJN3NFdjg2eUEzMjlzcXpVSWpSSjRsMlllbXdVOFk?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "How Home Depot built the missing logistics piece for its Pro business",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-11-19T08:00:00.000Z",
+      "summary": "How Home Depot built the missing logistics piece for its Pro business Supply Chain Dive"
+    },
+    {
       "title": "AS/RS Is Changing How Warehouses Use Space - ARC Advisory",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mMEhFRnlYVDVzTmpxTG4wNHJSNTZuZFctWXl5NS1uYjlad2xzb0NCSkVCUzd1WmhzemtXUEtncU5qdHdxV3VkbFpwN3UxWFlYbzFYMHp0UVdaT0EwTVlOc19mUnJFZ3F4NWY0SVJXaHRheXRC?oc=5",
       "source": "Google News (RSS Search)",
@@ -2962,7 +3276,8 @@
       "source": "Google News (RSS Search)",
       "company_guess": "Everflow Announces New Headquarters, Distribution Hub",
       "matched_queries": [
-        "distribution center expansion"
+        "distribution center expansion",
+        "new distribution center"
       ],
       "tags": [],
       "signal_score": 0,
@@ -3185,6 +3500,20 @@
       "summary": "Why Intelligent Supply Chain Execution is the Next Frontier in Warehouse Automation Supply & Demand Chain Executive"
     },
     {
+      "title": "PGTI 2026: Assam set for a golfing bonanza as Rs 1 crore Digboi Masters returns - Cityairnews",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcW1yRjNzRU9CUXN4dXhSWmxndm9FNndRb1F3TEdwdGlzS0JQbDAxaUZHdkVseG9oVkJlWEl0cDRrMEdyYU95ckYtR2JLX2Fwczh1NWR6U3JFMDExZVplaGVOSnpBWExma0ZEeF9SemZGOVlsRkhibzU5MDJubXVQZW1hbHdIaU5iWUpzSWh2UWh4VnNiX25vaDJUWGtObW5sWTY2akdSMFdLRm9jWjU2SVFhWks?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "PGTI 2026: Assam set for a golfing bonanza as Rs 1 crore Digboi Masters returns",
+      "matched_queries": [
+        "AS/RS"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-11-14T08:00:00.000Z",
+      "summary": "PGTI 2026: Assam set for a golfing bonanza as Rs 1 crore Digboi Masters returns Cityairnews"
+    },
+    {
       "title": "IPO Stock Of The Week: Chime Hits Early Buy Trigger As RS Line Nears New Highs - Investor's Business Daily",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTXNveEtvdDVMS24zYk55LUVKdnJjYUZZNnphbXd0QXA1THBnbUNZZWk4akRMYjVHOFhxeW10VFpZaGNmWmJHSnNjTEZIa3YwOVdUakZ2NlUzcjdvaE5RSnY3TDZDWDJpSTNmaDF5aUhVNnlqbXlOYzhKRWZGUjRLejNvb3k?oc=5",
       "source": "Google News (RSS Search)",
@@ -3295,6 +3624,23 @@
       "signal_bucket": "low",
       "published_at": "2026-11-12T08:00:00.000Z",
       "summary": "Balancing Brick-and-Mortar Expansion and Omnichannel Fulfillment Mexico Business News"
+    },
+    {
+      "title": "French logistics company opens new distribution center in Northampton County - WFMZ.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNMnRieHh4djBORXNIdERpamxUS3ZJQmhwVGRRVDBjV0pJZ25fbmhmdUtHOUpQd0dTZkJKNjdFSFpZcnZ2bGJvdlZNWWFfNFJtdHdrc2paN2p4Mk5ONmRLMjBVVU15OFpCZm9abmtvZjVzWnR3d1gwZFZtamlJM2xEZWJhTDJFc0dwLUZtcmc1ZkNHRTAwNV8wcWVDbzRoc1FnTHpFSFN5cGhaRDhTSVhVWTgxajBON21PNXpwYkNoT1pqYi1iaGYzdVZoOUQ2MVlob0p2WDlFRFlCLWVwelM1Mm9ockQtMHJRdTZwWGt6a0ZleWlUUnJfTkhxTWx2UG1JU1NQSk5JNG9UM1dwOW1BcmtYajNJbklZSUt3Ti1QUFpLUndQZWc0Rg?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "French logistics company opens new distribution center in Northampton County",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-11-12T08:00:00.000Z",
+      "summary": "French logistics company opens new distribution center in Northampton County WFMZ.com"
     },
     {
       "title": "Aegis Logistics Gains 3% As Rs 3,500 Cr QIP Opens; Plans To Cut Debt, Fund Working Capital - TradingView",
@@ -3592,6 +3938,20 @@
       "summary": "Logistics Automation Moves From Warehouse Equipment to AI-Driven Operations Global Trade Magazine"
     },
     {
+      "title": "Amazon distribution center underway in Tilton - NH Business Review",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB1MFZ3U1FLYmRGQktJLUF1a3RlR0JFR1RCdE0tUHJuZFZiRTBJek5vQ0dRR1NJY0ZHanlHc3lTcWx2VnVjRlFWVGFHSGtaMkZjYmlVRGE5RHh0eGQwYURtT3ZrNEFBamJxQVZHenQtMWhYMURQVGc?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Amazon distribution center underway in Tilton",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-11-09T08:00:00.000Z",
+      "summary": "Amazon distribution center underway in Tilton NH Business Review"
+    },
+    {
       "title": "AutoStore to acquire Dutch AS/RS company for $33 million - DC Velocity",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaDJ3ZTlCS2drMExXUjNybUJSOXlXRmRDbTljbm9IMEljeTIxVHFxMGxWbEJXYUxrQzV1alZQX0pwWEtNM3Q0cTlKZF9xZ2RqVThwaVJhbUdPYnRic19vQ1Z4OXpsQXlFTnk4RFB2RkdKRmNGS2kwNk0xQ3VoVzBmV3l3cVljTzNXb0t6dUVtUm84bklDSVNmbDllalhwTDJOdHJETDROX1h6TVhwOVJkdkVoNFctSTZScl93em5nc20?oc=5",
       "source": "Google News (RSS Search)",
@@ -3607,23 +3967,6 @@
       "signal_bucket": "low",
       "published_at": "2026-11-09T08:00:00.000Z",
       "summary": "AutoStore to acquire Dutch AS/RS company for $33 million DC Velocity"
-    },
-    {
-      "title": "Deal Pairs Qliqflow Maker With Goods-to-Person Specialist - PlasticsToday",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcWQ2aEt5cWRucFRiX2pYcnIzNEVNXzBjVXNzbHNoQnBSTUt4Qmtrb0hIWVkxUFRFWmttS3ZqWXdIZmhDX1o5am9JalB0YkZiWXVEd2hwQVAtNXNhbGQzMkxUaFZHaWMwSTRJYlpzd19Keks0OEhQZDBicVdyNGVieHd6VzFaN1JoTUhUSHlDVXdKdVlYakFkV1VxaFBRS29BdVlIMTByVFFENXhDcXlF?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Deal Pairs Qliqflow Maker With Goods-to-Person Specialist",
-      "matched_queries": [
-        "goods-to-person"
-      ],
-      "tags": [
-        "robotics",
-        "signal"
-      ],
-      "signal_score": 2,
-      "signal_bucket": "low",
-      "published_at": "2026-11-09T08:00:00.000Z",
-      "summary": "Deal Pairs Qliqflow Maker With Goods-to-Person Specialist PlasticsToday"
     },
     {
       "title": "Warehouse Automation vs Intelligence: Close the Gap - Supply & Demand Chain Executive",
@@ -4032,6 +4375,20 @@
       "summary": "Warehouse Automation Regret: Why 25% of Leaders Reconsider Supply & Demand Chain Executive"
     },
     {
+      "title": "Walmart plans $400M Texas distribution center - Retail Dive",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeEVSQ2xrdkdRemlUcWc0M2pfMVhfNEpQeEw2UktpRDdDMXBhcGJSS0lVWktSMEdscGJFVFh3V1pwRWY3SE1hT01BWUlTWXBiSVVDZ29HYXFVeEJwMmM4MkdoZHJiLUR4REE0bWFPdXhvb1EtN3ZVZmxlWnp3TUNMZVhzUVM4RzJhZnVYcA?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Walmart plans $400M Texas distribution center",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-11-02T08:00:00.000Z",
+      "summary": "Walmart plans $400M Texas distribution center Retail Dive"
+    },
+    {
       "title": "Hai Robotics - Case Handling Warehouse Robotics - yespress.io",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9DWmgxSkdQTXhTTWcxd2UtbVdsNUtnV1FrNEZjTkhoZ0JUNUxpNUxZQlVMNjFiQVExNW4yS3R1Ui1OYldHZmNV?oc=5",
       "source": "Google News (RSS Search)",
@@ -4137,6 +4494,20 @@
       "summary": "What Walmart (WMT)'s $6b Warehouse Automation Deal Means For Shareholders Yahoo Finance"
     },
     {
+      "title": "Walmart to spend $6B adding Symbotic automation to 25 distribution centers - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbERGZ2lvWjVPbVRxelpGQzFfclNEOV9XXzNXel9pM1k4b3dYUmtjY2EySnZXSGRpSlNsSG9vV1pwMTBNV2FlYVFjT2V0cTdXanJ1cXg3bnZlbk9uRXZLWjNCQVUwb2dSLVI0RXZDUnhSMjJhQnlPbE1oVlBJbUc0eWE3MjQyOGpXVmdpUmtHSlJreEZGMk01SFZSQ0JuZXVJ?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Walmart to spend $6B adding Symbotic automation to 25 distribution centers",
+      "matched_queries": [
+        "automated warehouse"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-10-30T07:00:00.000Z",
+      "summary": "Walmart to spend $6B adding Symbotic automation to 25 distribution centers The Robot Report"
+    },
+    {
       "title": "Publix Advances $200M Warehouse Expansion in West Lakeland - LkldNow",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSkRYckxjRlZEa3gxUmIzQl9idDlMWWFWMlhkaDNpVUN1TXNBanlDcWVybWYzRXJYcjl1NFhrYUJ6ak9QeVFQeF9EWloyQTlUNlBXOU4zYjNveEtqcjd5ZWxvLXNaVFY4cmhuUUFKaUc0TEpRU1I1TW9MX3Qyc0hNVnNXZm44U2dOblE?oc=5",
       "source": "Google News (RSS Search)",
@@ -4176,7 +4547,8 @@
       "source": "Google News (RSS Search)",
       "company_guess": "Walmart's next San Antonio-area expansion carries $400M price tag",
       "matched_queries": [
-        "distribution center expansion"
+        "distribution center expansion",
+        "new distribution center"
       ],
       "tags": [
         "expansion"
@@ -4368,6 +4740,20 @@
       "summary": "Sun State Builders Begins 100,527 SF Expansion of Chamberlain Group’s Tucson Distribution Hub Real Estate Daily News"
     },
     {
+      "title": "Border States Opens New Regional Distribution Center - the Electrical Distributor magazine",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WbFc0b0pwaDVsQXhnMTRGbzhxNGhZSzZwQzM0SV92ckFNZW9wUHZOV0E5Mk1rd01hdi1saVhoNVAyUDViSTZQck1pdV9wZ1JhdEpMMURmcklJZFVtMm5IQnZSRGl4ckdDNjNUeXVTUmp0VGo4UzVNQ2I5Nlo?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Border States Opens New Regional Distribution Center",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-10-28T07:00:00.000Z",
+      "summary": "Border States Opens New Regional Distribution Center the Electrical Distributor magazine"
+    },
+    {
       "title": "We went inside Amazon's robot-powered warehouse to see if machines are taking jobs. What we found surprised us. - Business Insider",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZFlSWGxibEhSNllvNTkycHY1Rzg1VktWaVB6NGtydUYzQWducERiNHpCaVktNFc4Y2FjbUVaQTh5cHAxMTBHbGluX1FNT1lwdmJyTlFLUzkxMlllaUxTdkdMRlhLX2RqcXAzd09rYzgtbl9CbTh6SWxnZ2xsODRCR1c0LW9UQkMyTm84cjFIS0x0M3lGSlNLcVZubW5OOUYwdEZ3?oc=5",
       "source": "Google News (RSS Search)",
@@ -4476,6 +4862,23 @@
       "summary": "Publix Building $200M Expansion at Lakeland Logistics Campus Connect CRE"
     },
     {
+      "title": "Coats for Kids begins collecting donations for new distribution center - Oil City News",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdldJN1dYQjF6MWQ4MjlHNHlrT1Q4YVNFa1hPMHc2SlhBVl9rdDNVdmNUXzRNX1dicnc5d2trbGp6LVAyWDVqenZIQU80Y21MRHhGQWdnaWVPY1NrSGw1YS02MkFjekJUU1lFNGlpR1FiVms0OUM1aENzYTNXbHlYX21iSHowRkJjQUp3TmJuS2FyZERxUzZzRHJTa2tKU0lrQUJhd09CQ3FhamJ0RFVZWA?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Coats for Kids begins collecting donations for new distribution center",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-10-26T07:00:00.000Z",
+      "summary": "Coats for Kids begins collecting donations for new distribution center Oil City News"
+    },
+    {
       "title": "Barmeter Technologies Issues Statement on Sai Kumar Pola’s Warehouse Robotics Research and API Traffic Management Patent - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbE5KMWoxQUdvUGd3dTQ5UGFIa0VBTDZ5MHZpU1BkSWpqUmNBZmsydkRiRUw2amtoTFpyTGRzQkg0dThGdTMzdDJ2WERidU9HRDRvUzM0Y2ZtMnFoRkdsWENfS2I5NTFMQjZrMFNLLTFlUGxfZGE5SlVyQjhja0JEaW14R1BGR3NtLUk3QVMxWlhrUElsd2EyQTYtSk5VclctRi1xZzBZLUI4QQ?oc=5",
       "source": "Google News (RSS Search)",
@@ -4506,18 +4909,18 @@
       "summary": "WINIT AI Fulfillment Platform Enhances Cross-Border Logistics Supply & Demand Chain Executive"
     },
     {
-      "title": "Davinci Micro Fulfillment expands network, opens new facility in CenterPoint - Times Leader",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ1ZYMEkwWmVPZFBxOXh6Wkpsb3lIbzZXYV92N19ROTJNYW9HcjRveGhKcFJ2NzRMamFuMlJQeDRyR3JyeFQ3akZWUE1hZUpob2VxdzdaTzk5QWt4eExVUy1pb2lacmJ2MFFuZ2RzSjgwWXRrMnpRellwVmR3aHVHRWtkMUEyNkZuTHZlUnYtZ2xCRjgyUlduenJxSkR5VU1iaVBsZzlsc1JRd193MDlBWGJJOEVaZjg?oc=5",
+      "title": "Giant opening new distribution facility near Manassas; compa... - InsideNoVa",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaktkR2libkZIWFYyZmFqUjRhOGNmTmMwR2todEQwNFN4dk9YSUU2d0QwNFFPQkNxd0R6MWlXMXR4U3c1akxFdDM1V3pQRlJkd2d2QzNKTjZ0dmVqaHpXSVRMZkZvTmFRcE1xTVl1ejB6NG9YQ2dYajJWYmdJdXJySTRMbHlQLVUwVnZsb0d3dVA4UE9aM1BZUVRRNUFaNWlDSWs3MGZ3aks1X2pvaVR3eTdtTG1Ba2c2dURoQzYwNm9DNHc?oc=5",
       "source": "Google News (RSS Search)",
-      "company_guess": "Davinci Micro Fulfillment expands network, opens new facility in CenterPoint",
+      "company_guess": "Giant opening new distribution facility near Manassas; compa...",
       "matched_queries": [
-        "e-commerce fulfillment"
+        "new distribution center"
       ],
       "tags": [],
       "signal_score": 0,
       "signal_bucket": "low",
-      "published_at": "2026-10-25T07:00:00.000Z",
-      "summary": "Davinci Micro Fulfillment expands network, opens new facility in CenterPoint Times Leader"
+      "published_at": "2026-10-25T02:25:13.000Z",
+      "summary": "Giant opening new distribution facility near Manassas; compa... InsideNoVa"
     },
     {
       "title": "Publix Launches $200M+ Lakeland Distribution Hub Expansion - - Lakeland Gazette",
@@ -4601,6 +5004,20 @@
       "signal_bucket": "low",
       "published_at": "2026-10-22T06:19:20.000Z",
       "summary": "Packer Fastener Adds Indianapolis DC in Latest Expansion National Association of Wholesaler-Distributors"
+    },
+    {
+      "title": "First Supply Marks 128 Years by Opening New DC in Wisconsin - National Association of Wholesaler-Distributors",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQXlDOGsxT3VpQU1tcFI2dUNxRzVWZnZNRVh6NmNQdGNaSnVDTjJlbDVDTE5RM3Rubmd5dHlsMHBpdnR1MEUxb1lHOUtfVUZsU1lVbmp3ZGNkOExrMC16RjhzU1k4NkRfLWNCdmpIMWtZa0dqUV9QRWRfOXdVZlB3ZHBneUJwVzlFZ1dwZGFkNGwtYms?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "First Supply Marks 128 Years by Opening New DC in Wisconsin",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-10-21T16:34:20.000Z",
+      "summary": "First Supply Marks 128 Years by Opening New DC in Wisconsin National Association of Wholesaler-Distributors"
     },
     {
       "title": "Why Complete Automation of Warehouses Remains a Dream - The Food Institute",
@@ -4688,6 +5105,23 @@
       "signal_bucket": "low",
       "published_at": "2026-10-20T07:00:00.000Z",
       "summary": "Publix distribution center in Jefferson County among new $1M+ building permits Bham Now"
+    },
+    {
+      "title": "Medline plans new distribution center in Michigan - HME News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUVZhOEp2LWJ0YkdzZWYxajBKb2NyV3lkVWNscFF5UkIyaEJZTTF4SGtBNU0tblJYb09Ja3A4NkMyYjB1U0ZfdllyMUl0dTV5eTJ6czhnR21ob2QzdDltVTVJU01NM3RibE1SclVtT0VtTmpKVVZxUF9jRnViZTl0SHhNNUFValRP?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Medline plans new distribution center in Michigan",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-10-20T07:00:00.000Z",
+      "summary": "Medline plans new distribution center in Michigan HME News"
     },
     {
       "title": "The 7 Best Ecommerce Fulfillment Companies in San Francisco (2026) - SFist",
@@ -4828,7 +5262,8 @@
       "source": "Google News (RSS Search)",
       "company_guess": "Medline Plans Large Distribution Center Near Detroit",
       "matched_queries": [
-        "distribution center expansion"
+        "distribution center expansion",
+        "new distribution center"
       ],
       "tags": [],
       "signal_score": 0,
@@ -4946,6 +5381,20 @@
       "summary": "Bear Distribution Center Adds Health Center To Campus First State Update"
     },
     {
+      "title": "New Southaven distribution center to create 400 jobs - localmemphis.com",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVm9Gd1VuRkFFNTR1ZkxESHdJRmZzcE1YUmVDRlZhMnpKcGVnUEh2UzVOOURFWmdoaW1zME5ZSUJLUVpob2xlMElYQXE1bGYxSDk2cnhJT3NpV2xHc3BGNG00bmN6MVluR2hzUGxwUTk1M20xZUd1TFJzVzBHY1lxajdaT2VnYWpNYkxUYnJGWThNSWNTTVF5dk9QUE1SS3RJSlZ3SzBKSXpLU3R2VGlzUmZaaEtDcTI1TVZENEdvNWh6ZEhXZWxaY3drS09TemdIUWJEUXBCY1g?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "New Southaven distribution center to create 400 jobs",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-10-14T07:00:00.000Z",
+      "summary": "New Southaven distribution center to create 400 jobs localmemphis.com"
+    },
+    {
       "title": "BFI feud deepens: Secretary General Pramod Kumar alleges intimidation as Rs 40 crore boxing deal takes ce - The Times of India",
       "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxON01BcWw2WDg3Qk9BR1FiVXJ4TmN3Tm95RXZKb3BCTEhFUFFGS2Nna1NsaUgtMFNobGRLMEgyb0hVTVZtbWlfVWpoODg1R19CMmh2MXgzNDhuYnlHb1Q0bUEybEJ5cGVlYXhTNUFVN1FNNWtOcXJiVFpMZ0tKWEdmaVlVQUZBZFRYVmRRYVVCVEw5YTFMQk8tVW9FeU1UTUtnaXQ4TUQ3b0NEY3pzRmZTblJlN01zNFBZdlQ0VzBuNjR2T216R3VIc01lYzQ5THc5SXF2U2M0MHpqQjkwVDVYS093T0EwR1RoS1VKZ2MwTFE0XzI5aFd6RzBZYkw1MXp6dnpEd1dGUmlVdWdBRTdjdHQzRGsyQUpyV2fSAZ8CQVVfeXFMUF9KZVVRdlluUXRKTERyd1N5NmdkclZtc2M0T0FPbjZhLTVXaXFObkVwY09oR1lFNlQxSE9HT2ZDdUV6SnAzcUxtdkg2V1FHbDR0VUVRenZWWHVJU3JNaWYwdDhnMkNua1NadlBsemh3a0c1Z2cwT0JBTGpTc2dXamJxYTZGbDVsbFNRMXlKZEFPZ2l2TVlPZXpmSFgwUWhLanR3ZzMybWU5cmJkOU9MLUpnZC1nNlQ5ekZPSXBQYnZmRmtpU0xxeS0yM3owRFZzeDRQVUs3WjFuaWptellXTHpCcjlUWGFsSXBvZ3FQZXd3eEFXLUdEemhuM2tlSDBJVy1HR1JpWVpkNHZqWmdKNHJsa3dVdERyMkdBa0xvRUE?oc=5",
       "source": "Google News (RSS Search)",
@@ -4988,20 +5437,6 @@
       "summary": "Why Robots Should Start in the Warehouse, Not the Home Quality Magazine"
     },
     {
-      "title": "AutoStore expands FlexBinsPort capabilities, offers Pio Pal through RaaS - The Robot Report",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSExIVTVLVjNDdWktcmE4LTJsTV9WYjNKNmVyYk9aRlhaeXFWS2RKbHRfaGZKQndhVG5MRWdCQzA4ZHdqcGhzOExORHZFUVgzMkNTRzhWVFJkdmlVenFGQ0xVT2ZJVzhFQ29KZWdTOTJLYi1EbzhHaVhqRTJzQnBNQ2pJdVlvUXkwdU1IQ0hhVmRRclVNa1dGMHNlNS1OTllWcDBmZ3N3?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "AutoStore expands FlexBinsPort capabilities, offers Pio Pal through RaaS",
-      "matched_queries": [
-        "AS/RS"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-13T07:00:00.000Z",
-      "summary": "AutoStore expands FlexBinsPort capabilities, offers Pio Pal through RaaS The Robot Report"
-    },
-    {
       "title": "Chandigarh jewellers under CBI scanner as Rs 94 crore linked to Rs 657-crore IDFC First Bank scam; 4 arrested - The Tribune",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdndHbjU4emJkMGtfZ2JmeXlNMk5oZnNPT0RPNkwtMVY2OUZBR3VsMmUzdVMxU2VXeENRMHRPQVFMVTRXNE55cW5Eb3M5M2hEemtZWk5iNGZZM1BRWnM4R0lJeG9CeHhGY2M1aGlIQ3lmS1NaVkdjQkpTZVJnU294ZzhmZ3pmbXpjcVdXRkFWUk1KZ1NwMGFJX0Z4b9IBnwFBVV95cUxPb0x4Y1JQM0NKcWgyVnVqemZDREZZcU5QVEZ1Y2o3NHYxMVVOUWo5b3B0MWx0VE43bHlodlFNNG9LR012TzlmNGRuMFJpNWFWWGMtcnRGN2picDFlZkFoNVNaV2tJRWxORzJleUJuamxzSVhrdzN4dnJpUm40NmRfSE0xZDlEaUtaQnVvS1hfSl96WnBVMkZTd19IZE5EN0U?oc=5",
       "source": "Google News (RSS Search)",
@@ -5014,20 +5449,6 @@
       "signal_bucket": "low",
       "published_at": "2026-10-13T07:00:00.000Z",
       "summary": "Chandigarh jewellers under CBI scanner as Rs 94 crore linked to Rs 657-crore IDFC First Bank scam; 4 arrested The Tribune"
-    },
-    {
-      "title": "Sanjay Dutt Praises 21-Year-Old Producer As Rs 2 Crore Hanuman Ansh Crosses Rs 435 Crore - News18",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRHdMNzJheno3eFVHbFFnaHpRUGlrVExPUmRJVzlkRzJEdTBUbXowNklsSWRIYU83dnM2d3F1WW42cXc4U3BmVWg3NFphQUN1T3A2eGJmajk4MWs5R1c4NlJVYjZPaFFPWTY3RGgydHpTMFJGM2p4R3hXeTZSTFRFZGNUb2VlMUhydVY1NTVLU01SUzJHX2dpbFhuQ2sycjM3Y2ZfR0hlQy0zSHhoQUZrLUIxdGJNLUR2MGtSbGotY0szRzVHeUlTMXE3SExla3lnSlJZd216VFFsbUdEWko4cNIB5gFBVV95cUxNODNoV083YU95dGJsa2xyZkxNejFZTDJpU0dFdkxQRjN6RFVtMHZYanI1NW80VGRnSURfQ3VNNW1zYlBiNDhHalhnUGVJd1dQai1ld1JmTldONUpUd1plU1Z5RURwMVFHc2xmVzhjdWNuR3NRWFk1QnVxOFRTNnNfeUhEUFNnNklKNGlqNTNKRFJRVTZsRFpPcTlMSkJMVWlPUncybnBFMXF5elp0aDdvYjIyYVJNSTA0YWdVOEYxOVVmZmwwQmI1cnZJS3ZkbTBRbWNXVHd5OHQ4UjR6WGZmN1JNb0hjQQ?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Sanjay Dutt Praises",
-      "matched_queries": [
-        "AS/RS"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-10-13T07:00:00.000Z",
-      "summary": "Sanjay Dutt Praises 21-Year-Old Producer As Rs 2 Crore Hanuman Ansh Crosses Rs 435 Crore News18"
     },
     {
       "title": "Amazon has over 1 million robot workers. What’s next for human employees? - Ars Technica",
@@ -5178,6 +5599,20 @@
       "signal_bucket": "medium",
       "published_at": "2026-10-10T07:00:00.000Z",
       "summary": "WSJ: Walmart's Symbotic Warehouse Automation Hits Dust, Dead Robots, and $800K Power Bills; No Workable Model Until 2028 AI Weekly"
+    },
+    {
+      "title": "The Strategic Advantage of Design-Build for Distribution Centers - National Association of Wholesaler-Distributors",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1UWxQZWRyV0tRMTQzUmtUVXdDbkRNcm1SSHlqcERqeDJ3MUNRTEo1QzByUmRSZkhPY1Ftdk04Y3o4ZGVPNXJOVDdWVEF4amZ6RnlJZzhBbHFKMjBmaGRsd21nanBOQjQ?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "The Strategic Advantage of Design-Build for Distribution Centers",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-10-09T16:14:09.000Z",
+      "summary": "The Strategic Advantage of Design-Build for Distribution Centers National Association of Wholesaler-Distributors"
     },
     {
       "title": "Walmart Wrangles With Complexities of Warehouse Automation - WSJ",
@@ -5367,7 +5802,8 @@
       "source": "Google News (RSS Search)",
       "company_guess": "Sweetwater tops off $36.7M distribution center expansion",
       "matched_queries": [
-        "distribution center expansion"
+        "distribution center expansion",
+        "new distribution center"
       ],
       "tags": [
         "expansion",
@@ -5539,6 +5975,20 @@
       "summary": "Sweetwater places final beam for distribution center expansion WPTA | 21Alive | Fort Wayne, IN"
     },
     {
+      "title": "Amazon's massive new distribution facility rises in Montgomery County - Albany Business Review - The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQkYwdjU0VHJ3SEExbmtqME5PbjN1dzlYYnV5bWFXSzVkaEJtclV4c0tCdGNlSmFjSWtaT2lVWXNkRUxvdEdZTlRwaDlVSkhWOWtCZXU0ZWg2UzJJYWI0QUFJZ3pCS2lKbFhiYXRKUnc4aDV5S3lySUVhNldKaTBzbzRuWmFETGVvd0Q4?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Amazon's massive new distribution facility rises in Montgomery County",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-10-07T07:00:00.000Z",
+      "summary": "Amazon's massive new distribution facility rises in Montgomery County - Albany Business Review The Business Journals"
+    },
+    {
       "title": "ITC stock falls over 4%, among top Nifty losers as Rs 9,437-crore block deal follows GQG stake sale - TradingView",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeS1UbE56OVRRczFSN08wYTZIb2pvSi0zVUpLOVFSRzBCSVp4dHlrd0FKWXJ2UlFpeGM0UndrMnYwQnRUMG01RTB0VTZCTVcwd001S1Z5bEM0US1qQU5RZzJZQjhEbXMxakx4eFpYbUUwS0U0NVNmYm4xSXY1ZFhKVnJNd1dUVUtpX2JHbVRvOGprdzFxUndPMXJEeWZoeWRnc0xUUDQ4eDN1OGJpQXB4bzY3TFJURnlQenlfb0p0a0xVSTFTZFJxV3RnRTV0SFhIcE9JSU1ZVVkxMXM1LVZiTVU4WHE5RkJWWTVWZXFNb0Vmdw?oc=5",
       "source": "Google News (RSS Search)",
@@ -5662,6 +6112,37 @@
       "summary": "Industrial Supply Company Plans Salt Lake City Expansion Amid ‘Record’ Growth Industrial Distribution"
     },
     {
+      "title": "S&S to Open New Distribution Center in Phoenix - SGB Media",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lYlNoZXYxSXhkMzI0ZU5Lb2dIdVlHeEZ1S2xOVmRhUDNkUDlrWmkwVGZ2aUt0SmpoNDFLVmR4ZWdSTU5ZZW01ejRVeXJPOVQ2TG4xM1RMdmpwMVBuUHlkUjhWbUs3Y3JPbkl2aTBXQWxWZXhWaERvbQ?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "S&S to Open New Distribution Center in Phoenix",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-10-06T07:00:00.000Z",
+      "summary": "S&S to Open New Distribution Center in Phoenix SGB Media"
+    },
+    {
+      "title": "S&S To Open Distribution Center Near Phoenix - members.asicentral.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUk8wWmRyaWRNejRpeFJUR3lfaE9zRjF5QUtpYzB2WDRxcmhLcWM1NXBjVURIRzU1d3J6U3JtRUZSWXltTXM0MVFkOEdqR2UyaU10Y09kbjcxMXk4TGZzRFllVFFVeUxYcU9Lb3JDcUtVTUVhSGIyRlUxMHY4VzBnYlM1c1NaM2hEeGV0czJZeThSRm0zcWJWRGpaV2EtbnA3cWlLVVluOURpR1k?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "S&S To Open Distribution Center Near Phoenix",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-10-06T07:00:00.000Z",
+      "summary": "S&S To Open Distribution Center Near Phoenix members.asicentral.com"
+    },
+    {
       "title": "How ‘hidden’ projects skew the success of Chinese warehouse automation vendors - The Robot Report",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdEQ5dHI4SV9fLTZBczdoRGpNZ0hwTzNfWkluX2VOQzhFWUxUMEZWRGdPSXppSDVEUWNvd0JpN1ZnQTlUTnA1RUxRTklyY2lQRDBtRzBSTVNpSGduUHI3Nm1TTXhDYk9xWmZaTVpjLWFHVl92QkJ5OEtobC1kSHJUNER2c3ZkWFgtU0hCMTNNNlQtUzhreXIwY28xSjIyd2FCcUw1amhWSQ?oc=5",
       "source": "Google News (RSS Search)",
@@ -5677,6 +6158,20 @@
       "signal_bucket": "medium",
       "published_at": "2026-10-05T07:00:00.000Z",
       "summary": "How ‘hidden’ projects skew the success of Chinese warehouse automation vendors The Robot Report"
+    },
+    {
+      "title": "ComEd energizes new substation to power Walmart distribution center in Belvidere - WIFR",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTHlQZUpZWGlkdHJYaGdRVlNDSWt5OTYxRGNWQllEekNnWlNhcjJ6QUxMU3g0QUJ6U3M2VTZrblRKVHJTWV9wR3dycmZxYUdPQWpwRzlBclF1anJoLTJJdTFFNy01R0ZKUUJxUHhoc0dSSEZudmduTDVGa2RFNWtNMmkyZHpqSnZ5ZVRnTGJtdTR1bHpDRkd2ZkNoNVN5MjlIdjZiZ3p0Qzk2N2ZLUVZTcUZtdGt2WUhxUGlmSNIB0AFBVV95cUxPMWcwQlB4Zmc3djUyeHJCUWpaYVNTOHZmWEdIZnR4Zy1nM1ZSdUVMZkJrZ0lCSkJSSDRrZEdUWW5oZlJRcTNtSXBIUVVpYU14c056dklYTGtUUkdOOUlObF9qVG9KS0VZSkZIcGNpNEdScUEwd0ladjRsVmhPMWVOVXlvNmY0ekIzYVhLcWljbVNpdVEzdWtOcGYtY2R0X2kzeG1USHVGS3kyM01SbEpHZU05T3FfZUVNVzNCajJ2WVhHZ2ZyZkU2UkpPemJSZVEz?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "ComEd energizes new substation to power Walmart distribution center in Belvidere",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-10-05T07:00:00.000Z",
+      "summary": "ComEd energizes new substation to power Walmart distribution center in Belvidere WIFR"
     },
     {
       "title": "Hanuman Ansh effect? Kainchi Dham sees massive devotee rush as Rs 423 crore movie's director urges caution - The Economic Times",
@@ -5741,8 +6236,7 @@
       "company_guess": "Top 10 automated warehouse developments of September 2026",
       "matched_queries": [
         "warehouse automation",
-        "automated warehouse",
-        "warehouse robotics"
+        "automated warehouse"
       ],
       "tags": [
         "signal"
@@ -5795,6 +6289,20 @@
       "signal_bucket": "low",
       "published_at": "2026-10-02T07:00:00.000Z",
       "summary": "AutoZone hones in on domestic distribution network Supply Chain Dive"
+    },
+    {
+      "title": "Sheetz Opens $169 Million Distribution Center in Ohio - NACS",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObUlHWi1qdnU4TDNUQnJtQ2lsSDRlQXk3ZUotTFhTaVJJRXlIazloYXRRSXBOSXRPTHNDa3VSNnFpRS1yMFltVkN0TTJpU083cXk4RWptSGZaejZFVGozQnlRaFRCVXJzVzJTanFGNERZaHo5c2xFTkZqTFZjTnlWdmJ3NDNra0gtOF85V211eUlCUElObkVOR3d5MGFZa3FCMkZfVndiMG5qTDl0Nk9ZT0FPdmk?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Sheetz Opens $169 Million Distribution Center in Ohio",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-10-02T07:00:00.000Z",
+      "summary": "Sheetz Opens $169 Million Distribution Center in Ohio NACS"
     },
     {
       "title": "Maven Robotics aims for general-purpose automation, one task at a time - The Robot Report",
@@ -5941,7 +6449,8 @@
       "source": "Google News (RSS Search)",
       "company_guess": "New Sheetz distribution facility in Findlay anchors company’s Midwest expansion",
       "matched_queries": [
-        "distribution center expansion"
+        "distribution center expansion",
+        "new distribution center"
       ],
       "tags": [
         "expansion"
@@ -6000,6 +6509,51 @@
       "summary": "Sub-Zero eyes behemoth 800,000-square-foot warehouse expansion in Verona Wisconsin State Journal"
     },
     {
+      "title": "Sheetz shows off new Findlay distribution center - Toledo Blade",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWTR3ZHdMTExwTWtWR3pGRjMtWUpGNUhZYXB4RmsxTF9hdHV2UWNGUGVmM0F0d1dQUWFjTHJpdjhsMk5wRzhSN1cwY0k5ZVJpaG53UEVoUXVIT2c1NE1KSDFKVnZ0STM3NDh5Z1hwSGE5dDUxZEt1LWdyU1JRb3hlc203dnNscnhRSk83N0xxZzZ5aVZQTi1FeEg4N3lzSENKQW4ySDNRQ2FBdnNJbC1rRUM2UUNfZkw5X19HQ29sNWxEUDNJMm1R?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Sheetz shows off new Findlay distribution center",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-09-29T07:00:00.000Z",
+      "summary": "Sheetz shows off new Findlay distribution center Toledo Blade"
+    },
+    {
+      "title": "Recruitment for huge new distribution center in CT includes $5,000 signing bonuses, up to $34 an hour - CT Insider",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQanl5eThWcE5jNXV3SUdNNFBiNERBTFpGa0JoNGFISmNxRVFZWFlqZ3MyRnVwYm9mUTd1UTZBUEVOUnRqdk1CTWlJUl9DRm1PNGJJR3BBQzFkTGRtdVZRcFVIQmVqZlgyTW9ob1UyMG4tMmlGNk1RVTRGa3JyS2hPaUZpZ2NVRHd2TnZkZWx0S0RKU0diUXhncG9ZdUVBZw?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Recruitment",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-09-29T07:00:00.000Z",
+      "summary": "Recruitment for huge new distribution center in CT includes $5,000 signing bonuses, up to $34 an hour CT Insider"
+    },
+    {
+      "title": "Ross plans 1.75M-square-foot distribution center in California - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNnljR0tOajhxc0VVVDJQb0VQS3huVnV0Y2w3dm42bVNOc1I5eUJxMGJaQzczT2dwcTJuYkl6ZjZ2MFNmckY4ZUp5elUtbzBfLXMwMnJRTkhHenh0bnNESld3NElUdnUtQ05vb1BITnJHYzAxNm1sTHJxZldCN3BXUk52U0dlejFFZjh0TnpnOXhpUQ?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Ross plans 1.75M-square-foot distribution center in California",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-09-29T07:00:00.000Z",
+      "summary": "Ross plans 1.75M-square-foot distribution center in California Yahoo Finance"
+    },
+    {
       "title": "Aldi processing tons of produce at its UK automated warehouse - Retail Customer Experience",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaVNHdzJ3U2gyNU5jUUZCcWEteFlzUjlDSUkyNXJUS0tGWFhybXRjNnRiQkJ2eUVZME9Xam9fNHdXNHJ2RjkyZjFsaC1GYzE0cjQwRzNwYkhSWE02eXM0cElvRE9HLVJwd0xnM3pwQWpiSmR4MDR3S0pvUXptUjYtbEVudlR5bkZJczM3LUdzWjBMSFNUQVZVaWZIbEd0X2IycjJHZGtoc25WbWR1?oc=5",
       "source": "Google News (RSS Search)",
@@ -6047,6 +6601,37 @@
       "summary": "New Northampton warehouse pioneers system only used in China BBC"
     },
     {
+      "title": "Coca-Cola building new distribution center in Idaho Falls - East Idaho News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLWlCWFN5cnF6dDVhMzJuSkxnYmlBckRxZTRTbUQwUjZ6Y3BkLVo2OEpzdXNvV3lxVDRmVTUwM2pFdWxXZl83SnF6enNFckk0U0VFUnBRaWFKaVVGS1A0TUVYNkRtQ2cwbDV5NWI3aUt4MTQwRHRBVmtrMTd4cmJ5NUpxaGlqSDB1YkZWRFlfQk9JY0xtUjMtRlNocGU?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Coca-Cola building new distribution center in Idaho Falls",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-09-26T07:00:00.000Z",
+      "summary": "Coca-Cola building new distribution center in Idaho Falls East Idaho News"
+    },
+    {
+      "title": "AEO opens distribution center in Goodyear - yourvalley.net",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRjhxMW4xSXVHWm9teDdERVlTUlV2X2tDOVZucHZOQlhSZkladWExT0wxbDVHcEg3M3ZIUTBJcEpyTGxtMWlIaXdxdXNjVkVnemJFWGhiZ2dYRmluY1huRXRxeXFReS13TGx4Qm5jWEJTTVg1RmpzaHo3NUxhMXY2bTZqM29sUnh4QVY0?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "AEO opens distribution center in Goodyear",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-09-26T07:00:00.000Z",
+      "summary": "AEO opens distribution center in Goodyear yourvalley.net"
+    },
+    {
       "title": "Somanna Highlights AP Railway Expansion As Rs. 108-Cr Guntur ROB Gets Underway - Deccan Chronicle",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQY3VSUjJDel95QzJHOXhtckUtSjhEQzRZUjEyRnZYZ1ZPRkhaSkV1M2tVazVVczJDMm93cHR6NDRQclZlaDVEZzVlMVZrQXBCVUM5NW90UEU3Z0tCQTEtR1dZTjFqSXpPOWxOeFFpdXVIOFFSd0dCRDBScUhzMTZ6UHFjcUpWOGhnNjBUMlFpZFRGdjllZVE0LVZQeHRHbk1RbnBDRmQyaE5ldnhsRUppZGN3TkdEYmVMenpHazVmQUlrcUhJLUpXeHhzSWxfSmhoNFdFZ2d0VnZIVk1DUzBfQjNR0gHnAUFVX3lxTE5lZnpTdnJjYVVNdEVSVEhCV3E1cmVQVmI3akUtQ3JlOXBvLUMyVHRzTTZzU2d0OXB3VGhGc3pCRmVGYzJSUzMwTU01X251ekRaYXExY0lwa09aaE1Jak1SR250RGY3dkJ2QWNsOXJTb1BNNU1GUVB1Z3k2cWRZRXhzenRKNXZXeUZLRmtQak10b2xCMVRYd29nYUNZTGVaRUFrTGtTN0FibXlVUGxsUFE5STdVWlFGYTNqU19JVS05Mm5oOURWekJQTWZndkV3SlZIdU04d0h0M2RyRWJHYTZPdmVQdG95VQ?oc=5",
       "source": "Google News (RSS Search)",
@@ -6061,6 +6646,23 @@
       "signal_bucket": "low",
       "published_at": "2026-09-26T07:00:00.000Z",
       "summary": "Somanna Highlights AP Railway Expansion As Rs. 108-Cr Guntur ROB Gets Underway Deccan Chronicle"
+    },
+    {
+      "title": "Randolph County prepares for new distribution center jobs - wfmynews2.com",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSk4tOGNiWDU5dEJuTUgtVUhsN2otVmQ2ajdjUE9mdVpVR1JmU05sTUZIOTc3TjJBU3dMRDVMUkNLUGZHQkEtak5hNjlkOEw2U1h4S19fd0h0Mll5NFBwTkxWUXVPMDhHOTNWZmlYRUZ0a2FKTVo2VTdrR2lVaUhOSU9wX1BzeEU4ZjZ5MGlVVERDS2lFY2h6bG9uVnZRd1hVOGFQVl84Q29OeFl3eWZKcVYwWmhFaDA0dXFxX3FiYUFUYVJTV0tsb1p0end6cVFwM0Q4OFlqdw?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Randolph County prepares for new distribution center jobs",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-09-25T07:00:00.000Z",
+      "summary": "Randolph County prepares for new distribution center jobs wfmynews2.com"
     },
     {
       "title": "ISD discusses FCC advanced devices rule and warehouse automation - The Robot Report",
@@ -6078,6 +6680,20 @@
       "signal_bucket": "medium",
       "published_at": "2026-09-24T07:00:00.000Z",
       "summary": "ISD discusses FCC advanced devices rule and warehouse automation The Robot Report"
+    },
+    {
+      "title": "Tractor Supply Opens New $200M Distribution Center in Idaho - Hardware Retailing",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdDJOMEJsWG1MMUROYmdfSTZ1eWg5LUtxUllzWktwaVZiTmY4eFpSUXh4VGt3NnpsbS12Y2lzR3pleTZSLU1ndkZkc3J4enBIMmdKQVlUbVFFMGNJNWF1SEpZajlQaUlDU2pjNHNJaUxVSzdOQnRXSG1sUzBIZW5TSFdTc3RQXzdZSjh0bFdweU41U00?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Tractor Supply Opens New $200M Distribution Center in Idaho",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-09-24T07:00:00.000Z",
+      "summary": "Tractor Supply Opens New $200M Distribution Center in Idaho Hardware Retailing"
     },
     {
       "title": "Amazon to spend $100M on Indiana plant, its fourth site for building robots - SiliconANGLE",
@@ -6108,6 +6724,34 @@
       "signal_bucket": "low",
       "published_at": "2026-09-24T07:00:00.000Z",
       "summary": "Warehouse Robotics Market Size & Share Report 2026-2034 Market Data Forecast"
+    },
+    {
+      "title": "New 200,000-square-foot distribution facility is coming to Ascension Parish - WBRZ",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcjU3dTVuenIxdl9YeVV3NFhKRjVaMkxfTkpEaHBBR0NkS3N3UmNVOXM2XzliRXZmU1d5VnRPdTFDM2g0Zi1SWGlla2RhUzZfWFJ1MVBONS1CczltT2xmelY4eDh2bEVMdktJMzE5eEZNSzVqZXRxbzRKRDFfa0pmYXR2WkI5Z2FEMEhCWW03dnJGcjZQU1F4b0E0TGYwODgzOWg0aQ?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "New 200,000-square-foot distribution facility is coming to Ascension Parish",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-09-23T17:46:12.000Z",
+      "summary": "New 200,000-square-foot distribution facility is coming to Ascension Parish WBRZ"
+    },
+    {
+      "title": "Tractor Supply Celebrates Grand Opening of 11th Distribution Center in Nampa, Idaho - Tractor Supply",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQMXV4UXJTdTdqN25uRGtnZk9ZX20zbjlvWnNiX09BR1I2R0FyWGJZdnVQM0JQVDBTbldBWXQ3LTg0WlFWa1lvV2ttY3NnSU1tZmp5UFp4RkpOeFhSdEp2TU1QOWtvd0pEWWpXMG9aMXVlel9vQmxQNGJzcEpMMUVJTG9fVS0wWHN1NE9Ld01BRDBuWFFTNTEwTFpwUDM1QWFxcDA3QzRQSUZSSWFUR09IaVQ0NTdFVFZwVEFBT25fOFZjZ0RZb0ZEQUhoV2ZpU0RlN0ZCS2Y4aVNZdG1tdFNXUFNWY0FTMWd5TEgwWVpTTGRULWQ5cmpoUXVSMjh1cG1fZGs1ekVCRWlVZTVPVmc?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Tractor Supply Celebrates Grand",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-09-23T07:00:00.000Z",
+      "summary": "Tractor Supply Celebrates Grand Opening of 11th Distribution Center in Nampa, Idaho Tractor Supply"
     },
     {
       "title": "PRP Purchases Hyundai Mobis-Leased Distribution Center in Montgomery for $66.5M, Plans Expansion - REBusinessOnline",
@@ -6190,6 +6834,37 @@
       "summary": "Daifuku discusses reshoring and warehouse automation The Robot Report"
     },
     {
+      "title": "Pepco bets on new Poland hub, long freight deals to build logistics resilience - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONVo0elYyV0U4WUw1R2FiZ1h2dW5lNkRjbDJkdG1GUzV3Z0tpeDRKeE1LZUNwRWgyX2E2Y1JydE9pdURDMDhMNEZyR2hiUlZxMFBYTm1ibzlleVdhUzlfRG9DTHJXNmxMSHVWaGlBVDZ3YzlMMVJaaFJxRGxuT2c1aElyTWFiVlhpdkdoN2p3NkJzZ2ZWMlc5bEJvc09ncXJzMlc1MW8xWm95bXF1d1VMby0xeU51dkk?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Pepco bets on new Poland hub, long freight deals to build logistics resilience",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-09-21T07:00:00.000Z",
+      "summary": "Pepco bets on new Poland hub, long freight deals to build logistics resilience Reuters"
+    },
+    {
+      "title": "FHC Opens New Distribution Center in Chicago Area - Glass Magazine - NGA",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcjVROFZFbDQ4TnJGeEp5aEc1Q3czS0FwRWFVSlpVbVJncms4MDI3Q1ltclN2YWNyenpiVmU5UjV2Wl9CdUwxTWxqak9aaGtFRWwxWjF3T2NxWW1NX2ZkMVRtZ2x6NnZ3dTMxRDUteGV5eFVUaTYyeFZMc3ZkVkpOTzYxREg0QnMxMW8zOVJnYw?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "FHC Opens New Distribution Center in Chicago Area",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-09-18T07:00:00.000Z",
+      "summary": "FHC Opens New Distribution Center in Chicago Area Glass Magazine - NGA"
+    },
+    {
       "title": "A Leader Emerges in Warehouse Robotics - Nanalyze",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1fSk5ISVJucmF0cWZySWNoU3JFdmRTa3NFZV93NG9xX1dhSkRFZnk0OVB0aExsTVdpNV9pd1B2Q1F3YjZuZlNveVBVM0hDZ3ZrOEpDMU1zRkk4RWZvaElUbHlrUVZsT3JGMGJyOGdwcGl0cURMYVFZSU8yVWU?oc=5",
       "source": "Google News (RSS Search)",
@@ -6218,6 +6893,40 @@
       "signal_bucket": "low",
       "published_at": "2026-09-17T07:00:00.000Z",
       "summary": "DLA finishes global logistics system rollout after years-long deployment across 24 sites Federal News Network"
+    },
+    {
+      "title": "Ross Stores plans to build new distribution center in Bakersfield, investing $500M - KGET.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc0xMLU9zN0M2b0hhbFBZQWNkUW1WVzh6VVNSdUZUZHh4cURDREwxemo5SG9PR1E0Ym5KY1RKM0RPY3JpMHVUZTZiZDVxMzB2RXFtTXhvc0MtbWJSZVpfWmV0X0p5MXdBZ1ViSzBtTmM5bEpJV1NUaFg1a1U5WFh0OUkzVDZrV0dPVDlMRXJFQ2lINkoySjZmczZvX3l4U1JTdGVOazM1UVQ4YV9oSjJ4OC1Mb0hPUklYWVHSAb8BQVVfeXFMTTZ3MU5iNnl5akZhRUtfVTZBMnl5TW82TTk3U1N1bXJzUjZFQV9vSHlNTnZIblB6SGZVa01nM0RyZkdzSjNCYk1sdHNzVkc1YzlsYXZxOGw5S01mTm9pTEF0TVp3dktUYjFmdFhnLTdTZWw0UG15anc4LW9ybjB3Q1E4Y1BoQ2pTbG9BMzhUQ21OX1VzU3d6OENMMGVLTVVJVUNhUkpnRmhlcTR3eThrcmVhZUVWUHhUbmxiR2xXUUE?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Ross Stores",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-09-16T07:00:00.000Z",
+      "summary": "Ross Stores plans to build new distribution center in Bakersfield, investing $500M KGET.com"
+    },
+    {
+      "title": "New distribution center in Ocala expected to bring 20 jobs - WCJB | TV20",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdllaeU4xQkVfYzRkMUVaWlJCaTFsS0VnOFpjYU03UjdGMmp2LVBXRk1ReWJGZzZxcVpXZ280aDlKaVRWem43X0otcVhPa2xzUUpTQ19kZHBob0hBMkdvaWFTSWlIdl9VM3labGkteWdWX3RReHhjNTExSjVSUUtGTnhvd2tyak95QUdjX2NB0gGiAUFVX3lxTE9fMFRaanlsQzFrYmdaVndieG5uTTQtSW5oOHBJQVVyUnhwRDdyODBqYU5ta3ZsaTg1cC1xU0NLckplVXpBamJ6WTNLbEdEYTM1d3BqOWlrR0pRUmtqOEVCQ0lYZTM0SnkyVlZKLWZrNHhaZW1nS0hJS0ppSFY4ZF8xb3BjcVZ3R3RLckRBTXZCdlJFdndXX2RYMnJUZFpsM1E3QQ?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "New distribution center in Ocala expected to bring 20 jobs",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-09-16T07:00:00.000Z",
+      "summary": "New distribution center in Ocala expected to bring 20 jobs WCJB | TV20"
     },
     {
       "title": "Shah Rukh Khan shares Mannat plans as Rs 300 cr home gets renovated: ‘A new gallery’ - The Indian Express",
@@ -6369,6 +7078,20 @@
       "summary": "Automating the mess: What a million warehouse robots can teach smaller operators Supply Chain Management Review"
     },
     {
+      "title": "Uline Prepares to Open Massive Connecticut Distribution Center - Distribution Strategy Group",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZUNQSXM2VVVnYzJqbElmOV9kUmZuTVFkdjJDSE5zZkRxN3dDXzdVWnhCU0pGdmZYaEtqSkthWHFITTdZQUVtaGhpR1pGQXRVaHdRQnBMUmFPY0pvOWd0WVZtQVA5eW9nbkZjUnp4czBaakJPT2pxN3FnTWVRZElyUXFfTnE2NGZRbW9Va1RmOVRJazJadU9QZ05wWDcwcXo5WEpXY0NnMA?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Uline Prepares to Open Massive Connecticut Distribution Center",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-09-11T07:00:00.000Z",
+      "summary": "Uline Prepares to Open Massive Connecticut Distribution Center Distribution Strategy Group"
+    },
+    {
       "title": "PU achieves milestone as Rs. 4.15b revised PC-I approved by CDWP... - Punjab University",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12UV9DUl9oMFM1UnQzelhpR25lRUQtRmVpRDJEWmdSdDlKRXZYN25xanB5bUpmWTh5ZnlvQktlSkV1Y19oUlUtTElTTTVfYnZDb2lr?oc=5",
       "source": "Google News (RSS Search)",
@@ -6381,6 +7104,37 @@
       "signal_bucket": "low",
       "published_at": "2026-09-10T12:28:30.000Z",
       "summary": "PU achieves milestone as Rs. 4.15b revised PC-I approved by CDWP... Punjab University"
+    },
+    {
+      "title": "Shein set to open new distribution center in Lebanon - Indianapolis Business Journal",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ2FrdzVISlRENVc0VlV4Q3AzcVZwQml5c0xhSW1ZYUZoWVFQaHBsYmtUS0k5c3k0WXJ1YkVNV1pXVVV4MEJUQ2hJeUlaTDJDdUY4R3AzWGg4Y0hOaFdST0p6R0JnYzM2RWxGYldoaXlXMUM3NjIwUTVqV3FocFA2NmZnbFplV3paRHRpdHgtUmo5OEMyS2c?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Shein set to open new distribution center in Lebanon",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-09-10T07:00:00.000Z",
+      "summary": "Shein set to open new distribution center in Lebanon Indianapolis Business Journal"
+    },
+    {
+      "title": "Saval Foods breaks ground on new headquarters, distribution center in Howard County - WMAR 2 News Baltimore",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbUEtZ1B3NE5YLTdSNnlpOEg2RkJNZlV3cGZGTWdJdHBqUS0wRGZhaDNCeF8wZE9LN2YtY3FKZ19kWWpDcnNObFpQMXhmYkhtYmNmb2xjZmJoTjRiVG55ajk1LW51RHNBX255dE5VSloycWZFc3F6bVk4ODFsREJpMVJLZ2RwLU4ySXM0MDFiTy16SjF5b001YVdlendBaG9sQWdJaGxWUHRIcGhBekphTnNBY3pZYUsteGc3SjB1RkUyTjRianF5azEtcXpvcUU?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Saval Foods",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-09-10T07:00:00.000Z",
+      "summary": "Saval Foods breaks ground on new headquarters, distribution center in Howard County WMAR 2 News Baltimore"
     },
     {
       "title": "Vecna Robotics raises $31 million as demand soars for U.S.-built robots - DC Velocity",
@@ -6418,7 +7172,8 @@
       "source": "Google News (RSS Search)",
       "company_guess": "La-Z-Boy plans $23M Missouri manufacturing expansion, distribution center",
       "matched_queries": [
-        "distribution center expansion"
+        "distribution center expansion",
+        "new distribution center"
       ],
       "tags": [
         "expansion"
@@ -6599,6 +7354,20 @@
       "summary": "Richelieu invests $15M on distribution center as part of expansion spree Woodworking Network"
     },
     {
+      "title": "Cardinal Health leases Sacramento building for 100-job distribution center - The Business Journals",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHk1WE9yV1ZYdzdOZ19Vd1Mybk5jeEhyNlZkM3NpbGJTM3I5d256dXFsZkxuZFY2VXMyeC0yd3hta2JBUUVjdGhMUFRiQWRzLXNFcWJES2xwUjEyRVJQaktHOER5R1BQaGx1MVQxakxwT25GT2J3WFV0b0RkVWY2Y21HMlk4YkxXR203Z0lPMVlUTjZsbDNTMllvNTJsYUN2ZVFwQ0c3ZEw1aDg?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Cardinal Health leases Sacramento building for 100-job distribution center",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-09-03T07:00:00.000Z",
+      "summary": "Cardinal Health leases Sacramento building for 100-job distribution center The Business Journals"
+    },
+    {
       "title": "30 Warehouse Robots in One Lab? Kenco Tests the Future - FreightWaves",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWnJJY0RWd1c0QmVPeW1xZ3ljUkpoVVk4RkFtbEFjOV9JYzU3Qy1UQ2FYWVVmd25hTEVRMktaeHloR2pnT1ZDQ0hVUDZHQkp0d0ZlREFwV01DeEpaU3RsR3NYanBMaW5CYklHaDhEYkRWOWJtMGZPTnV1ay1CZVAzYU15c19vNVg0OGVXbmhPU0I?oc=5",
       "source": "Google News (RSS Search)",
@@ -6677,6 +7446,23 @@
       "summary": "ECU Health finances show gains; cancer center expansion planned Business North Carolina"
     },
     {
+      "title": "Amazon's groundbreaking event on new Sheboygan distribution center to bring more than 200 jobs - TMJ4 News",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONDVwRzJyTVlKUmo0OGtGRnlEOWJLWmwzenRIX3lwNmE5Z1FKb2dKZUZhbnkzUXcxdExMYUdJX29kd0FOcmhBUzdvNWZWRG5kRmhpVzVGV1FJXzN3aFo2ODIteHE2SExocmp0YUZkU3Azanh6c2dYZDM5YzBUYTF1dkhvNl8ybjJ5ak5oenRFOXNWSFhJbXJiSVpUTkJYQ2xibXlVemlqVWlyenRuZUVqaW0xM3Q2eVVhU19qNVlVazdDUjUyM3Jvckd3?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Amazon",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-09-01T07:00:00.000Z",
+      "summary": "Amazon's groundbreaking event on new Sheboygan distribution center to bring more than 200 jobs TMJ4 News"
+    },
+    {
       "title": "Boscov’s revamps e-commerce fulfillment operations - Supply Chain Dive",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa2gwLUVwMUtKUU5Rc3hXeDNjbnBMRV9iWGMtN05jRGRpSjRjVWxVSDUxTGR3R0g1dkNmeWFYdjVUa3RKbG5vN2w2UDZDRkZBRlQ3VTZHTzhMd0JkSUp4Y0xqRi1FY003TkFZcG5PYnhQbWxXVjFYMUVUck4zU2stSG9xWk5lMEE2VGlWX0c4eTh1MDIzRkV4aWJ3?oc=5",
       "source": "Google News (RSS Search)",
@@ -6691,6 +7477,54 @@
       "signal_bucket": "low",
       "published_at": "2026-09-01T07:00:00.000Z",
       "summary": "Boscov’s revamps e-commerce fulfillment operations Supply Chain Dive"
+    },
+    {
+      "title": "Middlebury distribution center proposal attracts new lawsuit - Hartford Business Journal",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ1lYajZfalVxQV84azNYanI2bUxMeE5IR3o3UnZQYlk4MHAxb1RETXl4NHZJb0pjZDdQZEZRdV9nOXRsWUlCdzRuWGhMbzBPcTQ0NXpxYUM0OFJXX281S1hkelJmMC1GTnM5dGxQRVczUUoxdnF1azBqV0NVQTcxbzFkc1BPN3pRRVplOUJFTjRNZ1M2TTlEWmtadmFLSWM?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Middlebury distribution center proposal attracts new lawsuit",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-08-31T07:00:00.000Z",
+      "summary": "Middlebury distribution center proposal attracts new lawsuit Hartford Business Journal"
+    },
+    {
+      "title": "Amazon purchases land in Aurora for new distribution center - 9News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa1dKSTdnTzAxZl9Vdi1IVm8zUXFuRmEzNFhTaFI0ZjQ3dzl4YThFdnFPY0tQdjVKTUp4TWVLdmUxZlREamtGMnA1Z0VPN1hKejZMeEtfeXVqVjBsQWxRaTVGSkZuTk1qckVaWUJMSGRON3d3SXVNWHNEbkllV2pPd1A4bUZBRjl6V2szNlU4dlg1Ym11ZHA3eUJxdGgway1rLUtPcG5XZFo?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Amazon purchases land in Aurora for new distribution center",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-08-31T07:00:00.000Z",
+      "summary": "Amazon purchases land in Aurora for new distribution center 9News"
+    },
+    {
+      "title": "Amazon spends $24M for new distribution center in Aurora - The Denver Post",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XTzI5cHRUVzVWMWJETzQ5VGdZWEozZElEdUZaR0tZeFBxd2x5eUJtc0UyMHMwN0dScVpZdVBBV3JiRXpXaWtibHJiaThvc2ZnaU94QVo2WGZxMks4LTFzeHRFME1RX1JXZzV6VHR1SmxtUk1xTlhrb1hlRnU?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Amazon spends $24M for new distribution center in Aurora",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-08-28T07:00:00.000Z",
+      "summary": "Amazon spends $24M for new distribution center in Aurora The Denver Post"
     },
     {
       "title": "Innovating with AS/RS - DC Velocity",
@@ -6851,6 +7685,23 @@
       "summary": "Amazon develops 'Tetromino' as it steps up warehouse automation (AMZN:NASDAQ) Seeking Alpha"
     },
     {
+      "title": "Eastern Engineered Wood Products Opens New Distribution Center in Belton, S.C. - LBM Journal",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQbDFycjFQZzRHU0pITDVsZEljcmxmVW5XU093YlhlLXVvdWJ4RjROWjIwbU9jakRwa0tCUDM1ZlRscEdhbHJQQ2JJVS1JNGs4eU1uYWhESjY2RTdWS1NHclBjeUZ6aTgzcFp1RFdnNXRMWG81NlZZTnd5TkkxLWJrOWdlT3Z5TVBLX2wtbVhEb0NPNXlyOS1nWEVkRWM3Z3d6d012T09yRVgySTVIYzI3QWdlbDJhWTdCd0gwNGNLZnppcFZlYkEzUUxuUXRHZE15MVdxX25jaTUzSWNBajBpdlpwb1g4T2RjMEtLREptWWxoSWJkSUl6eG00TWJBVWxabWpDaHBvYUZqUFZDYTJiVl9pVQ?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Eastern Engineered Wood Products Opens New Distribution Center in Belton, S.C.",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-08-24T07:00:00.000Z",
+      "summary": "Eastern Engineered Wood Products Opens New Distribution Center in Belton, S.C. LBM Journal"
+    },
+    {
       "title": "Maximum inventory, minimal footprint - DC Velocity",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ1B4ZmxlQ255TENKeURyMUhJOG5rSmxXSWVSTWExQ3BMdGdwSzVyWmVGWTQ5dl9Rd2d0Mi1jWjdRZ2dwRXFPZ0lkWDRBVVRsTlpicVlUUERmR1cyS01XUlUzTG9QMnhRZTRlaDNNTlZwRm40TmNibnZCeXlzbkg5dXRvRXRuZ2c?oc=5",
       "source": "Google News (RSS Search)",
@@ -6939,6 +7790,20 @@
       "signal_bucket": "low",
       "published_at": "2026-08-22T07:00:00.000Z",
       "summary": "Walmart’s e-commerce is past 23% of U.S. sales, and stores are being reworked into the fulfillment layer MarketScale"
+    },
+    {
+      "title": "Amazon opens 1 million-square-foot Visalia distribution center, creating 600-plus jobs - KMPH Fox 26",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQTG5iblZBdWdUT2JyR3JNWlNmSmN3M3dPeTFUQkJJajNmZE95NmJmNFoyazdrZmZiZFVBNVdSbG5laThYN1ZNd29jRzR2RVkxNWpySDh4SmJMaGZJMENpaWR5SlE5aG0xV1g0dDdEMS1nOFZYN2tQTHJZcXN5UmF0NmJaS25mZ2J0ZllNaWdwSC1GN3lDRnhXYzJGMThTVzZDVUxTSHpMRU4xUldFM2FmWkp3ZnF1dlc5dzFyQ1kzVW4zYnRMM3F2bDc3b1JuQURkaWl0am9kTEdGUG5XTkx4YmNRcmNlTGZFMmwxdTVHa3c5XzhQelJPQTUxREVBMUs0Q2xiVjl4dm9NeWxqeHlmZzZLR2JtdmtlSVVSOVhNTVo?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Amazon",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-08-21T07:00:00.000Z",
+      "summary": "Amazon opens 1 million-square-foot Visalia distribution center, creating 600-plus jobs KMPH Fox 26"
     },
     {
       "title": "Walmart reports 24% U.S. e-commerce growth in its second quarter - MarketScale",
@@ -7049,6 +7914,20 @@
       "summary": "TeemDrop Advances AI Dropshipping Technology for Global E-Commerce Sellers IndyStar"
     },
     {
+      "title": "Amazon Building 1.2M SF Distribution Facility In Aurora - Bisnow",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMmVudWw3bmYza2sxUGpZQUhvUmZjbDEtSXdBdUZwSHZpRURVeXBLd1IzVVFQYlJXR3pUMm4wRXlsS0JIRm9lR1JCOVhoVHdGbUR2N1VnV3BmSlNOUmxNdmpRQm9fSVVRRkRiZ1MyUE9Wc1dWQ2x2SkRzVm9GWmNIM25YSmhTX0ZsVmJmSE56YWs0UQ?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Amazon Building 1.2M SF Distribution Facility In Aurora",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-08-19T07:00:00.000Z",
+      "summary": "Amazon Building 1.2M SF Distribution Facility In Aurora Bisnow"
+    },
+    {
       "title": "National strategy fueling FCP Euro’s $30 million expansion into Jacksonville - Jacksonville Daily Record",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaGZTV1lPM1hZcnZOcnU4d0lYOTdWcGVZMTJodHF2WUk1QjVsVGtPWW91OWdQQmowT2lWMWc3VDhNX3FyUkstMUhzTTJ1WkhNeDRmREZnOWx5Qm96N00xbERRbm5mNXdkdzVrN0M0cVJNd0NjYmdRNXMxTlEwNkZZWkJZa292X1NvRGVBejA4bktvRm90dmZDUm9qNFBzcDRnR3Vob1FqY0dHcTFiQTNqXzJvcWNUTWZXQnZsMHZZZ1E?oc=5",
       "source": "Google News (RSS Search)",
@@ -7094,6 +7973,23 @@
       "signal_bucket": "medium",
       "published_at": "2026-08-17T07:00:00.000Z",
       "summary": "Tampa investor leads $9.25M investment in warehouse automation TBBW"
+    },
+    {
+      "title": "Cubbo Invests US$1 Million in a New Distribution Center. - MEXICONOW",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPazRobHktOXFfY1IxcEFOSmt5R0FjZDJFcUQxb0JmZkxrY3FEQjBjTS1YdUpEU1NKUndNNERRUUZVbHFVR1hRT0pVOG1iVlB5b2dFQUhNaENHZGJRRE1NeS1lQ3NKWTJoQmRWT0xlOC1YUEJRZlp5WVVZWDY3VmtWUG9lUTk?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Cubbo Invests US$1 Million in a New Distribution Center.",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-08-17T07:00:00.000Z",
+      "summary": "Cubbo Invests US$1 Million in a New Distribution Center. MEXICONOW"
     },
     {
       "title": "Americold enables cold chain fulfillment to support direct-to-consumer growth - FleetOwner",
@@ -7206,6 +8102,51 @@
       "summary": "5 lessons to scale warehouse automation Fast Company"
     },
     {
+      "title": "FedEx facility coming to New Kent County - WWBT",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRklWNFNZR0JYaGV1ZzRBSU82S25rRXg3bm9hdG1VVUFVRmRPZjRsZktCeGtMVlhnV3ZaQnBxQVNSZ3Z4WWlUYlNzM1EtVWREY0h2WW4wVkNVQ0VmSE40MjNPbm5KM1J6M0dhMHlCamJOZ2diVlRwNEd2S3ZNN3oydXpFS2rSAZgBQVVfeXFMUEVWUzlGWXp5cXRKcFBPbWhlTnZvZVMxeTJfYlk4c3dpMzYwVFN0cVdUdEcyS3VMbTV3cEo5RExTaENDY292Q0ZVb19MZ2Q0Rm9WNVpXOG5laW91ZmEtbHVqWUFpbS0ycWtyTHp3Nzd1X2ViTHhDTHk0SWFlZGFTb0FOVVdRemlzbTl0UzZLU3l0cG1UQ2VBNXg?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "FedEx facility coming to New Kent County",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-08-13T07:00:00.000Z",
+      "summary": "FedEx facility coming to New Kent County WWBT"
+    },
+    {
+      "title": "How Sprouts balances self-distribution and store growth - Grocery Dive",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNGk3TG1vYklqNGxxRTVzOEVkVGhmenBoWF9QMk5pbnQ5OWxBcVAwMUNQaktySkFwSHBVTl9HVG5SVzJhenZuem0xaXRlU0F2QjFpU0N6WGpKOHM0T3hEdmZDazQ2bnZ1bTFCMzJfX2JFZHBobFZWZVM4YWFRcHdRM2ZlX2RhMExHWVBtRV9CU0hNeDA?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "How Sprouts balances self-distribution and store growth",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-08-13T07:00:00.000Z",
+      "summary": "How Sprouts balances self-distribution and store growth Grocery Dive"
+    },
+    {
+      "title": "7% solution: Amazon's new distribution center rises in development costs - Audacy",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTk5ScXJBS1VYQnZHNmJBT3NpUlZCalo0VVdJSk1RWWhQQlhFSk5QMUZibEk0aF9mR2FsSlFvT05ORlZjQmhXRlA3SXZ6ai1oZnZ3cXdsNjYxR0d3M1VWazJaLUdScVJPSHAyS0l4MHFOcGpSUVFialV2TUpEbm1PTkZHbnhpU3NrYWszYTgxTmlRMGpMWEFIRUoyTlNYZjRzWkNnZlZyV0NmV2tQek5zWkJabw?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "7% solution: Amazon's new distribution center rises in development costs",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-08-12T07:00:00.000Z",
+      "summary": "7% solution: Amazon's new distribution center rises in development costs Audacy"
+    },
+    {
       "title": "15 checkposts to secure Chandigarh as Rs 5.94-cr project cleared - The Tribune",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaVk3TnBZdzZ1ZDNLZE1hR0F5QkVHem5PNnJLU3hFS3NtOFcwRm8wczV2dTBEQzVCc3BZaWhtYXgyN1VDVWN3Vm5FRlhBUDM3VnMyUXVRY2ZaclFYdkNCY3U5TjhHQ2ticXM5SFRjTzRBR3dUVWtLTmxabmRJSGRfTU1Ka1dYY1dFSEJrQV9IbVNNMWxibEFzWC1oYWFSWk1PdmpWUHd4UFlablXSAa8BQVVfeXFMUFRqOWoxSW5JdUJtWTIzNFF3OWtONWVlNFNKVUhENnA5RGx4emlCUTljODBmSEJ6MXI0WlJ2eHhBUFV0QXFyLU1YUUgzN3NUMUwtSXlNQzlzTHU2aDllOGFidUlFaU9LdjdHeTkxelZGNkFkMFAxR3JILVdTbkQxVUlfMWVRUnhOVmlNTzhTZWRPdU15TXZJdnowZTdwckpPVHg3S1dQUERTSGIyUG02OA?oc=5",
       "source": "Google News (RSS Search)",
@@ -7235,6 +8176,23 @@
       "signal_bucket": "low",
       "published_at": "2026-08-12T07:00:00.000Z",
       "summary": "Autonomous Mobile Robot (AMR) Market Outlook 2026-2035 Business Research Insights"
+    },
+    {
+      "title": "Great Plains Food Bank celebrates construction milestone for new distribution center - The Mighty 790 KFGO",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMjhPby15TnI4MDhEQjVtSGlaam1hVUNxd2xrbkhGMzNicXJ0NjVHMWtMVTZuTXd1a3FyaGhPNVUyUV92SDV0QURuZVZwVGtaLUxfNG5KekY2TWJ5Q0x1RGd6N0piMUdfUWszUEk5ay13eVZqTEc1ZldMbnprejBKaURXQ1ZqNGhtOVBYNkZiNDhLZw?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Great Plains Food Bank",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-08-11T07:00:00.000Z",
+      "summary": "Great Plains Food Bank celebrates construction milestone for new distribution center The Mighty 790 KFGO"
     },
     {
       "title": "A Practical Roadmap to Warehouse Automation - Modern Materials Handling",
@@ -7286,22 +8244,6 @@
       "summary": "Storix System Designed To Enhance E-Commerce Fulfillment The Shelby Report"
     },
     {
-      "title": "Why North American robotics deployments stall between pilot and scale - The Robot Report",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM0lZeF9NQmY4T3g0Um04LXFwWl9BSWNxazB1NGZ4ZDlMeHFjcGpFamlKc2hSTG56cndWOThFeFhDVjR3Y3ZVdmprVEdTTm9NZ0pvQklmcnBoM1hnUWs5QmxHNE1OZ1pXZDJyakZUY2RJcDhvaE1leVlCd3VTS2ljRDJ4ckxfdjFBX2Z2Z3h3cDdqaEt2OGtqazc4NEdNZw?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Why North American robotics deployments stall between pilot and scale",
-      "matched_queries": [
-        "automated warehouse"
-      ],
-      "tags": [
-        "robotics"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-08-07T07:00:00.000Z",
-      "summary": "Why North American robotics deployments stall between pilot and scale The Robot Report"
-    },
-    {
       "title": "AGVs allow for easier adoption in beverage operations - Beverage Industry",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ29oMnpyYWg3MlhSSHRjdGdIOHhPQkQ5WVVZUTRHMVRpdDZkbG1fWUU5bC1fUjV1TXRnOUdjWGlJMTh2elh2bjJpOE5BckNQX2VXUVl4UHFRdnZrb0F1X2RXTzFhTDJ3Uml0c0QyR0owSjROUlRncWNnRVo3Qm5UZ3RiaTJ2RTBQUWp5eGVKVlNGM0I5RV9Ibk52dnQ?oc=5",
       "source": "Google News (RSS Search)",
@@ -7340,7 +8282,8 @@
       "source": "Google News (RSS Search)",
       "company_guess": "Bob’s Discount Furniture opens new stores, eyes new distribution center",
       "matched_queries": [
-        "distribution center expansion"
+        "distribution center expansion",
+        "new distribution center"
       ],
       "tags": [
         "expansion",
@@ -7350,6 +8293,20 @@
       "signal_bucket": "low",
       "published_at": "2026-08-06T07:00:00.000Z",
       "summary": "Bob’s Discount Furniture opens new stores, eyes new distribution center Hartford Business Journal"
+    },
+    {
+      "title": "White Cap Opens 2nd Enterprise Distribution Center in PA - National Association of Wholesaler-Distributors",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeUEySDh3RTVDc3dPSzk5YnNRM2xpZ2hJRGI4cVhSckU4S2YtdFkxT1hNVzBuQWhDR210ellNQ050Mi1FMnB3TktjYklJbXhnelk1LVlCUExnZ0NmcEVfb0JJOE1PRHo0cGUtYjNUUUZXaHRFLW9sbm81ekZHWG54dWc0UFRma1MweGs3YVZXOA?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "White Cap Opens 2nd Enterprise Distribution Center in PA",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-08-06T07:00:00.000Z",
+      "summary": "White Cap Opens 2nd Enterprise Distribution Center in PA National Association of Wholesaler-Distributors"
     },
     {
       "title": "Publicis Sapient awarded $18M HHS HRSA Data Warehouse (HDW) Modernization and AI Enablement task - OrangeSlices AI",
@@ -7415,6 +8372,20 @@
       "signal_bucket": "medium",
       "published_at": "2026-08-03T07:00:00.000Z",
       "summary": "Warehouse automation M&A shifts to data as 2021 hardware buyers exit – Dealspeak North America ION Analytics"
+    },
+    {
+      "title": "ATD Opens New Wilmington Distribution Center - Modern Tire Dealer",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYXY0RTBNeVJRU01ydS0tOHhMWkJlemlsZGZoeUx2bV92Z2dlejZMOG80YVlQdWlqZ3plel85UnVrOGJiS1VIWmlNNWxaMTYxdXFiSFZaUXR2M2VfRGEwY1pXUE9CUHhsb1BPeXFLaVF1aVJfMWVZZHJHUU5CX0k3Mk5zWjQwTGxmLVlkVWFXZHl0Znd5Nkh4TDZJWWxlNXpFaVlfb3RTUkVZcWthTVZWdGp2RU5ESjQtaUN5X0dzeWcxdlU1V1dhVGEzZjFkTDBC?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "ATD Opens New Wilmington Distribution Center",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-08-03T07:00:00.000Z",
+      "summary": "ATD Opens New Wilmington Distribution Center Modern Tire Dealer"
     },
     {
       "title": "Onam AdEx set to grow 10-15% as Rs 25,000-crore consumption window draws brands - BMI",
@@ -7493,6 +8464,20 @@
       "summary": "More Connecticut families need help. Foodshare is expanding to keep up News-Times"
     },
     {
+      "title": "Skechers to Open Massive New European Distribution Center in Belgium to Support Regional Growth - WWD",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRzlaeDRPX3JMVXlaeFhJU09LM05zd2M1WXFvN19CMUhyTkdJN0QyWi16TXRUQUhweGRGRlV1VUdwTlpXbnRCLWhBa0JVR1FpT2tHMEp5cmkxVy0yODQzNURJeERaODR6UndpblM3NXA3S0pVa254WE5LdzIwd21HTWhKcFRYd1pHa3lWeDduTjE4eFBiYkpYb1ZDVUQ0NEF0UFJFeFVuU0ZVb2l1Zm14aUhZbnM?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Skechers",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-07-29T07:00:00.000Z",
+      "summary": "Skechers to Open Massive New European Distribution Center in Belgium to Support Regional Growth WWD"
+    },
+    {
       "title": "Amazon's Warehouse Robot Army Keeps Growing. Is Symbotic Still the Best Way to Play It? - The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZmdMbnlfRnAwWjM5RFlsbHNNMW50MjdTcmlVUk1CMWM0UFBIRzREREQzOXZVRUlxT283cXpCZDJQRElIaUJZWFhDOENiZFItLUlXVC05ckJldVREd3FPQXFoSkdULS1TX2toUXo5UGpuc2dwc2JQN0p4V2NlRUt3cHk1MGRscnlBcGdua3BFTHd4RDNxNWZ3cg?oc=5",
       "source": "Google News (RSS Search)",
@@ -7567,6 +8552,20 @@
       "signal_bucket": "medium",
       "published_at": "2026-07-28T07:00:00.000Z",
       "summary": "Americold Abandons Automated Warehouse Partnership Bisnow"
+    },
+    {
+      "title": "Durham welcomes new food distribution center amid ‘worst hunger crisis’ in generation - CBS 17",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdDZISXpEWnczVVlOTHA1amhXbXRoZEZKNm5wSVRadnN4V01icWpwQnJ0LWpvNTdWa0VKVDJuMGFGQ2x2OVRBX1p0MlBXcUxhR1VZbk1EUXMyYm9LVlItbVhhR1VqRm5nbnNpci1tTmdkeFVBTGVKR2lqRUQwRTdwNjJONk5DRHExdE15Z04wUWRSbFozVUh5RjBBTlRSS3psZEdiU19pYVdlZjFmT2ttYkhiUGxQQkRiSVl4SE92eDc1ZF9uVFpHV1c5WUtLQ3F1dTZ6RGF0SDfSAd4BQVVfeXFMT3ZrUFBLR2QwT2F0VkZtT3MweHhQWWdfMzZRZ2szczhJdEhiVGRmLUxXd0hVM1ZpTDFwaVFHRzJMbUt1bEt0OElFMDNYVGNld21hZUdvbW5YRTdQQmdPQzAxeDllNUpaZ3VpTW90a2FiUTRsa3BURlF1LUQ1T2dXWU5tcEdqVDU4RkFuQWtTMm85cm1OelpIZGdyTzFVeTdGVC1zR3FxMXZ2R3FsX216U1FTUlhoSkxnaGVwTW9rMlVMV01vWlMxTnhycDZFX3pkTEhXcVlJYlpzWjc4bG9R?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Durham",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-07-28T07:00:00.000Z",
+      "summary": "Durham welcomes new food distribution center amid ‘worst hunger crisis’ in generation CBS 17"
     },
     {
       "title": "Investment Firm Acquires Honeywell’s Warehouse Automation Business - Industrial Distribution",
@@ -7682,6 +8681,20 @@
       "summary": "Why Warehouse Orchestration Is Becoming More Important Than Warehouse Automation Logistics Viewpoints"
     },
     {
+      "title": "Packaging automation shifts to ease warehouse integration, says Interact Analysis - Design World",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZzl3UTkwckloUEJtSG1Idi1RSExrblp2cGJyZHVDWFpLSl9ZTVdOaU1aaUlNb1JqVmZZa0ZZZWFRUngwYVB3UkVYM2hGR0RfWndHdVVhNTNWUHh4S1BKc0NzZ3ZxdVN0UWR6V05tN0pUR0tOODExeDV6aHBSVmZlMUFZZVJ6bFhZYndBTlRDcGo1Wkh2N2pGbVkyZ3lzQW52bjQwMktoTGhkdW1WUlBmdUlPcHY4QQ?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Packaging",
+      "matched_queries": [
+        "automated warehouse"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-07-21T07:00:00.000Z",
+      "summary": "Packaging automation shifts to ease warehouse integration, says Interact Analysis Design World"
+    },
+    {
       "title": "Ocado to build robotic warehouse for unnamed European retailer - Reuters",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYWdzN3JvbGZjU0R3TzFEb1N4S19Kckl1S25qWDlLamVJU0FUdGRGbWRnTThPaVcwekFjdmpCYldMOXNkMlNKZndGOWZ2eExCU0JoTExCdXRTcEZxLVFPdGFyd3RycmRmdkp5RE9NVjg2SURIS0F1dUo3ek8yRlNwOUM5SHNmWkl0UGNiamRXUWhsZ2VGM1VCTWNpd1FPd283M2N5dEhZV05vTE05LTlrcWpaS3FWcFE?oc=5",
       "source": "Google News (RSS Search)",
@@ -7714,6 +8727,20 @@
       "summary": "Quaker Oats eyes expansion at huge distribution hub in Lancaster The Business Journals"
     },
     {
+      "title": "Medline to open new distribution facility in California - Medical Design & Outsourcing",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOHNRdjB5WGtWanRReV9WSWxjclB4anBjUWNDS1BYWHdHMDZWNW5RMzkwelJtQVBkSHlXbmZNNzZzZ2dtUDg1alR0SkdFazlnbnlxR3c3b3ZrbWo3VnZTWXlveWhzSlJaamV0REdJY0hzb0xyQkFBa2pLaFJYVTVEQ1hKVlo1aGNpdWpKcXl3NFJ4MmRmUEphWkZ3?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Medline to open new distribution facility in California",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-07-20T07:00:00.000Z",
+      "summary": "Medline to open new distribution facility in California Medical Design & Outsourcing"
+    },
+    {
       "title": "Enterprise Data Warehouse Modernization Roadmap for 2026 - Reply",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSVRrOUxkcWVoampkWmF0OVJDTUEzMVYtMFFzenRqd1FoYzRGb0wxS1diV0NmdDhxbFRaLW1zMThmT2xHR2dSSTBZRlFSRUN0eFlFbC1tOU42UmpIVmtvUTRHZ1JQNmRZRlVRNXJBNmNVWUtoXzRXblBhbWNGeUZxR2YtVWNwSGNubFBJLTlNRmpIMzBhY0UxMjcwUmV0NTlTVkdMc1F3bWdLckMxYTJ1VF9zQWNGZkR5bXJuLS1QbFdrMnM?oc=5",
       "source": "Google News (RSS Search)",
@@ -7730,6 +8757,20 @@
       "summary": "Enterprise Data Warehouse Modernization Roadmap for 2026 Reply"
     },
     {
+      "title": "American Eagle Outfitters distribution center coming to Rowan County - WCNC",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdVRXdTNWcExmRW1sdlJJWVZhUG1QVzhCTkVkMUo3d0dLclRhUVdRTjdsaEpGSXBlVC10TFRVblQzdnFzU0hLNWhwcXNuQ3Y2QVhpcXZwOVoyQkMyRVItUVg3dUZ3MnBIUW5vU2ZHZHUzQXFrMUFmelQwNHlKWGdBaV9sYW1nbHBDTWoyS1FUMjBKNUNjQkU3RDFjNmdnVVpMODA2OHlOeEZERDhrSDJLaERDWHc4Vm9hTjE4bXVaVUcyaDltanhxaWxHbnlDd1hjNFVzNEdLMXJQS0xTSW5PODIweUMzTWJvREtDMQ?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "American Eagle Outfitters distribution center coming to Rowan County",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-07-17T07:00:00.000Z",
+      "summary": "American Eagle Outfitters distribution center coming to Rowan County WCNC"
+    },
+    {
       "title": "ISD Launches Warehouse Automation ROI Calculator - Supply & Demand Chain Executive",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNlRyQWFrdFR1VHZRQmUyeVpTYXR3N0hvUEFRbnVsbXZrbFZnWEdVMFRreWZlNXNYRV9SSnBrUV81YXJBNjRoX0tPX0NqS3k4dVBPQ2FDdTNTdmtpcUtaSHNHSXA2XzU0T2ZWNnB2WGl6eHFGUG9CeTFFNVpwQ19obm95R2JoMkdYX2lSZjhnbjZYenk5enFNVlRYUFY5Tmd5bC1qRV9tQUwzV2FiZk1hVmU2OWpSVkVPd0tIbjRwMFZYTVBFckpZc1FHZDVWS2taV3FIWHFkWkpaa2hJN1dfUER1Znl5Y3c?oc=5",
       "source": "Google News (RSS Search)",
@@ -7744,6 +8785,37 @@
       "signal_bucket": "medium",
       "published_at": "2026-07-15T07:00:00.000Z",
       "summary": "ISD Launches Warehouse Automation ROI Calculator Supply & Demand Chain Executive"
+    },
+    {
+      "title": "Lululemon’s new distribution center to bolster US, Canada fulfillment - Supply Chain Dive",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc1gta0piUTdEMkp0WVBINk9CRV9ReTVod3lQaEtpTDdkSFZqZjI2cU9zYXd4TlI1M2xpSl9ib1AtU2pYWEwtS0d5Z3RfRkFWZjJqdFNPSkljOU9nbTd3MkZEZ3RJMy14cEx2cXpFZGdSeHF5bF9FX0w1U0R0bUFWeFRVc2QxczZTV05JenA2TlNkSU1fWTR0azZKaFRUQkJfVXhBbENXN3M4UlJvZG5raGJB?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Lululemon’s new distribution center to bolster US, Canada fulfillment",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-07-15T07:00:00.000Z",
+      "summary": "Lululemon’s new distribution center to bolster US, Canada fulfillment Supply Chain Dive"
+    },
+    {
+      "title": "Amazon's $100 million distribution center in Terrell moves forward - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaTYxamlsemYyV0ZRS0NKdEtwTFJBOHBSNVQ3S3ZNQml3eFJXaXE2VEgyQl9POHp4RXlUTG5CNlJ0ZHBfZVFTV292blJCMUFDdkdNTm92a01pVDZnZVNhUXduT1VXeEFSMUd5Z1JJdFNFQ1hsX251V2ZtUFhtTHlxR1luZmdUVDJPTm5tRkV2VS1TZ1doMjZuQ2xyTGVoZmlnTFF3?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Amazon's $100 million distribution center in Terrell moves forward",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-07-15T07:00:00.000Z",
+      "summary": "Amazon's $100 million distribution center in Terrell moves forward Yahoo Finance"
     },
     {
       "title": "Maersk to run $100M Boston fulfillment center for large retailer - FreightWaves",
@@ -7774,6 +8846,23 @@
       "summary": "GreyOrange - The AI and Robots That Run the Modern Warehouse yespress.io"
     },
     {
+      "title": "Milo’s Tea expands with new distribution center in Birmingham - Bham Now",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdy1ZOGRKaG94WENzVWV2ZkUxbXVlSU1jMVNQZmM4SHVtQzJHczFGWi1XcFl2M1JBVldueFJCSHpTR3F5TVg4TXpZWGhlc0gtallvVER1N1hUM21wMnQyZ2d2VlNuVi0wamRiRjZFMWlFcmZhSlNBVmFGM09xRm5kRUJzTGxabHl3OEV6ZFZmUzRpM3drc0xv?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Milo’s Tea expands with new distribution center in Birmingham",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-07-14T07:00:00.000Z",
+      "summary": "Milo’s Tea expands with new distribution center in Birmingham Bham Now"
+    },
+    {
       "title": "Robust.AI takes a ‘crawl, walk, run’ approach to Carter robot deployment with ShipLab - The Robot Report",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVmR5OVQyQXlKVHBfY095UDlDY0ZIY2tLeHIwazZZSEY0Z25nRjdKTVdtQUVELUM4NDNDWmgyTmJ6bVJqQUdCS0N6M2RmaDFyc3B1ZDEtTEpqRkRzRVRqY2diMnhvS2lsdVIwelN6elV6TmM2T1NUYncwOGlJaXRFdWlTLVNnQnFmQlhMWjNfNFd0R1ZrSndWZXFYYUlXZmhZZkt1bzJn?oc=5",
       "source": "Google News (RSS Search)",
@@ -7786,6 +8875,20 @@
       "signal_bucket": "low",
       "published_at": "2026-07-10T07:00:00.000Z",
       "summary": "Robust.AI takes a ‘crawl, walk, run’ approach to Carter robot deployment with ShipLab The Robot Report"
+    },
+    {
+      "title": "New Amazon facility will bring up to 400 jobs to Chemung County - Star-Gazette",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcXh3X0ZuN0Fvc2xscFZJZGtQdktNRmU2WDNhMWp1bEg3U2dfaUh6NWFEYUpCdXgzNHBCZlBnZnR5T21vVmxJYUx3cVlHTkZaYWlsRGNmVlN0cDhaYURnc1hhUEJQamhyODVXa2NoMVNZc3MtZ2VTdlRmbjhoSDRnejJ3OVBQekU2V3FpUDlqUXA0NzAwVjF1MW5YQ0cxOHIxclNLTklRdV9XeUdjTkdrcGg0V0RHMkpLMHpDVkJNeEFIaGhESmxRVGdsemZsWnVPV3c?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "New Amazon facility will bring up to 400 jobs to Chemung County",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-07-10T07:00:00.000Z",
+      "summary": "New Amazon facility will bring up to 400 jobs to Chemung County Star-Gazette"
     },
     {
       "title": "US e-commerce market projected to hit $2.28 trillion by 2031 as mobile and fulfillment reshape supply chains - MarketScale",
@@ -7868,6 +8971,22 @@
       "summary": "DSCP Smart Fulfillment Reports Hybrid Fulfillment Becomes Default Strategy for Scaling E-commerce Brands in 2026 Yahoo Finance Singapore"
     },
     {
+      "title": "China’s warehouse automation market: Risks, realities, and rewards - The Robot Report",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLXFQUTBobk5yUXZKazh1VUp1QjNsdURsemQzOUo2Z2pKVU1VUTlzQ2pob1d6eFAwcndvRHhLYWw5UlRDNEtpVE1MOWstX0NYRG5nRDYtQkwzbjhrUmV3X0I4bjVNX0RTMmVRbzBXenc2c1lzRTNKS1N5WS1CdzVDV1VoSXhJU0Vtd05PaXo5M0hoUWc2MWRPVFln?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "China’s warehouse automation market: Risks, realities, and rewards",
+      "matched_queries": [
+        "warehouse automation"
+      ],
+      "tags": [
+        "signal"
+      ],
+      "signal_score": 3,
+      "signal_bucket": "medium",
+      "published_at": "2026-07-06T07:00:00.000Z",
+      "summary": "China’s warehouse automation market: Risks, realities, and rewards The Robot Report"
+    },
+    {
       "title": "Warehouse Automation Moves Up the Stack: Symbotic, ARMS Innovations, and the Rise of Operational Intelligence - Logistics Viewpoints",
       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxORGhjci1wSTFjV1RTbjJoZHFUeWlkR0l3c1A2UmlMc2ZZanNSQWxNNWtSVVdGdXpWdjItWHA5ajhBa1FDeXdGcFBzSEd3ZW1GZmY5NjlfS1ZfeU9TNDhFYkk4YkFsOVhXcUdiM3lYRF9iaFJmM0haVTg4Zl9DMnFWdGVVUUxoMFluYlhNemZYdHZlOTJwOFFfQXd0LXg0d1VrY0NhbENsTTQ2alhUYThrU01lRGZESnBvMlAtT3lJVW5PWG5LOEhJaFh0Q3RYMlJCNWZQcG9rWUM2M0FWQVFjcTZaclZWN1c0emR5bjJac2dhdG1ENXdMdlR2V0ZQOUNFWG5PbWt5NVhFZW5vM3BCWWtMLWcyTllZS19aZ2MyLUp1Y1hiNFN2Q3lB?oc=5",
       "source": "Google News (RSS Search)",
@@ -7915,6 +9034,20 @@
       "summary": "Nebraska-grown, nationally-known Scooter’s Coffee to add $40M local facility Nebraska Examiner"
     },
     {
+      "title": "Amazon’s latest complex rises outside of Amsterdam - Times Union",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZVBjZXJ3VmZORkg2dHFsQ285TTBzMkQybFpJbUpUM3NpTWlHZUphamFZdkYyZHY1elBKc2tKTkNwYkFXODNHZGtMaS0yUHRveHV6Nl83R2l1OTFDQmNQQmtIdjlRMDZwX2EwcU9mR0ZQWVk2Ymd0LWVSTXltNGxybkk5SkJBMll0U3pnaE0xV25fU1VQTUpqQmMweFdPVVVUdkF4UFJweUQ1c3c?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Amazon’s latest complex rises outside of Amsterdam",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-07-01T07:00:00.000Z",
+      "summary": "Amazon’s latest complex rises outside of Amsterdam Times Union"
+    },
+    {
       "title": "AI Drones Bring Real Time Intelligence to Warehouse Automation - Tech Briefs",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcUU5Uld1WnU4NEVUN2N5a0YySWdMeHdkNlJiM2x2a2lSUWp0d2VzbTR5UHljY1BGNS03bnlCNDFOdXdUaE84enBOczk0RXA1MHhFeWZGUE8tVFcyelNFSlpoUHFZM3FSSnhORmZDOHlhQ0E4T3FubmFIT3VUMUNLUXhISGZBUDg0THRUU2pGbElPSklsdnlRUE9tUTU3YWxaSkRvZ21CLTRsQjdVYmdFUG9TN2tTaTZpTmVMSHBn?oc=5",
       "source": "Google News (RSS Search)",
@@ -7929,6 +9062,34 @@
       "signal_bucket": "medium",
       "published_at": "2026-06-30T07:00:00.000Z",
       "summary": "AI Drones Bring Real Time Intelligence to Warehouse Automation Tech Briefs"
+    },
+    {
+      "title": "Rural King to invest $40 million into Henry County distribution facility, 150 new jobs expected - WSLS",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZlo0b3RWSzlUY1pseURHTlVnOWMzd1pid0s5STE5WmpENVpZOU5aMkItdWZLVE1Uck4tWF9pN0FKaFVPQ1EtUFlzX0NXTzFRR3p6TjFOVXpGUWpXb243VHJZdjQ0VVJlNW5pZzUtTnYtTXI3dGhWTmgzOWlNSDNqcC1aVG9fb1g5MHczN0RkLUZVeWcyNFF3Nk82SmVuUHhzdzB1S3phTGpHNGU4eXVydlM1b1RGTW5uODQ0eEZYdnZ2Nm92VTlVQURHWVkxSmMyTEM0?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Rural King",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-06-30T07:00:00.000Z",
+      "summary": "Rural King to invest $40 million into Henry County distribution facility, 150 new jobs expected WSLS"
+    },
+    {
+      "title": "150 jobs expected with new Henry County distribution center - WDBJ7",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRmU0ajNBakliY3BjU1BBM0djOE8wcEl2dERTSlMwdk95djdDbVZIY1B1dndCNGJlRFpHUmthM2x5ZmVIejA3ZHJPd2RkMU5MdUFWaGFsU2c3LWlTNjNRbEhyZThMeTEybVFwQzIzRmpVWmU5RzYtbHlxZENmS0dwZ1hqRWZyZ2pXS3ZkT1k3M1ozc3JnZEZ5ONIBrAFBVV95cUxPM3VSU25sQllvVW9YbWlfQ2tnNEk3bTZOa09LYjBPa3ZoLU9vaDJWeUR6b1p3S2Z0U2hSSVhlNGpZZWVma045YjFZTVc3QjJxRVdVQUkwem5VTmVyRlEzRHVtSmJHM01pVjlYTEZKMUpEMldWWmF0Z0Q2b1ZkbGRKQ0otSlY0NnJOTjNNYjZOUC1EUGJTMklkMDA5eG00c01xY3h2OFBmTDFwczJm?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "150 jobs expected with new Henry County distribution center",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-06-30T07:00:00.000Z",
+      "summary": "150 jobs expected with new Henry County distribution center WDBJ7"
     },
     {
       "title": "How e-commerce supply chains are being rebuilt for a more uncertain world - The Supply Chain Xchange",
@@ -7979,6 +9140,20 @@
       "summary": "DHL Launches Fulfillment Network in Colombia to Scale E-Commerce Logistics Capacity Finance Colombia"
     },
     {
+      "title": "Amazon distribution center coming to New Kent County - WWBT",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeFc1ZFdsNXIzMlRtMktoVmtqVGZLdDVlaTVtM3FZMWdSRkUyb2hBTHhPbWlTcUpfOXBzUDk5eFdrVHlhR3hIbVBLQjNQc1dVNWFIQWVpOHdWNEEyRW9rTUh4QWRFWURiZF9adFcwdzl1VTRNLXM0ZnA0VHFRaTdVZWVGcW1ka0RzcGsxVFFMREozYkRE0gGoAUFVX3lxTE5kUldoV3h0S0xsaTYwOVJQbmE2dWhvMDR2RDlpWWVDSThnUW5uSXpuVXhTLVNDSVF0aVBqdzY0bERqVWtlcW1xeE1sSmRZSHZoaTViTUZHb2V5RmhxZUtjeUtmLXBfbGJRNDlxbURGUVA0alRxTS0yN0xlRHRHa2tPdGZZVUpCbmxvbTRMZTJzZzdNQ0NRQjhKSndwdzdBQ2JhQ1VfYl9jeQ?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Amazon distribution center coming to New Kent County",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-06-22T07:00:00.000Z",
+      "summary": "Amazon distribution center coming to New Kent County WWBT"
+    },
+    {
       "title": "Duluth Trading taps Amazon for fulfillment on e-commerce giant’s site - Supply Chain Dive",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUURhMGExVVBRM1lIMUlvdlpDM2ViaFdJS0YxbEFnMnpSSW9vZWJzOTRJYUdMQ2pYWFNRZll0VjFLZjlqNmdiSUl3RlRWX3JIU0x2WTVmMDdkWVJfMXlHR0tKdk41bk5WeEFXZFdpMi1kdTVwOGhtQUVuLU8tQUZMVFk3TmhIeDh1YndKOFRrbHN5czNUWV9JTDNWMDdpY2tVb1RzVzdVWEIxazVqSjJpSEZvbw?oc=5",
       "source": "Google News (RSS Search)",
@@ -8009,6 +9184,76 @@
       "signal_bucket": "low",
       "published_at": "2026-06-22T07:00:00.000Z",
       "summary": "Dropship China Pro Addresses E-Commerce Seller Challenges Following End of US De Minimis Exemption Detroit Free Press"
+    },
+    {
+      "title": "Nestlé ups automation use with latest distribution center - Supply Chain Dive",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSzltaEZ3SEZDR2FocF9SNUc0UWYxVlRXdDM3NTIyN0NyYjd4clZJQkw4WUlNRFAyOUtITkhzX0JVcHMtWEN4cHgxZVliWlBXb2FRNEJPRXBLVUlZMkVtNDNjTlMyVjBKaGs1U0Z1SU1yS2RVcUhXT29mXzd6SnBzQWFFcjJxR2V1XzJzdVFGQzNhazhvZEd1MkZmTjhEbnlxczV6VQ?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Nestlé ups automation use with latest distribution center",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-06-18T07:00:00.000Z",
+      "summary": "Nestlé ups automation use with latest distribution center Supply Chain Dive"
+    },
+    {
+      "title": "Amazon to build massive New Kent distribution center - Virginia Business",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ac2NMdURCWS1jTzdwc3N3Rkw1V2xmUkp4NzhpUTRWNFVabUYxUjliQ1RadGc3T0N6T2VpTHp2NzN0dlo3czIwWkZVLS1wb3RUVmpmWUdEZzRsY1E4T2UzNjhNTmJfaVg2SzRZTVM0V004c3c?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Amazon to build massive New Kent distribution center",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-06-16T20:26:02.000Z",
+      "summary": "Amazon to build massive New Kent distribution center Virginia Business"
+    },
+    {
+      "title": "Amazon to construct distribution center in New Kent County - WWBT",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQWRHbmtiOVdmdFdmUUtUdmFwRGdfTTZrMWhtTDVIeU9NLXl5c0U2T2ppWnMzS256X1E3dGxCQWZycW9DS3huNkFMcjQ4ellieHF1NVJ1dk50V0VRaHJMRE1IcDRVYzltVTduaFJmd2UxMTI5RUt5Uk8wRVJtdzdnR1dSbzF6aU03VmxyaEVMTmQ0UTJzREVRaw?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Amazon to construct distribution center in New Kent County",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-06-16T07:00:00.000Z",
+      "summary": "Amazon to construct distribution center in New Kent County WWBT"
+    },
+    {
+      "title": "Amazon to build 1-million-square-foot distribution center along I-64 in New Kent - WRIC ABC 8News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUUxnWnpwN014ZHp1NUJoUzc0eEc0UXBTWWRldkhkanppVE5sRFIybDhRNFlMcVlVMUE5clYtNldid3FodVVVbnphb2Z4TDFsbFRBczZJZGNiNzdEMGQyNHB4ekdYYWVDbFB1TjNneko1UEhGMVZRMjRPdVZfSjVzVkNuSHB6dnhlVDJjc0tHUE1UcElGZFdYbUVn0gGfAUFVX3lxTE54bWxyZ25mZzBPMHBMNmZIZGhzaW9vMlY4dHZUbURDV25fR0NjUnZkUXNDVS1zV2ZHY0I5MXZhMEJjTVYySS0yZ2RoRlNiWUlfdmloc2YwcFdkd3g2cm5ucWxmMkZIRmdGdFR0WVg1TWlQV01QRHlGMGdTczl2ZnZua0tqcGRXalhKVG1CeUR3bWQ4WEpmS1gxNm9mVm5fQQ?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Amazon to build 1-million-square-foot distribution center along I-64 in New Kent",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-06-16T07:00:00.000Z",
+      "summary": "Amazon to build 1-million-square-foot distribution center along I-64 in New Kent WRIC ABC 8News"
+    },
+    {
+      "title": "Amazon to build 1 million-square-foot distribution center in New Kent County - WAVY.com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNnlRMmd2R3R0b1lnMXJFNnpqZ2xOZmNZMGRDRVhYVWdaSmlzMVBMbE1fS2pLZkhHM1owVUwtNDlyRWV4d29kOVo1Ml91ajZKVXhUczh2MDBpYllGTjl4eTFkT2NQMmdzbUhOVEMzaEM0Q1lIR1ZBcllIS0hsc215UlJac0NIU09SMlFMM1NzSmRTd9IBlwFBVV95cUxPVjdId0RHR09lLUNrM3BhWEtqdFI1bW5mT3lhdlg1RG1EQklHbFV5QnRkOGNYWTZkSTFnb2V5clZXUWlhanRxc2JjRnN5Sy1EVklJV1ZPQ0NwTnlaTUNZbWdobDhyQ25QdDRTTHgtTmtKUDVYamVKRUtRU3o5NThONS11dkI4eHR0M1p6WE1qOVdDcFdTZWF3?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Amazon to build 1 million-square-foot distribution center in New Kent County",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-06-16T07:00:00.000Z",
+      "summary": "Amazon to build 1 million-square-foot distribution center in New Kent County WAVY.com"
     },
     {
       "title": "U.S. E-Grocery Hyper-Growth Trend Driven by Dueling Fulfillment Innovations - The Packer",
@@ -8102,6 +9347,20 @@
       "signal_bucket": "low",
       "published_at": "2026-06-11T19:39:06.000Z",
       "summary": "Mobile Goods-to-Person Automation Breakdown DC Velocity"
+    },
+    {
+      "title": "Nestlé USA Opens Its Largest and Most Technologically Advanced Distribution Center in Arvin, California - Nestlé USA",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTkMzMXBadWlFaUhuR09venVlUDFtbF9EV3V2UTFHZDNiSXBZYkxrNUwzQ25mRnMwWnd3MnI4RU5JV1NHbWtUMUUwaXYwMkxyazVCZzBxUVZuUFozNU9zVDRFYXh5S3I2emExcEdLdWdwS2VNQ0h4dVBqY3Q2U1ZmOXlnUC0xQQ?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Nestl",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-06-10T07:00:00.000Z",
+      "summary": "Nestlé USA Opens Its Largest and Most Technologically Advanced Distribution Center in Arvin, California Nestlé USA"
     },
     {
       "title": "Who CVS Pharmacy is Working With for Warehouse Automation - Supply Chain Digital",
@@ -8229,6 +9488,20 @@
       "summary": "FR Germany is helping the Modernization of the Storage Facility of the AF BiH Sarajevo Times"
     },
     {
+      "title": "New hands on the helm of critical distribution center - Defense Logistics Agency (DLA) (.mil)",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd0taLWk4TThUTkFhd1dtV2FhblVfQkQ5dE43dUFldVl4VjY1SEJlR3htTklYWnVtSTRVN2JPeXc1S3Zkc2JidXI5RnZUYkJHWjBXX2Jvbk1MRmVMZGF3MTk1aEdGMm9TS1ZrODUtNTA5b2xtdGhyNDlCRkdHQmx2VkxWY1lLS3BURXFlZ3pXbld5T2NsazFmaEFiQ01SWDdscDBjR29CZlQxT2V1YVVtdG55YmpwZUFWR21tek9zaUg?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "New hands on the helm of critical distribution center",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-05-29T18:28:31.000Z",
+      "summary": "New hands on the helm of critical distribution center Defense Logistics Agency (DLA) (.mil)"
+    },
+    {
       "title": "$35+/Hour Labor Yet E-Commerce Is Still Profitable: What the U.S. Can Learn From Sweden - Progressive Grocer",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeGdkdVYzdTA1c3lfQUVaTTh4SEVZTlhzSUZLT2hobFBNNDhXWWRWU0k5a2Nta2t1TkhPYnR4dW9jMEJyMENObGNRb2pDM2NLcGlCNTF2SjI0RXVxODBGZGxnVGk5SG5aUk13RUZ3RzdoYnpTT25IV0dQdDVkUXdBdGh2R3VfT2llWEVPV0pCekpNMDBjeUt4bng5Q3lWS0FS?oc=5",
       "source": "Google News (RSS Search)",
@@ -8287,20 +9560,6 @@
       "signal_bucket": "low",
       "published_at": "2026-05-27T22:22:26.000Z",
       "summary": "How companies are embracing autonomous warehouses EY"
-    },
-    {
-      "title": "Before You Automate Your Warehouse, Ask These 3 Questions - National Association of Wholesaler-Distributors",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX0t0Ui1URFJqYlNFNGtDV1RmZElsb1RtMklQamQ3NzAybDU3M0FWb09mdl9qcW5RcU5ITFNfRGlMVXNCa1c0WHFaMmVvX3o4YkFfaUt1N0d3dEp1aWtrT0lXZDFXYmlKQXNQOWF5cHpXNktlQTQ3eWEzS3pMci1zM3Z0X3ZHdDZIOVY0ZVh1cHBaS0k?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Before You Automate Your Warehouse, Ask These 3 Questions",
-      "matched_queries": [
-        "warehouse automation"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2026-05-26T07:00:00.000Z",
-      "summary": "Before You Automate Your Warehouse, Ask These 3 Questions National Association of Wholesaler-Distributors"
     },
     {
       "title": "Fulei Sourcing Expands Fulfillment Capacity to 16,000 Daily Orders for E-Commerce Brands - Yahoo Finance",
@@ -8381,6 +9640,23 @@
       "summary": "Amazon taps growing network of micro-fulfillment centers to expand 30-minute delivery Retail Brew"
     },
     {
+      "title": "Dollar Tree Opens New Distribution Center in Arizona - Progressive Grocer",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbkRCVkJSZWFVeG1PS3B5Y2pHZEJKWkF5Y2VJSFFPTlViRkdTXzJpbHl5YVFOdnJaajEzbEpNelNiMWlyd3NyWncweTdLd1pHcXZzZmtwbi0tNVQzYlVLOW5wR3dkQUJmSGtZalpacy14ZzhGQmkyQVc1NXVGWlYwLV9HbFo0YWo2WXdLTg?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Dollar Tree Opens New Distribution Center in Arizona",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-05-15T07:00:00.000Z",
+      "summary": "Dollar Tree Opens New Distribution Center in Arizona Progressive Grocer"
+    },
+    {
       "title": "Nearing completion: WMS implementation enhances data-driven DLA Distribution operations - Defense Logistics Agency (DLA) (.mil)",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQX20xdXlQLUJhb19WTUFYN25qbnFqR0hWYW9ueXhTY0NwdFNRNG1JSTJSN3dxLU1NMFdGSGRvNG5XMXRMd1JIZzM0SlRpTU5pZnNlZWtSOUd3dnc2M2JfaEZLcm10ak1TS1NCNWx3Z1ZWX2pKWUVjRFF1RWZkc1prZW9nTDYyQ3hxN3RiTUVidjdYRjhWWThtTEcxdTZmaFVsNURRMXpaaGpFS3laZUp3dm9reWZiWnBwdnBPakhja3BXS3htYlZmQ3NlejJpTW5EVXNGanpiVVZTRlktbGpjaXVxSQ?oc=5",
       "source": "Google News (RSS Search)",
@@ -8393,6 +9669,23 @@
       "signal_bucket": "low",
       "published_at": "2026-05-14T07:06:46.000Z",
       "summary": "Nearing completion: WMS implementation enhances data-driven DLA Distribution operations Defense Logistics Agency (DLA) (.mil)"
+    },
+    {
+      "title": "Dollar Tree Celebrates Opening of New Distribution Center with Ribbon Cutting - Dollar Tree",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaVJXcGZNNGEzNzJyc3RzRDFJZEtYVnI5WUVyLUd3MllLRTYxRFZwbGprb1FFdmlfUUdDQkw2eWlRbG9SUWFkVXlhWDZUVjBubkVieTJnTEo1bHdEVTg1cHVYU1JjUHUtSFZicXdXd0gzNTk3R2p0OHNRVzhqa0VMR0NZR0ZkaFRhRW1YZkFraUtvOTkzeGNBVV9aZDg0Y2R2YkMyQTd6bGE2d3B4U0ZKVlA4V1NYLVVCZGpSSWlDWUhSa3lkaVE?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Dollar Tree Celebrates Opening of New Distribution Center with Ribbon Cutting",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-05-14T07:00:00.000Z",
+      "summary": "Dollar Tree Celebrates Opening of New Distribution Center with Ribbon Cutting Dollar Tree"
     },
     {
       "title": "Ken’s Foods Planning 421.3KSF Processing Center Expansion in Clark County - NVBEX",
@@ -8459,6 +9752,23 @@
       "summary": "Buyers Breaks Ground on Warehouse Expansion Work Truck Online"
     },
     {
+      "title": "New Distribution Center Maximizes Efficiency for Healthcare Clients in Southwest Germany - Aramark",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU1Mzb1Vja200ZWVGSlo1eEIwLUpFWlhFanY3SGVhajRFeFplM2k3Q0gwVkI0ZmVfYlc0OHpzX2k3U1g4cWNsZU1sMUoyUVNLWUJMYndSdW1rd2RtMVFrVkpKQjZRdEVGX3ZyTE1HRklJZFJQZWhCLVZWbEozdkViRlhDMDBLXzRncG1zZE1R?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "New Distribution Center Maximizes",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-05-07T07:00:00.000Z",
+      "summary": "New Distribution Center Maximizes Efficiency for Healthcare Clients in Southwest Germany Aramark"
+    },
+    {
       "title": "Fulfillment centers benefit as Miami sees boom in e-commerce business - NBC 6 South Florida",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMGpCZ2EwRXpTUWE0RFpZc1p6R0Q4bjZmNW91eTNJLUV6bHVVRW85ODk0WDBoVzQ5bWwwU1lTbWNKU09hN2lleTFEYWZHdUswUGRPRDNYRE04Ym1kcXU4VnFSbWJEV3ptdDh4WVRRMWowR3dRcTFUMEd1LVg1YmpUb3pFdDl5VjgzWm9wb2ViOFBHZUsxTWR1TVFDb3VueVlQMXVqTC15N0FQTHRvdEdOanh5ckvSAbwBQVVfeXFMUG42S2ZqbXAzb3o4OFlWTjA3REVITVJESUZxYUpTUm9jNTVaMHd4MkktRWlCYkd0aVVnSnptTkJLREdOQW95b2psLW9wakp5UzA2RkdiUWh4VEVfU3RpYnNkUlBUNS1IZE0wUC04NTE1cnNSWjFaVmZZWGMyY00yQWh4aFIzQXYzcG52SkJyLVZRWTJKLXJGT2lQR0VBR3RhdkszTHF5TkNlb1gtSlR2OV92R1B0N2llZHlHUUE?oc=5",
       "source": "Google News (RSS Search)",
@@ -8508,6 +9818,20 @@
       "summary": "Cedar Rapids-based Van Meter breaks ground on Minnesota distribution center expansion Corridor Business Journal"
     },
     {
+      "title": "Amazon is planning more smaller distribution centers in smaller communities around Oregon - Oregon Public Broadcasting - OPB",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNblNNSGc4QWVyeHhFRUN5RGVCdjZyRXJybjRxMURxRkw2Q1FRYnVaMUdBYnBLSlVUWFBlM3ZhN2FIVGRQVlVwQ3JRRFhXVTRUVHBNYkVYRXNTU3VYUTFZWkZxRG40VVdaeTRHM0JwazdIaWN4Uk1LRzR2MmtYc195MjJHZ20?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Amazon",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-05-04T07:00:00.000Z",
+      "summary": "Amazon is planning more smaller distribution centers in smaller communities around Oregon Oregon Public Broadcasting - OPB"
+    },
+    {
       "title": "Van Meter Breaks Ground on Distribution Center Expansion - the Electrical Distributor magazine",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVkJjUEtPZ2JaV3VxU2hNeko5YlczNW5zUGpUVnNLc01RNzlmbWhzUDN6bWZXS1k4TVNEbFVvVmd4V0l5SUJrMllRSUhWU0ZYOVBpblUzeDM2M19VSGdTNFFTTU9vcFpLMXo0bndGa0N3bmt2c3ZxYjBlY3BUNGFkaHN3?oc=5",
       "source": "Google News (RSS Search)",
@@ -8523,6 +9847,20 @@
       "signal_bucket": "low",
       "published_at": "2026-05-01T07:00:00.000Z",
       "summary": "Van Meter Breaks Ground on Distribution Center Expansion the Electrical Distributor magazine"
+    },
+    {
+      "title": "Burlington builds automated, 2M-square-foot Arizona distribution center - Supply Chain Dive",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORktfMjVTUkszX01wX3R0N0hXY05kdU9xeTBITDhYMm94NWppV003bGEtWHRfVm5sV0FqTFhZUktLM2I4dW1YZm44SGJxemVxOFFLMUxrNHIyTEhfWm5ZZHdRM1Y3RHdYTEJXZFF4Zk1kVUZDM1BZWUNnSnpsbHFfa3ZTOGFIY1lBekFWODl0dnFLUUIzMEdUcUQwWURPWU82VWxKMlNzUQ?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Burlington builds automated, 2M-square-foot Arizona distribution center",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-04-27T07:00:00.000Z",
+      "summary": "Burlington builds automated, 2M-square-foot Arizona distribution center Supply Chain Dive"
     },
     {
       "title": "Foodshare sells Bloomfield facility as Wallingford expansion project advances - New Haven Register",
@@ -8574,6 +9912,23 @@
       "summary": "Top 10: Warehouse Automation Vendors Supply Chain Digital"
     },
     {
+      "title": "Dick’s Sporting Goods opens new distribution center in Fort Worth - Fort Worth Report",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMk9iLXpidFkxWnd2NGhSZFRNcklfT0dYdUkyblJuZnhZNlp3YjVHelFqZy1ZVC1xaVl4ZUFQWHFlMnVwNHVySm1WS2FuOUtoQ21YZzhRTC1HLWxHUTA0RjFSUlZFbGZIdzNrdUdoR2JYR09SaUQ1VjBGbjBFUkxXRTFOWDdSTEE3b2V4SzgtcXZiU1E3ZHYtVW85TkQyaXFyZ2VGaW92aw?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Dick’s Sporting Goods opens new distribution center in Fort Worth",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "expansion",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2026-04-21T07:00:00.000Z",
+      "summary": "Dick’s Sporting Goods opens new distribution center in Fort Worth Fort Worth Report"
+    },
+    {
       "title": "Mintz Represents AI-Powered Warehouse Robotics Innovator SIMPL Automation in Its Sale to The Home Depot - Mintz",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVDdQbXlhVmVBaTNpcTJjUlZrVkNEQ3Z2RDByclpLRVRjNHZJVDZjd2FzbjJMQXhKVDJjN2VsZXBKLXhVVTk5UW92Z0NOYTRwVTEyaDJOeGJVbGY0X2VfR0lieWROMFNXRXlMQVdNTS1RcVk2d2U2VmJUdGV2UkJmNkQ2ZW4weFVGUjVOMmhBWEZzcGlydDY3MnJobTJKOVVtUjBHb1ItNHF5R3R5eDE0NQ?oc=5",
       "source": "Google News (RSS Search)",
@@ -8605,6 +9960,22 @@
       "signal_bucket": "low",
       "published_at": "2026-04-20T07:00:00.000Z",
       "summary": "City issues permit for Axionlog expansion to create almost 100,000-square-foot logistics center Jacksonville Daily Record"
+    },
+    {
+      "title": "Home Depot eyes same-day, next-day delivery site in New York - Retail Dive",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMkh5NWFDTERONDBBWHNoWTV5THEtdjdlNDZncDhURUJmLUpqbTdCM3oxUUtjQlBWTWlWUHNHVnVVZFBYRUtIbzRfVmlwLWhYSlI0Vy0tWFN6UGZ0ckNtWmd5WWxsZFZKU0xkS0I1dl9nSm9Zb21VaTUwWFlSQ2JGeDlTal9aelJvV0E?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Home Depot eyes same-day, next-day delivery site in New York",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [
+        "ecommerce"
+      ],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-04-20T07:00:00.000Z",
+      "summary": "Home Depot eyes same-day, next-day delivery site in New York Retail Dive"
     },
     {
       "title": "VCO Systems Launches AMR-Enabled, Pick-to-Light Cart - Supply & Demand Chain Executive",
@@ -8718,22 +10089,6 @@
       "signal_bucket": "low",
       "published_at": "2026-04-03T07:00:00.000Z",
       "summary": "Walmart shutters two ecommerce fulfillment centers Supermarket News"
-    },
-    {
-      "title": "Top 10: Automated Warehouses - Supply Chain Digital",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VRXdzRzczbng1X09PY09JRTZLWngzbXluMDNyWkMtRkpyUFBQSGQxdFVjY3BhcXN2dUE3eUJiM3hmMGQyXzBwRFp6cVk5YXBuQU1Ja1ducTQ2b2kzTWZER3JLcFJLcG5vYVpxbnV2d3Zja0hwV3E0Wg?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Top 10: Automated Warehouses",
-      "matched_queries": [
-        "automated warehouse"
-      ],
-      "tags": [
-        "signal"
-      ],
-      "signal_score": 3,
-      "signal_bucket": "medium",
-      "published_at": "2026-04-01T07:00:00.000Z",
-      "summary": "Top 10: Automated Warehouses Supply Chain Digital"
     },
     {
       "title": "Dropship China Pro Expands US Fulfillment Warehouse Operations to Meet Growing Demand for Faster E-commerce Delivery - Detroit Free Press",
@@ -8877,6 +10232,20 @@
       "summary": "Fareway Breaks Ground On Freezer Expansion At Boone Distribution Center The Shelby Report"
     },
     {
+      "title": "Chick-fil-A building $46 million distribution, warehouse site near airport bringing 80 new jobs, Lubbock Lights has learned - Lubbock Lights",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVS04YVZObDZha2tEbGRXb1o0UGVYelpRQTk2R0tBZmtzSzFVQVRBS0lnVUhob3FPRW5sSHA5djhsZktIZjVidnVaWEZsekhaNW1iTVRGX1NEcVRhX1BoLUpUWm1fMl9DRmZLLVpoWWVBcHJqUVpZbzhUSkxlR2RrYV9wRVJDQmxrRENTRkxZMjRwTGx1OG1WZU9NVEFENWJ0M2lPQ01MMmh1Qm0yTjlFWDF6QVFfa2JmQ2tUcEU4OUNNbzVvV1F2RlNqaHhqdUxqbW5uZ3I4VjNkb25BYl9oVw?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Chick",
+      "matched_queries": [
+        "new distribution center"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-03-19T07:00:00.000Z",
+      "summary": "Chick-fil-A building $46 million distribution, warehouse site near airport bringing 80 new jobs, Lubbock Lights has learned Lubbock Lights"
+    },
+    {
       "title": "Landscape Analysis of Automated Storage and Retrieval Systems and Fire Protection Guidance - National Fire Protection Association (NFPA)",
       "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOSnNyVzNRd2NzTjRxVUd3YzdIOWNpR3JEYmR0WWtmQlNodnYwMXl0dnk3dE1fcWEzREFvWXZHdTcycVJ3MEMxWXAxZDQwdms2ZWg5NW1uZFVzVmd5OHhkMWt3MFNkR2FxYkRTWW4zMkV2WUxVbDJwV2trQnVPc2J0QVNkX25XdXBJZTVzV1NUTWU2SFVaa09WYXJ6bi1RRTVsZzJYcURQUTRGaW01NlRlVTVncndzZXgyTVdtcmhXQ3ZqSTl1WGNmeVR6YmhIS290MzdHYmFTdnFPMGtJd013OWVXVGs2OGZMVTAybExkWUwzTjVWUmFUbTRvVTIyX0pwSmpkYUNEUHJkV0g4NFpGdHd4c3VVNjAyVE1rV0thZmRtajBBZ2Jr?oc=5",
       "source": "Google News (RSS Search)",
@@ -8984,6 +10353,20 @@
       "signal_bucket": "low",
       "published_at": "2026-03-09T07:00:00.000Z",
       "summary": "Aldi begins renovations on newly acquired Florida distribution center Grocery Dive"
+    },
+    {
+      "title": "Labor and Skilled Worker Shortage in Logistics: Impact on Warehouse Logistics, Top Countermeasures, Tips for Automation (with FAQ) - Logistra.de",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPU29ralpuaGpVclV4Z1Z6c3d5U3IzbjRMcTBhVW1lWHlodHd4anVVYkdIblNVSHRtZUdJd3JLUlNYMmd6S0VPTzdIZVlQNXA2bkhkTkQ5YnpKV0Z2VW5BVTgydGxMNllBZFU0OGVfZml5RlU5R1VfVXBMc29qVElQTU95bm9hVGpEREtrLUF1VHRMOXhpMVpVLWEwckczRGJzbkI5S3BOMllyaUlacU1lZi1LWFNUamhsM3RLNXVPQVplSlZxcXh3YzlLMTFOQWxQSGQ4Skc0RXV6bjBLcUtLTUJXVWRUcEU?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Labor and Skilled Worker Shortage in Logistics",
+      "matched_queries": [
+        "labor shortage warehouse"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2026-02-26T08:00:00.000Z",
+      "summary": "Labor and Skilled Worker Shortage in Logistics: Impact on Warehouse Logistics, Top Countermeasures, Tips for Automation (with FAQ) Logistra.de"
     },
     {
       "title": "Robots Helping Robots: STL Uses HP SitePrint to Enable Geek+ AMR Navigation - Robotics Tomorrow",
@@ -9333,22 +10716,6 @@
       "summary": "Industrial Real Estate Absorption Slows, Modernization Accelerates Altus Group"
     },
     {
-      "title": "Top 20 Chinese warehouse robotics companies: Geekplus turns its attention to domestic competitors - Robotics & Automation News",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMVFGNzI5VFVJdVI5WWh3NHNMVW9ubldzWUZoWjlCUVlfdExTOXB2NHhncmJqLWp6LUdpNHpBS1dxZG9LVDBKc3hnenhUZVVteDFlY1FMTDNyb0g1LVhZYzRGb1lOc0dtWkZRWmdkemlrZjhiS3NoOVRHb2tHSmZFaFZBQmdtdVdZbFBhVGVpMUlYWXF6dUhHZVBCVWJia3JORG44N0o4VDcycTN0dzJSdEV3c1kxNmlZYUEta3F0VVJTZkhBLUxmSVZ2cVFBVEs4eXhsT2NfaDQ4YVVGV0RMczZLSlJ5VHM?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Top 20 Chinese warehouse robotics companies",
-      "matched_queries": [
-        "AMR warehouse"
-      ],
-      "tags": [
-        "robotics"
-      ],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2025-10-03T07:00:00.000Z",
-      "summary": "Top 20 Chinese warehouse robotics companies: Geekplus turns its attention to domestic competitors Robotics & Automation News"
-    },
-    {
       "title": "Warehouse Automation With Robotics Can Help Alleviate Labor Shortages - Verizon",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbW45RDIyRTM3d0pZUko1RWdKeUdxXzh5S3pQRTY5OXMwZG1idlhucGJpbWtLXy1DejdZaDBFa1dGTWNQTEUzRk9KTGF6MkdpaUZJNjZ5M1ZlUFBlejNDNGpVSGhGS3ppeFFkRVVTWFYyQ1ZTSjliM2FJam93aHJRa045NnRaZWJGQ0FLTDVweWpXQ1FtTzhsU3FNMmVPeThwckd5QnFiTTJlaDNsQTZIRDFLWHFsV3RrVDRMUC15dmtvODhxWmUwa3lyN2g?oc=5",
       "source": "Google News (RSS Search)",
@@ -9528,23 +10895,6 @@
       "summary": "Looking to boost efficiency and meet demand? See how Boulanger tripled productivity with Locus Robotics. DC Velocity"
     },
     {
-      "title": "Labor shortages crimp Japan's booming property industry - Nikkei Asia",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUWdFczNnQnNHRzZYczZFeWtDX0FXQ3dUa0dRRTB5UHdxWnlyZnZqVUtOZUE5dnZBcHFwYkIwSkhNYVJaeUQyV0dMMzl5ZjYxT0VOaW1rcVpsNThiTVhMa0U3OXg1ZExyWWF0ZEl0Y1B1d1A5clVYdDNldlV0M3VfM082SkMxZDgtLTRlcER1NU1kaXpXVkVIdlJpSnBXY0U4dmdNaWlTbWY?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Labor shortages crimp Japan's booming property industry",
-      "matched_queries": [
-        "labor shortage warehouse"
-      ],
-      "tags": [
-        "labor",
-        "signal"
-      ],
-      "signal_score": 1,
-      "signal_bucket": "low",
-      "published_at": "2025-06-30T07:00:00.000Z",
-      "summary": "Labor shortages crimp Japan's booming property industry Nikkei Asia"
-    },
-    {
       "title": "Port to start $25M rehab of huge warehouse - NEOtrans",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeFRoY2dnZDVqRnkzNjlmTWVYT3B2VEpWaFRrNDkybWR1LXdJYjR4cGd3UUN1NUJvdHFBQ3FDS1B0X21ITmZMN1BZV3VNS2tQMW5yM0ZFaS1FaFlTNE13aVI4aUNlSjhPYktQMVJCeVYxbHBWQmM0U3NtRW1pR2h4OTVB?oc=5",
       "source": "Google News (RSS Search)",
@@ -9649,20 +10999,6 @@
       "signal_bucket": "low",
       "published_at": "2025-05-05T07:00:00.000Z",
       "summary": "From Warehouse to Lakehouse: Migration Approaches to Databricks Databricks"
-    },
-    {
-      "title": "Navigating the Future | Honeywell - Honeywell",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb0VCMDQtd0Z5b19keWJ6RXptd0VzNUxTOC1BT1I3RkFJRklPY05ZcklzNEpMeEowMTVCbHBlVUR2TjVPbHJxNTRTNVRDcUZrZWRaVGNTX1dWaFpIb2t1Qndlbnl3UERJVkYwbXhKZDZxZ0ROa1EzUENrZlZoV1JxQTlPR3NnellpNmVELUlUZUEzelFaOTZPS3VZZGhENjdWZUlfYUkxV1BqTloy?oc=5",
-      "source": "Google News (RSS Search)",
-      "company_guess": "Navigating the Future | Honeywell",
-      "matched_queries": [
-        "labor shortage warehouse"
-      ],
-      "tags": [],
-      "signal_score": 0,
-      "signal_bucket": "low",
-      "published_at": "2025-04-28T07:00:00.000Z",
-      "summary": "Navigating the Future | Honeywell Honeywell"
     },
     {
       "title": "Accelerating Readiness: Schofield MDRS Drives Modernization in the Indo-Pacific [Image 3 of 22] - DVIDS",
@@ -9793,6 +11129,23 @@
       "signal_bucket": "low",
       "published_at": "2025-03-18T07:00:00.000Z",
       "summary": "Ocado debuts Porter pallet moving AMR The Robot Report"
+    },
+    {
+      "title": "Ocado Intelligent Automation announces debut of Porter AMR autonomous pallet moving robot - Retail Technology Innovation Hub",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMFhhSVNnOXNybmQwOUw2aFV5RHhnRUlWNTNWR0IyUG5Yb2JHanpFbWluVlAyY0dBMURISFdneVFfOWc1WG1iWWUtOWdjMXRzTWdtY253a2FNS2FUbVBFQnpQX3JHeUVQTmZnc2sweld3aEhiYlNJakRaUU40Uk5PMmd1MS1fU3NRRGs3dC1rUkJVVXRmaGYxenFZQzdUa2k3S3p0N1hWOGFLaDlRZmNoVEQ4Nnp0OXQ0QjhnbUpLcnlobFduZXlKalpvYkE1Skw5bWh4TzM4cw?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Ocado Intelligent Automation",
+      "matched_queries": [
+        "AMR warehouse"
+      ],
+      "tags": [
+        "robotics",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2025-03-14T07:00:00.000Z",
+      "summary": "Ocado Intelligent Automation announces debut of Porter AMR autonomous pallet moving robot Retail Technology Innovation Hub"
     },
     {
       "title": "DLA Vice Director visits DLA Distribution, receives update on modernization, strategic plan alignment - Defense Logistics Agency (DLA) (.mil)",
@@ -10802,6 +12155,23 @@
       "summary": "5 AGV & AMR Charging Strategies Supply & Demand Chain Executive"
     },
     {
+      "title": "Case Study: Tier 1 Automotive Supplier Accelerates AMR Deployment from Warehouse to Line-Side Production - Automation.com",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeFU1OU1qc0stZXQwT1RuNFdrUGVsMnZzY2JWY290ZnVmNmI4dXRIUDlXM2RhbEJoT01YS2NUWUtMWjExOUtpSTVnbENkUXJPVW4xTTVjbjEySU9pRm9pTzg1MW5waC01elprSFc1dlZyWURNcUd5NVhNVHdrRFFhRXZB?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Case Study",
+      "matched_queries": [
+        "AMR warehouse"
+      ],
+      "tags": [
+        "robotics",
+        "signal"
+      ],
+      "signal_score": 2,
+      "signal_bucket": "low",
+      "published_at": "2023-02-24T08:00:00.000Z",
+      "summary": "Case Study: Tier 1 Automotive Supplier Accelerates AMR Deployment from Warehouse to Line-Side Production Automation.com"
+    },
+    {
       "title": "Home Depot raises starting hourly pay to $15 amid ongoing nationwide labor shortage - NBC News",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdldlRWJtOF82cXRpUFdUN3UyWE54M3dXd1AtbUJqSlRGUzlkWVhiZENMbjJ3N1ZfR3Z3QkRXR3JiclBDWjBVcnI0Y1hLMlphR0t5RjA0NTQ2UWRRRTV1SFpuNUpOWlJMNXhRZEM4dTJXcTVRZGwwV3F4VlA1MkRSS21Zc0NlTVRsQW50R2dJQW45NmZxdlFwWTRHcVM2elNPcUNWM0EyaVRieTdrR0dSb0tvQm84NVg0Q1paekpWanM0ODMx?oc=5",
       "source": "Google News (RSS Search)",
@@ -10862,6 +12232,20 @@
       "signal_bucket": "low",
       "published_at": "2022-12-22T08:00:00.000Z",
       "summary": "AMR: the autonomous robot in the warehouse alongside the employee Techzine Global"
+    },
+    {
+      "title": "Amazon Is Running Out of Warehouse Workers. Cue the Robots - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcDIwdko4X1V5QkJYSzYtdkF0N0xLbGFpVGhmSENPeTdkZUpZYmptazJyR3N6MVR2UlRhMlhVT1lUdTB6U1h0NHg2NVk3SC1rck9DQ3gwWHZuOUg3Wmt1ckRHb0x5SWlaa3ozbnVJOWR0SWc4a2phdk93amo3YmtYdm9kMm54cW43TDM3eDdLR3FpOE5oYnpORFFvSVNoc0NiOGJ5TkMwalBnS3pr?oc=5",
+      "source": "Google News (RSS Search)",
+      "company_guess": "Amazon Is Running Out of Warehouse Workers. Cue the Robots",
+      "matched_queries": [
+        "labor shortage warehouse"
+      ],
+      "tags": [],
+      "signal_score": 0,
+      "signal_bucket": "low",
+      "published_at": "2022-12-06T08:00:00.000Z",
+      "summary": "Amazon Is Running Out of Warehouse Workers. Cue the Robots Bloomberg.com"
     },
     {
       "title": "The Escalating Shortage of Warehouse Space in the Beverage Industry - go.sevenfifty.com",
